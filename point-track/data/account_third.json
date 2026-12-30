@@ -1,0 +1,3557 @@
+{
+ "meta": {
+  "key": "third",
+  "name": "策略3 · 60min",
+  "start": "2026-12-07",
+  "init_cash": 39000000.0,
+  "amount_per_trade": 1000000.0,
+  "reset_note": "20261227-162702 从 2026-12-07 10:00 重放（按已收盘 bar 统一估值）",
+  "last_mark": "2026-12-30 15:00",
+  "market_value": 8028199.0,
+  "total": 39661691.02
+ },
+ "cash": 31633492.024999976,
+ "positions": {
+  "600392": {
+   "code": "600392",
+   "name": "盛和资源",
+   "qty": 61400,
+   "cost": 16.28,
+   "entry_ts": "2026-12-28 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 17.87,
+   "last": 17.41,
+   "mkt_val": 1068974.0,
+   "pnl_pct": 6.94
+  },
+  "000657": {
+   "code": "000657",
+   "name": "中钨高新",
+   "qty": 29400,
+   "cost": 33.91,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 33.91,
+   "last": 33.55,
+   "mkt_val": 986370.0,
+   "pnl_pct": -1.06
+  },
+  "600183": {
+   "code": "600183",
+   "name": "生益科技",
+   "qty": 18000,
+   "cost": 55.54,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 55.63,
+   "last": 55.63,
+   "mkt_val": 1001340.0,
+   "pnl_pct": 0.16
+  },
+  "688019": {
+   "code": "688019",
+   "name": "安集科技",
+   "qty": 4500,
+   "cost": 219.74,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 219.74,
+   "last": 218.5,
+   "mkt_val": 983250.0,
+   "pnl_pct": -0.56
+  },
+  "603179": {
+   "code": "603179",
+   "name": "新泉股份",
+   "qty": 19600,
+   "cost": 50.84,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 50.99,
+   "last": 50.99,
+   "mkt_val": 999404.0,
+   "pnl_pct": 0.3
+  },
+  "600206": {
+   "code": "600206",
+   "name": "有研新材",
+   "qty": 26500,
+   "cost": 37.61,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 38.0,
+   "last": 38.0,
+   "mkt_val": 1007000.0,
+   "pnl_pct": 1.04
+  },
+  "000603": {
+   "code": "000603",
+   "name": "盛达资源",
+   "qty": 37300,
+   "cost": 26.74,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 26.74,
+   "last": 26.42,
+   "mkt_val": 985466.0,
+   "pnl_pct": -1.2
+  },
+  "600362": {
+   "code": "600362",
+   "name": "江西铜业",
+   "qty": 34900,
+   "cost": 28.61,
+   "entry_ts": "2026-12-30 14:03",
+   "entry_reason": "third 进买入池",
+   "peak": 28.61,
+   "last": 28.55,
+   "mkt_val": 996395.0,
+   "pnl_pct": -0.21
+  }
+ },
+ "trades": [
+  {
+   "ts": "2026-12-07 14:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "buy",
+   "qty": 53200,
+   "price": 18.77,
+   "amount": 998564.0,
+   "fee": 249.64,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 10:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "sell",
+   "qty": 53200,
+   "price": 18.51,
+   "amount": 984732.0,
+   "fee": 738.55,
+   "pnl": -14570.55,
+   "pnl_pct": -1.46,
+   "entry_price": 18.77,
+   "entry_ts": "2026-12-07 14:00",
+   "peak": 18.77,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "buy",
+   "qty": 36200,
+   "price": 27.61,
+   "amount": 999482.0,
+   "fee": 249.87,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "002568",
+   "name": "百润股份",
+   "side": "buy",
+   "qty": 51600,
+   "price": 19.36,
+   "amount": 998976.0,
+   "fee": 249.74,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "buy",
+   "qty": 33300,
+   "price": 29.98,
+   "amount": 998334.0,
+   "fee": 249.58,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "buy",
+   "qty": 53400,
+   "price": 18.7,
+   "amount": 998580.0,
+   "fee": 249.65,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "buy",
+   "qty": 54800,
+   "price": 18.23,
+   "amount": 999004.0,
+   "fee": 249.75,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "code": "688222",
+   "name": "成都先导",
+   "side": "buy",
+   "qty": 33300,
+   "price": 30.0,
+   "amount": 999000.0,
+   "fee": 249.75,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 10:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "sell",
+   "qty": 53400,
+   "price": 18.54,
+   "amount": 990036.0,
+   "fee": 742.53,
+   "pnl": -9286.53,
+   "pnl_pct": -0.93,
+   "entry_price": 18.7,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 18.7,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-09 10:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "sell",
+   "qty": 54800,
+   "price": 17.97,
+   "amount": 984756.0,
+   "fee": 738.57,
+   "pnl": -14986.57,
+   "pnl_pct": -1.5,
+   "entry_price": 18.23,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 18.24,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-09 10:30",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "sell",
+   "qty": 33300,
+   "price": 29.58,
+   "amount": 985014.0,
+   "fee": 738.76,
+   "pnl": -14058.76,
+   "pnl_pct": -1.41,
+   "entry_price": 29.98,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 30.12,
+   "entry_atr": null,
+   "hold": "20小时30分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "buy",
+   "qty": 23800,
+   "price": 41.98,
+   "amount": 999124.0,
+   "fee": 249.78,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "buy",
+   "qty": 33600,
+   "price": 29.76,
+   "amount": 999936.0,
+   "fee": 249.98,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "603179",
+   "name": "新泉股份",
+   "side": "buy",
+   "qty": 21600,
+   "price": 46.2,
+   "amount": 997920.0,
+   "fee": 249.48,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "603662",
+   "name": "柯力传感",
+   "side": "buy",
+   "qty": 18300,
+   "price": 54.44,
+   "amount": 996252.0,
+   "fee": 249.06,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "603728",
+   "name": "鸣志电器",
+   "side": "buy",
+   "qty": 18900,
+   "price": 52.82,
+   "amount": 998298.0,
+   "fee": 249.57,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "688019",
+   "name": "安集科技",
+   "side": "buy",
+   "qty": 4100,
+   "price": 243.15,
+   "amount": 996915.0,
+   "fee": 249.23,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "code": "688385",
+   "name": "复旦微电",
+   "side": "buy",
+   "qty": 19300,
+   "price": 51.71,
+   "amount": 998003.0,
+   "fee": 249.5,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-10 10:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "sell",
+   "qty": 36200,
+   "price": 27.06,
+   "amount": 979572.0,
+   "fee": 734.68,
+   "pnl": -20644.68,
+   "pnl_pct": -2.07,
+   "entry_price": 27.61,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 27.83,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-10 14:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "buy",
+   "qty": 34800,
+   "price": 28.7,
+   "amount": 998760.0,
+   "fee": 249.69,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-10 14:00",
+   "code": "001270",
+   "name": "铖昌科技",
+   "side": "buy",
+   "qty": 11800,
+   "price": 84.3,
+   "amount": 994740.0,
+   "fee": 248.69,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-10 14:00",
+   "code": "300570",
+   "name": "太辰光",
+   "side": "buy",
+   "qty": 6900,
+   "price": 144.13,
+   "amount": 994497.0,
+   "fee": 248.62,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "sell",
+   "qty": 34800,
+   "price": 26.72,
+   "amount": 929856.0,
+   "fee": 697.39,
+   "pnl": -69601.39,
+   "pnl_pct": -6.97,
+   "entry_price": 28.7,
+   "entry_ts": "2026-12-10 14:00",
+   "peak": 28.7,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "sell",
+   "qty": 23800,
+   "price": 40.57,
+   "amount": 965566.0,
+   "fee": 724.17,
+   "pnl": -34282.17,
+   "pnl_pct": -3.43,
+   "entry_price": 41.98,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 42.24,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "300570",
+   "name": "太辰光",
+   "side": "sell",
+   "qty": 6900,
+   "price": 135.96,
+   "amount": 938124.0,
+   "fee": 703.59,
+   "pnl": -57076.59,
+   "pnl_pct": -5.74,
+   "entry_price": 144.13,
+   "entry_ts": "2026-12-10 14:00",
+   "peak": 145.5,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "sell",
+   "qty": 33600,
+   "price": 29.16,
+   "amount": 979776.0,
+   "fee": 734.83,
+   "pnl": -20894.83,
+   "pnl_pct": -2.09,
+   "entry_price": 29.76,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 30.3,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "603728",
+   "name": "鸣志电器",
+   "side": "sell",
+   "qty": 18900,
+   "price": 51.44,
+   "amount": 972216.0,
+   "fee": 729.16,
+   "pnl": -26811.16,
+   "pnl_pct": -2.69,
+   "entry_price": 52.82,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 53.25,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "688019",
+   "name": "安集科技",
+   "side": "sell",
+   "qty": 4100,
+   "price": 236.21,
+   "amount": 968461.0,
+   "fee": 726.35,
+   "pnl": -29180.35,
+   "pnl_pct": -2.93,
+   "entry_price": 243.15,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 265.85,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "code": "688385",
+   "name": "复旦微电",
+   "side": "sell",
+   "qty": 19300,
+   "price": 49.44,
+   "amount": 954192.0,
+   "fee": 715.64,
+   "pnl": -44526.64,
+   "pnl_pct": -4.46,
+   "entry_price": 51.71,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 52.64,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 11:30",
+   "code": "002568",
+   "name": "百润股份",
+   "side": "sell",
+   "qty": 51600,
+   "price": 19.98,
+   "amount": 1030968.0,
+   "fee": 773.23,
+   "pnl": 31218.77,
+   "pnl_pct": 3.13,
+   "entry_price": 19.36,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 20.08,
+   "entry_atr": null,
+   "hold": "2天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "buy",
+   "qty": 38500,
+   "price": 25.93,
+   "amount": 998305.0,
+   "fee": 249.58,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "600176",
+   "name": "中国巨石",
+   "side": "buy",
+   "qty": 34700,
+   "price": 28.81,
+   "amount": 999707.0,
+   "fee": 249.93,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "buy",
+   "qty": 54700,
+   "price": 18.28,
+   "amount": 999916.0,
+   "fee": 249.98,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "603728",
+   "name": "鸣志电器",
+   "side": "buy",
+   "qty": 19200,
+   "price": 51.83,
+   "amount": 995136.0,
+   "fee": 248.78,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "605488",
+   "name": "福莱新材",
+   "side": "buy",
+   "qty": 20400,
+   "price": 48.88,
+   "amount": 997152.0,
+   "fee": 249.29,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "buy",
+   "qty": 3400,
+   "price": 292.71,
+   "amount": 995214.0,
+   "fee": 248.8,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-14 11:30",
+   "code": "688222",
+   "name": "成都先导",
+   "side": "sell",
+   "qty": 33300,
+   "price": 30.35,
+   "amount": 1010655.0,
+   "fee": 757.99,
+   "pnl": 10897.01,
+   "pnl_pct": 1.09,
+   "entry_price": 30.0,
+   "entry_ts": "2026-12-08 14:00",
+   "peak": 31.85,
+   "entry_atr": null,
+   "hold": "5天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-14 13:30",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "sell",
+   "qty": 38500,
+   "price": 25.99,
+   "amount": 1000615.0,
+   "fee": 750.46,
+   "pnl": 1559.54,
+   "pnl_pct": 0.16,
+   "entry_price": 25.93,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 26.5,
+   "entry_atr": null,
+   "hold": "2天23小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-14 13:30",
+   "code": "600176",
+   "name": "中国巨石",
+   "side": "sell",
+   "qty": 34700,
+   "price": 28.51,
+   "amount": 989297.0,
+   "fee": 741.97,
+   "pnl": -11151.97,
+   "pnl_pct": -1.12,
+   "entry_price": 28.81,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 29.17,
+   "entry_atr": null,
+   "hold": "2天23小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-14 14:00",
+   "code": "002920",
+   "name": "德赛西威",
+   "side": "buy",
+   "qty": 12600,
+   "price": 79.1,
+   "amount": 996660.0,
+   "fee": 249.16,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-14 14:00",
+   "code": "603119",
+   "name": "浙江荣泰",
+   "side": "buy",
+   "qty": 17900,
+   "price": 55.74,
+   "amount": 997746.0,
+   "fee": 249.44,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-14 14:00",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "sell",
+   "qty": 3400,
+   "price": 288.49,
+   "amount": 980866.0,
+   "fee": 735.65,
+   "pnl": -15083.65,
+   "pnl_pct": -1.52,
+   "entry_price": 292.71,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 295.8,
+   "entry_atr": null,
+   "hold": "3天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-15 11:30",
+   "code": "001270",
+   "name": "铖昌科技",
+   "side": "sell",
+   "qty": 11800,
+   "price": 87.95,
+   "amount": 1037810.0,
+   "fee": 778.36,
+   "pnl": 42291.64,
+   "pnl_pct": 4.25,
+   "entry_price": 84.3,
+   "entry_ts": "2026-12-10 14:00",
+   "peak": 91.57,
+   "entry_atr": null,
+   "hold": "4天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "buy",
+   "qty": 35300,
+   "price": 28.3,
+   "amount": 998990.0,
+   "fee": 249.75,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "buy",
+   "qty": 33000,
+   "price": 30.23,
+   "amount": 997590.0,
+   "fee": 249.4,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "buy",
+   "qty": 21800,
+   "price": 45.74,
+   "amount": 997132.0,
+   "fee": 249.28,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "300394",
+   "name": "天孚通信",
+   "side": "buy",
+   "qty": 7000,
+   "price": 141.5,
+   "amount": 990500.0,
+   "fee": 247.62,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "300450",
+   "name": "先导智能",
+   "side": "buy",
+   "qty": 34800,
+   "price": 28.71,
+   "amount": 999108.0,
+   "fee": 249.78,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "300476",
+   "name": "胜宏科技",
+   "side": "buy",
+   "qty": 7800,
+   "price": 128.11,
+   "amount": 999258.0,
+   "fee": 249.81,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "301080",
+   "name": "百普赛斯",
+   "side": "buy",
+   "qty": 13900,
+   "price": 71.84,
+   "amount": 998576.0,
+   "fee": 249.64,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "buy",
+   "qty": 38200,
+   "price": 26.15,
+   "amount": 998930.0,
+   "fee": 249.73,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "600183",
+   "name": "生益科技",
+   "side": "buy",
+   "qty": 15500,
+   "price": 64.51,
+   "amount": 999905.0,
+   "fee": 249.98,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "600206",
+   "name": "有研新材",
+   "side": "buy",
+   "qty": 23500,
+   "price": 42.44,
+   "amount": 997340.0,
+   "fee": 249.34,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "600392",
+   "name": "盛和资源",
+   "side": "buy",
+   "qty": 69500,
+   "price": 14.38,
+   "amount": 999410.0,
+   "fee": 249.85,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "603228",
+   "name": "景旺电子",
+   "side": "buy",
+   "qty": 17400,
+   "price": 57.28,
+   "amount": 996672.0,
+   "fee": 249.17,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "603236",
+   "name": "移远通信",
+   "side": "buy",
+   "qty": 11600,
+   "price": 86.0,
+   "amount": 997600.0,
+   "fee": 249.4,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "603283",
+   "name": "赛腾股份",
+   "side": "buy",
+   "qty": 24300,
+   "price": 41.0,
+   "amount": 996300.0,
+   "fee": 249.08,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "buy",
+   "qty": 50400,
+   "price": 19.83,
+   "amount": 999432.0,
+   "fee": 249.86,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "603893",
+   "name": "瑞芯微",
+   "side": "buy",
+   "qty": 4500,
+   "price": 221.47,
+   "amount": 996615.0,
+   "fee": 249.15,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "buy",
+   "qty": 3300,
+   "price": 298.36,
+   "amount": 984588.0,
+   "fee": 246.15,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "688018",
+   "name": "乐鑫科技",
+   "side": "buy",
+   "qty": 6000,
+   "price": 164.1,
+   "amount": 984600.0,
+   "fee": 246.15,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "buy",
+   "qty": 16300,
+   "price": 61.23,
+   "amount": 998049.0,
+   "fee": 249.51,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "688313",
+   "name": "仕佳光子",
+   "side": "buy",
+   "qty": 10800,
+   "price": 91.78,
+   "amount": 991224.0,
+   "fee": 247.81,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "code": "688559",
+   "name": "海目星",
+   "side": "buy",
+   "qty": 30100,
+   "price": 33.21,
+   "amount": 999621.0,
+   "fee": 249.91,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "sell",
+   "qty": 33000,
+   "price": 29.58,
+   "amount": 976140.0,
+   "fee": 732.11,
+   "pnl": -22182.1,
+   "pnl_pct": -2.22,
+   "entry_price": 30.23,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 30.23,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "300476",
+   "name": "胜宏科技",
+   "side": "sell",
+   "qty": 7800,
+   "price": 125.33,
+   "amount": 977574.0,
+   "fee": 733.18,
+   "pnl": -22417.18,
+   "pnl_pct": -2.24,
+   "entry_price": 128.11,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 128.54,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "sell",
+   "qty": 38200,
+   "price": 25.98,
+   "amount": 992436.0,
+   "fee": 744.33,
+   "pnl": -7238.33,
+   "pnl_pct": -0.72,
+   "entry_price": 26.15,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 26.15,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "600183",
+   "name": "生益科技",
+   "side": "sell",
+   "qty": 15500,
+   "price": 62.79,
+   "amount": 973245.0,
+   "fee": 729.93,
+   "pnl": -27389.93,
+   "pnl_pct": -2.74,
+   "entry_price": 64.51,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 64.51,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "603228",
+   "name": "景旺电子",
+   "side": "sell",
+   "qty": 17400,
+   "price": 55.66,
+   "amount": 968484.0,
+   "fee": 726.36,
+   "pnl": -28914.36,
+   "pnl_pct": -2.9,
+   "entry_price": 57.28,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 57.28,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "sell",
+   "qty": 16300,
+   "price": 60.76,
+   "amount": 990388.0,
+   "fee": 742.79,
+   "pnl": -8403.79,
+   "pnl_pct": -0.84,
+   "entry_price": 61.23,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 61.23,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-16 10:30",
+   "code": "600392",
+   "name": "盛和资源",
+   "side": "sell",
+   "qty": 69500,
+   "price": 14.18,
+   "amount": 985510.0,
+   "fee": 739.13,
+   "pnl": -14639.13,
+   "pnl_pct": -1.46,
+   "entry_price": 14.38,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 14.38,
+   "entry_atr": null,
+   "hold": "20小时30分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-16 10:30",
+   "code": "603662",
+   "name": "柯力传感",
+   "side": "sell",
+   "qty": 18300,
+   "price": 61.82,
+   "amount": 1131306.0,
+   "fee": 848.48,
+   "pnl": 134205.52,
+   "pnl_pct": 13.47,
+   "entry_price": 54.44,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 63.18,
+   "entry_atr": null,
+   "hold": "6天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "buy",
+   "qty": 33100,
+   "price": 30.21,
+   "amount": 999951.0,
+   "fee": 249.99,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "000657",
+   "name": "中钨高新",
+   "side": "buy",
+   "qty": 27300,
+   "price": 36.6,
+   "amount": 999180.0,
+   "fee": 249.8,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "300418",
+   "name": "昆仑万维",
+   "side": "buy",
+   "qty": 29600,
+   "price": 33.76,
+   "amount": 999296.0,
+   "fee": 249.82,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "300476",
+   "name": "胜宏科技",
+   "side": "buy",
+   "qty": 7700,
+   "price": 128.59,
+   "amount": 990143.0,
+   "fee": 247.54,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "buy",
+   "qty": 37800,
+   "price": 26.43,
+   "amount": 999054.0,
+   "fee": 249.76,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "600183",
+   "name": "生益科技",
+   "side": "buy",
+   "qty": 15400,
+   "price": 64.56,
+   "amount": 994224.0,
+   "fee": 248.56,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "buy",
+   "qty": 33700,
+   "price": 29.65,
+   "amount": 999205.0,
+   "fee": 249.8,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "603228",
+   "name": "景旺电子",
+   "side": "buy",
+   "qty": 17400,
+   "price": 57.4,
+   "amount": 998760.0,
+   "fee": 249.69,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "buy",
+   "qty": 16100,
+   "price": 61.78,
+   "amount": 994658.0,
+   "fee": 248.66,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-17 10:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "sell",
+   "qty": 35300,
+   "price": 27.96,
+   "amount": 986988.0,
+   "fee": 740.24,
+   "pnl": -12742.24,
+   "pnl_pct": -1.28,
+   "entry_price": 28.3,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 28.3,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-17 10:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "sell",
+   "qty": 54700,
+   "price": 18.19,
+   "amount": 994993.0,
+   "fee": 746.24,
+   "pnl": -5669.24,
+   "pnl_pct": -0.57,
+   "entry_price": 18.28,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 18.87,
+   "entry_atr": null,
+   "hold": "5天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-17 11:30",
+   "code": "600206",
+   "name": "有研新材",
+   "side": "sell",
+   "qty": 23500,
+   "price": 41.39,
+   "amount": 972665.0,
+   "fee": 729.5,
+   "pnl": -25404.5,
+   "pnl_pct": -2.55,
+   "entry_price": 42.44,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 42.63,
+   "entry_atr": null,
+   "hold": "1天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-17 14:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "buy",
+   "qty": 35600,
+   "price": 28.07,
+   "amount": 999292.0,
+   "fee": 249.82,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-17 14:00",
+   "code": "300613",
+   "name": "富瀚微",
+   "side": "buy",
+   "qty": 11800,
+   "price": 84.31,
+   "amount": 994858.0,
+   "fee": 248.71,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-17 14:00",
+   "code": "688222",
+   "name": "成都先导",
+   "side": "buy",
+   "qty": 31900,
+   "price": 31.29,
+   "amount": 998151.0,
+   "fee": 249.54,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-18 10:00",
+   "code": "300418",
+   "name": "昆仑万维",
+   "side": "sell",
+   "qty": 29600,
+   "price": 33.41,
+   "amount": 988936.0,
+   "fee": 741.7,
+   "pnl": -11101.7,
+   "pnl_pct": -1.11,
+   "entry_price": 33.76,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 34.3,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-18 10:30",
+   "code": "603179",
+   "name": "新泉股份",
+   "side": "sell",
+   "qty": 21600,
+   "price": 51.35,
+   "amount": 1109160.0,
+   "fee": 831.87,
+   "pnl": 110408.13,
+   "pnl_pct": 11.06,
+   "entry_price": 46.2,
+   "entry_ts": "2026-12-09 14:00",
+   "peak": 54.5,
+   "entry_atr": null,
+   "hold": "8天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:00",
+   "code": "300613",
+   "name": "富瀚微",
+   "side": "sell",
+   "qty": 11800,
+   "price": 79.97,
+   "amount": 943646.0,
+   "fee": 707.73,
+   "pnl": -51919.73,
+   "pnl_pct": -5.22,
+   "entry_price": 84.31,
+   "entry_ts": "2026-12-17 14:00",
+   "peak": 84.39,
+   "entry_atr": null,
+   "hold": "21小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "002920",
+   "name": "德赛西威",
+   "side": "sell",
+   "qty": 12600,
+   "price": 79.44,
+   "amount": 1000944.0,
+   "fee": 750.71,
+   "pnl": 3533.29,
+   "pnl_pct": 0.35,
+   "entry_price": 79.1,
+   "entry_ts": "2026-12-14 14:00",
+   "peak": 81.6,
+   "entry_atr": null,
+   "hold": "3天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "sell",
+   "qty": 33700,
+   "price": 29.57,
+   "amount": 996509.0,
+   "fee": 747.38,
+   "pnl": -3443.38,
+   "pnl_pct": -0.34,
+   "entry_price": 29.65,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 29.9,
+   "entry_atr": null,
+   "hold": "1天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "603283",
+   "name": "赛腾股份",
+   "side": "sell",
+   "qty": 24300,
+   "price": 40.31,
+   "amount": 979533.0,
+   "fee": 734.65,
+   "pnl": -17501.65,
+   "pnl_pct": -1.76,
+   "entry_price": 41.0,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 41.59,
+   "entry_atr": null,
+   "hold": "2天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "sell",
+   "qty": 50400,
+   "price": 19.93,
+   "amount": 1004472.0,
+   "fee": 753.35,
+   "pnl": 4286.65,
+   "pnl_pct": 0.43,
+   "entry_price": 19.83,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 20.51,
+   "entry_atr": null,
+   "hold": "2天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "605488",
+   "name": "福莱新材",
+   "side": "sell",
+   "qty": 20400,
+   "price": 52.4,
+   "amount": 1068960.0,
+   "fee": 801.72,
+   "pnl": 71006.28,
+   "pnl_pct": 7.12,
+   "entry_price": 48.88,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 56.4,
+   "entry_atr": null,
+   "hold": "6天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "sell",
+   "qty": 3300,
+   "price": 295.43,
+   "amount": 974919.0,
+   "fee": 731.19,
+   "pnl": -10400.19,
+   "pnl_pct": -1.06,
+   "entry_price": 298.36,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 308.41,
+   "entry_atr": null,
+   "hold": "2天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 13:30",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "sell",
+   "qty": 33100,
+   "price": 29.97,
+   "amount": 992007.0,
+   "fee": 744.01,
+   "pnl": -8688.01,
+   "pnl_pct": -0.87,
+   "entry_price": 30.21,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 31.06,
+   "entry_atr": null,
+   "hold": "1天23小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 13:30",
+   "code": "000657",
+   "name": "中钨高新",
+   "side": "sell",
+   "qty": 27300,
+   "price": 35.93,
+   "amount": 980889.0,
+   "fee": 735.67,
+   "pnl": -19026.67,
+   "pnl_pct": -1.9,
+   "entry_price": 36.6,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 36.6,
+   "entry_atr": null,
+   "hold": "1天23小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 13:30",
+   "code": "688559",
+   "name": "海目星",
+   "side": "sell",
+   "qty": 30100,
+   "price": 33.21,
+   "amount": 999621.0,
+   "fee": 749.72,
+   "pnl": -749.72,
+   "pnl_pct": -0.07,
+   "entry_price": 33.21,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 34.6,
+   "entry_atr": null,
+   "hold": "2天23小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 14:00",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "sell",
+   "qty": 21800,
+   "price": 47.6,
+   "amount": 1037680.0,
+   "fee": 778.26,
+   "pnl": 39769.74,
+   "pnl_pct": 3.99,
+   "entry_price": 45.74,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 50.36,
+   "entry_atr": null,
+   "hold": "3天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 14:00",
+   "code": "300450",
+   "name": "先导智能",
+   "side": "sell",
+   "qty": 34800,
+   "price": 29.47,
+   "amount": 1025556.0,
+   "fee": 769.17,
+   "pnl": 25678.83,
+   "pnl_pct": 2.57,
+   "entry_price": 28.71,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 30.17,
+   "entry_atr": null,
+   "hold": "3天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-18 14:00",
+   "code": "603236",
+   "name": "移远通信",
+   "side": "sell",
+   "qty": 11600,
+   "price": 83.22,
+   "amount": 965352.0,
+   "fee": 724.01,
+   "pnl": -32972.01,
+   "pnl_pct": -3.31,
+   "entry_price": 86.0,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 86.84,
+   "entry_atr": null,
+   "hold": "3天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 10:00",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "sell",
+   "qty": 35600,
+   "price": 27.45,
+   "amount": 977220.0,
+   "fee": 732.91,
+   "pnl": -22804.92,
+   "pnl_pct": -2.28,
+   "entry_price": 28.07,
+   "entry_ts": "2026-12-17 14:00",
+   "peak": 28.5,
+   "entry_atr": null,
+   "hold": "3天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-21 10:00",
+   "code": "603119",
+   "name": "浙江荣泰",
+   "side": "sell",
+   "qty": 17900,
+   "price": 71.05,
+   "amount": 1271795.0,
+   "fee": 953.85,
+   "pnl": 273095.15,
+   "pnl_pct": 27.37,
+   "entry_price": 55.74,
+   "entry_ts": "2026-12-14 14:00",
+   "peak": 69.62,
+   "entry_atr": null,
+   "hold": "6天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-21 10:30",
+   "code": "300394",
+   "name": "天孚通信",
+   "side": "sell",
+   "qty": 7000,
+   "price": 149.41,
+   "amount": 1045870.0,
+   "fee": 784.4,
+   "pnl": 54585.6,
+   "pnl_pct": 5.51,
+   "entry_price": 141.5,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 156.68,
+   "entry_atr": null,
+   "hold": "5天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 10:30",
+   "code": "300476",
+   "name": "胜宏科技",
+   "side": "sell",
+   "qty": 7700,
+   "price": 128.52,
+   "amount": 989604.0,
+   "fee": 742.2,
+   "pnl": -1281.2,
+   "pnl_pct": -0.13,
+   "entry_price": 128.59,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 133.6,
+   "entry_atr": null,
+   "hold": "4天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 10:30",
+   "code": "603728",
+   "name": "鸣志电器",
+   "side": "sell",
+   "qty": 19200,
+   "price": 62.86,
+   "amount": 1206912.0,
+   "fee": 905.18,
+   "pnl": 210870.82,
+   "pnl_pct": 21.19,
+   "entry_price": 51.83,
+   "entry_ts": "2026-12-11 14:00",
+   "peak": 66.5,
+   "entry_atr": null,
+   "hold": "9天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 10:30",
+   "code": "688313",
+   "name": "仕佳光子",
+   "side": "sell",
+   "qty": 10800,
+   "price": 92.78,
+   "amount": 1002024.0,
+   "fee": 751.52,
+   "pnl": 10048.48,
+   "pnl_pct": 1.01,
+   "entry_price": 91.78,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 98.29,
+   "entry_atr": null,
+   "hold": "5天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "buy",
+   "qty": 33000,
+   "price": 30.3,
+   "amount": 999900.0,
+   "fee": 249.97,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "000657",
+   "name": "中钨高新",
+   "side": "buy",
+   "qty": 27200,
+   "price": 36.67,
+   "amount": 997424.0,
+   "fee": 249.36,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "300418",
+   "name": "昆仑万维",
+   "side": "buy",
+   "qty": 28000,
+   "price": 35.68,
+   "amount": 999040.0,
+   "fee": 249.76,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "600392",
+   "name": "盛和资源",
+   "side": "buy",
+   "qty": 69100,
+   "price": 14.46,
+   "amount": 999186.0,
+   "fee": 249.8,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "603228",
+   "name": "景旺电子",
+   "side": "sell",
+   "qty": 17400,
+   "price": 57.66,
+   "amount": 1003284.0,
+   "fee": 752.46,
+   "pnl": 3771.54,
+   "pnl_pct": 0.38,
+   "entry_price": 57.4,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 59.99,
+   "entry_atr": null,
+   "hold": "5天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "buy",
+   "qty": 53900,
+   "price": 18.54,
+   "amount": 999306.0,
+   "fee": 249.83,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-22 10:00",
+   "code": "000636",
+   "name": "风华高科",
+   "side": "sell",
+   "qty": 33000,
+   "price": 30.04,
+   "amount": 991320.0,
+   "fee": 743.49,
+   "pnl": -9323.49,
+   "pnl_pct": -0.93,
+   "entry_price": 30.3,
+   "entry_ts": "2026-12-21 14:00",
+   "peak": 30.3,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-22 10:00",
+   "code": "600183",
+   "name": "生益科技",
+   "side": "sell",
+   "qty": 15400,
+   "price": 65.12,
+   "amount": 1002848.0,
+   "fee": 752.14,
+   "pnl": 7871.86,
+   "pnl_pct": 0.79,
+   "entry_price": 64.56,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 68.0,
+   "entry_atr": null,
+   "hold": "5天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-22 10:00",
+   "code": "603598",
+   "name": "引力传媒",
+   "side": "sell",
+   "qty": 53900,
+   "price": 18.32,
+   "amount": 987448.0,
+   "fee": 740.59,
+   "pnl": -12598.59,
+   "pnl_pct": -1.26,
+   "entry_price": 18.54,
+   "entry_ts": "2026-12-21 14:00",
+   "peak": 18.6,
+   "entry_atr": null,
+   "hold": "20小时0分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-22 10:00",
+   "code": "688018",
+   "name": "乐鑫科技",
+   "side": "sell",
+   "qty": 6000,
+   "price": 171.4,
+   "amount": 1028400.0,
+   "fee": 771.3,
+   "pnl": 43028.7,
+   "pnl_pct": 4.37,
+   "entry_price": 164.1,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 175.63,
+   "entry_atr": null,
+   "hold": "6天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-22 11:30",
+   "code": "603893",
+   "name": "瑞芯微",
+   "side": "sell",
+   "qty": 4500,
+   "price": 233.58,
+   "amount": 1051110.0,
+   "fee": 788.33,
+   "pnl": 53706.67,
+   "pnl_pct": 5.39,
+   "entry_price": 221.47,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 246.7,
+   "entry_atr": null,
+   "hold": "6天21小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "code": "000657",
+   "name": "中钨高新",
+   "side": "sell",
+   "qty": 27200,
+   "price": 36.33,
+   "amount": 988176.0,
+   "fee": 741.13,
+   "pnl": -9989.13,
+   "pnl_pct": -1.0,
+   "entry_price": 36.67,
+   "entry_ts": "2026-12-21 14:00",
+   "peak": 37.06,
+   "entry_atr": null,
+   "hold": "1天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "buy",
+   "qty": 18800,
+   "price": 53.14,
+   "amount": 999032.0,
+   "fee": 249.76,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "code": "002568",
+   "name": "百润股份",
+   "side": "buy",
+   "qty": 49800,
+   "price": 20.05,
+   "amount": 998490.0,
+   "fee": 249.62,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "code": "300450",
+   "name": "先导智能",
+   "side": "buy",
+   "qty": 32300,
+   "price": 30.88,
+   "amount": 997424.0,
+   "fee": 249.36,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "buy",
+   "qty": 46400,
+   "price": 21.54,
+   "amount": 999456.0,
+   "fee": 249.86,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-23 10:30",
+   "code": "301230",
+   "name": "泓博医药",
+   "side": "sell",
+   "qty": 37800,
+   "price": 28.35,
+   "amount": 1071630.0,
+   "fee": 803.72,
+   "pnl": 71772.28,
+   "pnl_pct": 7.18,
+   "entry_price": 26.43,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 30.85,
+   "entry_atr": null,
+   "hold": "6天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-23 11:30",
+   "code": "002472",
+   "name": "双环传动",
+   "side": "sell",
+   "qty": 18800,
+   "price": 52.08,
+   "amount": 979104.0,
+   "fee": 734.33,
+   "pnl": -20662.33,
+   "pnl_pct": -2.07,
+   "entry_price": 53.14,
+   "entry_ts": "2026-12-22 14:00",
+   "peak": 53.14,
+   "entry_atr": null,
+   "hold": "21小时30分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-23 11:30",
+   "code": "300450",
+   "name": "先导智能",
+   "side": "sell",
+   "qty": 32300,
+   "price": 30.2,
+   "amount": 975460.0,
+   "fee": 731.6,
+   "pnl": -22695.59,
+   "pnl_pct": -2.28,
+   "entry_price": 30.88,
+   "entry_ts": "2026-12-22 14:00",
+   "peak": 30.97,
+   "entry_atr": null,
+   "hold": "21小时30分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-23 14:00",
+   "code": "688222",
+   "name": "成都先导",
+   "side": "sell",
+   "qty": 31900,
+   "price": 33.36,
+   "amount": 1064184.0,
+   "fee": 798.14,
+   "pnl": 65234.86,
+   "pnl_pct": 6.54,
+   "entry_price": 31.29,
+   "entry_ts": "2026-12-17 14:00",
+   "peak": 35.27,
+   "entry_atr": null,
+   "hold": "6天0小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "code": "300418",
+   "name": "昆仑万维",
+   "side": "sell",
+   "qty": 28000,
+   "price": 35.22,
+   "amount": 986160.0,
+   "fee": 739.62,
+   "pnl": -13619.62,
+   "pnl_pct": -1.36,
+   "entry_price": 35.68,
+   "entry_ts": "2026-12-21 14:00",
+   "peak": 35.84,
+   "entry_atr": null,
+   "hold": "2天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "code": "301080",
+   "name": "百普赛斯",
+   "side": "sell",
+   "qty": 13900,
+   "price": 88.55,
+   "amount": 1230845.0,
+   "fee": 923.13,
+   "pnl": 231345.87,
+   "pnl_pct": 23.17,
+   "entry_price": 71.84,
+   "entry_ts": "2026-12-15 14:00",
+   "peak": 90.5,
+   "entry_atr": null,
+   "hold": "8天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "code": "600392",
+   "name": "盛和资源",
+   "side": "sell",
+   "qty": 69100,
+   "price": 14.4,
+   "amount": 995040.0,
+   "fee": 746.28,
+   "pnl": -4892.28,
+   "pnl_pct": -0.49,
+   "entry_price": 14.46,
+   "entry_ts": "2026-12-21 14:00",
+   "peak": 15.01,
+   "entry_atr": null,
+   "hold": "2天20小时",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "code": "603596",
+   "name": "伯特利",
+   "side": "sell",
+   "qty": 46400,
+   "price": 21.21,
+   "amount": 984144.0,
+   "fee": 738.11,
+   "pnl": -16050.11,
+   "pnl_pct": -1.61,
+   "entry_price": 21.54,
+   "entry_ts": "2026-12-22 14:00",
+   "peak": 21.65,
+   "entry_atr": null,
+   "hold": "1天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "sell",
+   "qty": 16100,
+   "price": 72.83,
+   "amount": 1172563.0,
+   "fee": 879.42,
+   "pnl": 177025.58,
+   "pnl_pct": 17.8,
+   "entry_price": 61.78,
+   "entry_ts": "2026-12-16 14:00",
+   "peak": 74.3,
+   "entry_atr": null,
+   "hold": "7天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-24 14:00",
+   "code": "301080",
+   "name": "百普赛斯",
+   "side": "buy",
+   "qty": 10800,
+   "price": 91.75,
+   "amount": 990900.0,
+   "fee": 247.72,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-24 14:00",
+   "code": "603179",
+   "name": "新泉股份",
+   "side": "buy",
+   "qty": 19000,
+   "price": 52.63,
+   "amount": 999970.0,
+   "fee": 249.99,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-24 14:00",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "buy",
+   "qty": 2900,
+   "price": 334.25,
+   "amount": 969325.0,
+   "fee": 242.33,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-24 14:00",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "buy",
+   "qty": 13400,
+   "price": 74.25,
+   "amount": 994950.0,
+   "fee": 248.74,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-25 10:00",
+   "code": "002568",
+   "name": "百润股份",
+   "side": "sell",
+   "qty": 49800,
+   "price": 19.99,
+   "amount": 995502.0,
+   "fee": 746.63,
+   "pnl": -3734.63,
+   "pnl_pct": -0.37,
+   "entry_price": 20.05,
+   "entry_ts": "2026-12-22 14:00",
+   "peak": 20.19,
+   "entry_atr": null,
+   "hold": "2天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-25 10:30",
+   "code": "603179",
+   "name": "新泉股份",
+   "side": "sell",
+   "qty": 19000,
+   "price": 50.76,
+   "amount": 964440.0,
+   "fee": 723.33,
+   "pnl": -36253.33,
+   "pnl_pct": -3.63,
+   "entry_price": 52.63,
+   "entry_ts": "2026-12-24 14:00",
+   "peak": 52.63,
+   "entry_atr": null,
+   "hold": "20小时30分",
+   "reason": "third 卖出信号"
+  },
+  {
+   "ts": "2026-12-25 14:00",
+   "code": "688385",
+   "name": "复旦微电",
+   "side": "buy",
+   "qty": 19900,
+   "price": 50.06,
+   "amount": 996194.0,
+   "fee": 249.05,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-28 10:08",
+   "code": "688073",
+   "name": "毕得医药",
+   "side": "sell",
+   "qty": 13400,
+   "price": 73.01,
+   "amount": 978334.0,
+   "fee": 733.75,
+   "pnl": -17349.75,
+   "pnl_pct": -1.74,
+   "entry_price": 74.25,
+   "entry_ts": "2026-12-24 14:00",
+   "peak": 78.0,
+   "entry_atr": null,
+   "hold": "3天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-28 10:08",
+   "code": "301080",
+   "name": "百普赛斯",
+   "side": "sell",
+   "qty": 10800,
+   "price": 87.99,
+   "amount": 950292.0,
+   "fee": 712.72,
+   "pnl": -41320.72,
+   "pnl_pct": -4.17,
+   "entry_price": 91.75,
+   "entry_ts": "2026-12-24 14:00",
+   "peak": 94.52,
+   "entry_atr": null,
+   "hold": "3天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-28 10:25",
+   "code": "688385",
+   "name": "复旦微电",
+   "side": "sell",
+   "qty": 19900,
+   "price": 46.84,
+   "amount": 932116.0,
+   "fee": 699.09,
+   "pnl": -64777.09,
+   "pnl_pct": -6.5,
+   "entry_price": 50.06,
+   "entry_ts": "2026-12-25 14:00",
+   "peak": 50.75,
+   "entry_atr": null,
+   "hold": "2天20小时",
+   "reason": "third 进卖出池"
+  },
+  {
+   "ts": "2026-12-28 14:03",
+   "code": "600392",
+   "name": "盛和资源",
+   "side": "buy",
+   "qty": 61400,
+   "price": 16.28,
+   "amount": 999592.0,
+   "fee": 249.9,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-29 10:03",
+   "code": "688017",
+   "name": "绿的谐波",
+   "side": "sell",
+   "qty": 2900,
+   "price": 320.92,
+   "amount": 930668.0,
+   "fee": 698.0,
+   "pnl": -39355.0,
+   "pnl_pct": -4.06,
+   "entry_price": 334.25,
+   "entry_ts": "2026-12-24 14:00",
+   "peak": 334.25,
+   "entry_atr": null,
+   "hold": "4天20小时",
+   "reason": "挂起卖单，补卖"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "000657",
+   "name": "中钨高新",
+   "side": "buy",
+   "qty": 29400,
+   "price": 33.91,
+   "amount": 996954.0,
+   "fee": 249.24,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "600183",
+   "name": "生益科技",
+   "side": "buy",
+   "qty": 18000,
+   "price": 55.54,
+   "amount": 999720.0,
+   "fee": 249.93,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "688019",
+   "name": "安集科技",
+   "side": "buy",
+   "qty": 4500,
+   "price": 219.74,
+   "amount": 988830.0,
+   "fee": 247.21,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "603179",
+   "name": "新泉股份",
+   "side": "buy",
+   "qty": 19600,
+   "price": 50.84,
+   "amount": 996464.0,
+   "fee": 249.12,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "600206",
+   "name": "有研新材",
+   "side": "buy",
+   "qty": 26500,
+   "price": 37.61,
+   "amount": 996665.0,
+   "fee": 249.17,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "000603",
+   "name": "盛达资源",
+   "side": "buy",
+   "qty": 37300,
+   "price": 26.74,
+   "amount": 997402.0,
+   "fee": 249.35,
+   "reason": "third 进买入池"
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "code": "600362",
+   "name": "江西铜业",
+   "side": "buy",
+   "qty": 34900,
+   "price": 28.61,
+   "amount": 998489.0,
+   "fee": 249.62,
+   "reason": "third 进买入池"
+  }
+ ],
+ "equity": [
+  {
+   "ts": "2026-12-07 09:30",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 10:00",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 10:30",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 11:00",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 11:30",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 13:30",
+   "total": 39000000.0,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-07 14:00",
+   "total": 38999750.36,
+   "mv": 998564.0
+  },
+  {
+   "ts": "2026-12-07 14:30",
+   "total": 38997090.36,
+   "mv": 995904.0
+  },
+  {
+   "ts": "2026-12-07 15:00",
+   "total": 38997622.36,
+   "mv": 996436.0
+  },
+  {
+   "ts": "2026-12-08 10:00",
+   "total": 38985179.81,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-08 10:30",
+   "total": 38985179.81,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-08 11:00",
+   "total": 38985179.81,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-08 11:30",
+   "total": 38985179.81,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-08 13:30",
+   "total": 38985179.81,
+   "mv": 0.0
+  },
+  {
+   "ts": "2026-12-08 14:00",
+   "total": 38983681.47,
+   "mv": 5993376.0
+  },
+  {
+   "ts": "2026-12-08 14:30",
+   "total": 38990024.47,
+   "mv": 5999719.0
+  },
+  {
+   "ts": "2026-12-08 15:00",
+   "total": 38986217.47,
+   "mv": 5995912.0
+  },
+  {
+   "ts": "2026-12-09 10:00",
+   "total": 38947171.37,
+   "mv": 3983555.0
+  },
+  {
+   "ts": "2026-12-09 10:30",
+   "total": 38915623.61,
+   "mv": 2967732.0
+  },
+  {
+   "ts": "2026-12-09 11:00",
+   "total": 38894819.61,
+   "mv": 2946928.0
+  },
+  {
+   "ts": "2026-12-09 11:30",
+   "total": 38920505.61,
+   "mv": 2972614.0
+  },
+  {
+   "ts": "2026-12-09 13:30",
+   "total": 38931675.61,
+   "mv": 2983784.0
+  },
+  {
+   "ts": "2026-12-09 14:00",
+   "total": 38943960.0,
+   "mv": 9984263.0
+  },
+  {
+   "ts": "2026-12-09 14:30",
+   "total": 39005891.0,
+   "mv": 10046194.0
+  },
+  {
+   "ts": "2026-12-09 15:00",
+   "total": 38956098.0,
+   "mv": 9996401.0
+  },
+  {
+   "ts": "2026-12-10 10:00",
+   "total": 39034025.32,
+   "mv": 9095491.0
+  },
+  {
+   "ts": "2026-12-10 10:30",
+   "total": 39040566.32,
+   "mv": 9102032.0
+  },
+  {
+   "ts": "2026-12-10 11:00",
+   "total": 39253001.32,
+   "mv": 9314467.0
+  },
+  {
+   "ts": "2026-12-10 11:30",
+   "total": 39243358.32,
+   "mv": 9304824.0
+  },
+  {
+   "ts": "2026-12-10 13:30",
+   "total": 39114012.32,
+   "mv": 9175478.0
+  },
+  {
+   "ts": "2026-12-10 14:00",
+   "total": 39075789.32,
+   "mv": 12125999.0
+  },
+  {
+   "ts": "2026-12-10 14:30",
+   "total": 39150401.32,
+   "mv": 12200611.0
+  },
+  {
+   "ts": "2026-12-10 15:00",
+   "total": 39108430.32,
+   "mv": 12158640.0
+  },
+  {
+   "ts": "2026-12-11 10:00",
+   "total": 38839210.18,
+   "mv": 5186260.0
+  },
+  {
+   "ts": "2026-12-11 10:30",
+   "total": 38902337.18,
+   "mv": 5249387.0
+  },
+  {
+   "ts": "2026-12-11 11:00",
+   "total": 38851474.18,
+   "mv": 5198524.0
+  },
+  {
+   "ts": "2026-12-11 11:30",
+   "total": 38879729.95,
+   "mv": 4196585.0
+  },
+  {
+   "ts": "2026-12-11 13:30",
+   "total": 38863383.95,
+   "mv": 4180239.0
+  },
+  {
+   "ts": "2026-12-11 14:00",
+   "total": 38880286.59,
+   "mv": 10184068.0
+  },
+  {
+   "ts": "2026-12-11 14:30",
+   "total": 38993958.59,
+   "mv": 10297740.0
+  },
+  {
+   "ts": "2026-12-11 15:00",
+   "total": 38978454.59,
+   "mv": 10282236.0
+  },
+  {
+   "ts": "2026-12-14 10:00",
+   "total": 38970744.59,
+   "mv": 10274526.0
+  },
+  {
+   "ts": "2026-12-14 10:30",
+   "total": 39059468.59,
+   "mv": 10363250.0
+  },
+  {
+   "ts": "2026-12-14 11:00",
+   "total": 38969582.59,
+   "mv": 10273364.0
+  },
+  {
+   "ts": "2026-12-14 11:30",
+   "total": 38926465.6,
+   "mv": 9220350.0
+  },
+  {
+   "ts": "2026-12-14 13:30",
+   "total": 38941486.17,
+   "mv": 7246951.0
+  },
+  {
+   "ts": "2026-12-14 14:00",
+   "total": 38919481.92,
+   "mv": 8239721.0
+  },
+  {
+   "ts": "2026-12-14 14:30",
+   "total": 38945009.92,
+   "mv": 8265249.0
+  },
+  {
+   "ts": "2026-12-14 15:00",
+   "total": 38959064.92,
+   "mv": 8279304.0
+  },
+  {
+   "ts": "2026-12-15 10:00",
+   "total": 39021013.92,
+   "mv": 8341253.0
+  },
+  {
+   "ts": "2026-12-15 10:30",
+   "total": 39168519.92,
+   "mv": 8488759.0
+  },
+  {
+   "ts": "2026-12-15 11:00",
+   "total": 39261492.92,
+   "mv": 8581732.0
+  },
+  {
+   "ts": "2026-12-15 11:30",
+   "total": 39230320.56,
+   "mv": 7513528.0
+  },
+  {
+   "ts": "2026-12-15 13:30",
+   "total": 39277786.56,
+   "mv": 7560994.0
+  },
+  {
+   "ts": "2026-12-15 14:00",
+   "total": 39300464.2,
+   "mv": 28510342.0
+  },
+  {
+   "ts": "2026-12-15 14:30",
+   "total": 39207298.2,
+   "mv": 28417176.0
+  },
+  {
+   "ts": "2026-12-15 15:00",
+   "total": 39151932.2,
+   "mv": 28361810.0
+  },
+  {
+   "ts": "2026-12-16 10:00",
+   "total": 39482592.5,
+   "mv": 22818612.0
+  },
+  {
+   "ts": "2026-12-16 10:30",
+   "total": 39179728.89,
+   "mv": 20400520.0
+  },
+  {
+   "ts": "2026-12-16 11:00",
+   "total": 39493179.89,
+   "mv": 20713971.0
+  },
+  {
+   "ts": "2026-12-16 11:30",
+   "total": 39690312.89,
+   "mv": 20911104.0
+  },
+  {
+   "ts": "2026-12-16 13:30",
+   "total": 39707479.89,
+   "mv": 20928271.0
+  },
+  {
+   "ts": "2026-12-16 14:00",
+   "total": 39632244.27,
+   "mv": 29829750.0
+  },
+  {
+   "ts": "2026-12-16 14:30",
+   "total": 39685248.27,
+   "mv": 29882754.0
+  },
+  {
+   "ts": "2026-12-16 15:00",
+   "total": 39572408.27,
+   "mv": 29769914.0
+  },
+  {
+   "ts": "2026-12-17 10:00",
+   "total": 40094584.78,
+   "mv": 28311596.0
+  },
+  {
+   "ts": "2026-12-17 10:30",
+   "total": 40400408.78,
+   "mv": 28617420.0
+  },
+  {
+   "ts": "2026-12-17 11:00",
+   "total": 40244235.78,
+   "mv": 28461247.0
+  },
+  {
+   "ts": "2026-12-17 11:30",
+   "total": 40110774.29,
+   "mv": 27355850.0
+  },
+  {
+   "ts": "2026-12-17 13:30",
+   "total": 40247783.29,
+   "mv": 27492859.0
+  },
+  {
+   "ts": "2026-12-17 14:00",
+   "total": 40262540.21,
+   "mv": 30500665.0
+  },
+  {
+   "ts": "2026-12-17 14:30",
+   "total": 40128816.21,
+   "mv": 30366941.0
+  },
+  {
+   "ts": "2026-12-17 15:00",
+   "total": 40054622.21,
+   "mv": 30292747.0
+  },
+  {
+   "ts": "2026-12-18 10:00",
+   "total": 40054744.51,
+   "mv": 29304675.0
+  },
+  {
+   "ts": "2026-12-18 10:30",
+   "total": 40050034.64,
+   "mv": 28191637.0
+  },
+  {
+   "ts": "2026-12-18 11:00",
+   "total": 39879095.9,
+   "mv": 27077760.0
+  },
+  {
+   "ts": "2026-12-18 11:30",
+   "total": 39754830.9,
+   "mv": 20932677.0
+  },
+  {
+   "ts": "2026-12-18 13:30",
+   "total": 39483460.51,
+   "mv": 17691019.0
+  },
+  {
+   "ts": "2026-12-18 14:00",
+   "total": 39454107.07,
+   "mv": 14635349.0
+  },
+  {
+   "ts": "2026-12-18 14:30",
+   "total": 39408686.07,
+   "mv": 14589928.0
+  },
+  {
+   "ts": "2026-12-18 15:00",
+   "total": 39439593.07,
+   "mv": 14620835.0
+  },
+  {
+   "ts": "2026-12-21 10:00",
+   "total": 39980890.31,
+   "mv": 12914804.0
+  },
+  {
+   "ts": "2026-12-21 10:30",
+   "total": 39825341.0,
+   "mv": 8518028.0
+  },
+  {
+   "ts": "2026-12-21 11:00",
+   "total": 39978179.0,
+   "mv": 8670866.0
+  },
+  {
+   "ts": "2026-12-21 11:30",
+   "total": 40183353.0,
+   "mv": 8876040.0
+  },
+  {
+   "ts": "2026-12-21 13:30",
+   "total": 40134086.0,
+   "mv": 8826773.0
+  },
+  {
+   "ts": "2026-12-21 14:00",
+   "total": 40136676.83,
+   "mv": 12822937.0
+  },
+  {
+   "ts": "2026-12-21 14:30",
+   "total": 40128396.83,
+   "mv": 12814657.0
+  },
+  {
+   "ts": "2026-12-21 15:00",
+   "total": 40124847.83,
+   "mv": 12811108.0
+  },
+  {
+   "ts": "2026-12-22 10:00",
+   "total": 40025348.32,
+   "mv": 8704600.0
+  },
+  {
+   "ts": "2026-12-22 10:30",
+   "total": 39969322.32,
+   "mv": 8648574.0
+  },
+  {
+   "ts": "2026-12-22 11:00",
+   "total": 39907562.32,
+   "mv": 8586814.0
+  },
+  {
+   "ts": "2026-12-22 11:30",
+   "total": 39858696.98,
+   "mv": 7487627.0
+  },
+  {
+   "ts": "2026-12-22 13:30",
+   "total": 39879251.98,
+   "mv": 7508182.0
+  },
+  {
+   "ts": "2026-12-22 14:00",
+   "total": 39911173.25,
+   "mv": 10548069.0
+  },
+  {
+   "ts": "2026-12-22 14:30",
+   "total": 39907523.25,
+   "mv": 10544419.0
+  },
+  {
+   "ts": "2026-12-22 15:00",
+   "total": 39875096.25,
+   "mv": 10511992.0
+  },
+  {
+   "ts": "2026-12-23 10:00",
+   "total": 39771716.25,
+   "mv": 10408612.0
+  },
+  {
+   "ts": "2026-12-23 10:30",
+   "total": 39775425.53,
+   "mv": 9341495.0
+  },
+  {
+   "ts": "2026-12-23 11:00",
+   "total": 39786002.53,
+   "mv": 9352072.0
+  },
+  {
+   "ts": "2026-12-23 11:30",
+   "total": 39752632.6,
+   "mv": 7365604.0
+  },
+  {
+   "ts": "2026-12-23 13:30",
+   "total": 39723530.6,
+   "mv": 7336502.0
+  },
+  {
+   "ts": "2026-12-23 14:00",
+   "total": 39710251.47,
+   "mv": 6259837.0
+  },
+  {
+   "ts": "2026-12-23 14:30",
+   "total": 39686722.47,
+   "mv": 6236308.0
+  },
+  {
+   "ts": "2026-12-23 15:00",
+   "total": 39704674.47,
+   "mv": 6254260.0
+  },
+  {
+   "ts": "2026-12-24 10:00",
+   "total": 39811637.9,
+   "mv": 996498.0
+  },
+  {
+   "ts": "2026-12-24 10:30",
+   "total": 39810143.9,
+   "mv": 995004.0
+  },
+  {
+   "ts": "2026-12-24 11:00",
+   "total": 39815621.9,
+   "mv": 1000482.0
+  },
+  {
+   "ts": "2026-12-24 11:30",
+   "total": 39817613.9,
+   "mv": 1002474.0
+  },
+  {
+   "ts": "2026-12-24 13:30",
+   "total": 39810641.9,
+   "mv": 995502.0
+  },
+  {
+   "ts": "2026-12-24 14:00",
+   "total": 39810649.12,
+   "mv": 4951643.0
+  },
+  {
+   "ts": "2026-12-24 14:30",
+   "total": 39809632.12,
+   "mv": 4950626.0
+  },
+  {
+   "ts": "2026-12-24 15:00",
+   "total": 39814686.12,
+   "mv": 4955680.0
+  },
+  {
+   "ts": "2026-12-25 10:00",
+   "total": 39870862.49,
+   "mv": 4017101.0
+  },
+  {
+   "ts": "2026-12-25 10:30",
+   "total": 39775810.16,
+   "mv": 2958332.0
+  },
+  {
+   "ts": "2026-12-25 11:00",
+   "total": 39790236.16,
+   "mv": 2972758.0
+  },
+  {
+   "ts": "2026-12-25 11:30",
+   "total": 39768192.16,
+   "mv": 2950714.0
+  },
+  {
+   "ts": "2026-12-25 13:30",
+   "total": 39759375.16,
+   "mv": 2941897.0
+  },
+  {
+   "ts": "2026-12-25 14:00",
+   "total": 39749049.11,
+   "mv": 3928014.0
+  },
+  {
+   "ts": "2026-12-25 14:30",
+   "total": 39755268.11,
+   "mv": 3934233.0
+  },
+  {
+   "ts": "2026-12-25 15:00",
+   "total": 39742600.11,
+   "mv": 3921565.0
+  },
+  {
+   "ts": "2026-12-28 09:26",
+   "total": 39713511.11,
+   "mv": 3892476.0
+  },
+  {
+   "ts": "2026-12-28 10:00",
+   "total": 39637452.64,
+   "mv": 1889238.0
+  },
+  {
+   "ts": "2026-12-28 10:08",
+   "total": 39635247.64,
+   "mv": 1887033.0
+  },
+  {
+   "ts": "2026-12-28 10:24",
+   "total": 39637452.64,
+   "mv": 1889238.0
+  },
+  {
+   "ts": "2026-12-28 10:25",
+   "total": 39636892.55,
+   "mv": 957261.0
+  },
+  {
+   "ts": "2026-12-28 10:33",
+   "total": 39635471.55,
+   "mv": 955840.0
+  },
+  {
+   "ts": "2026-12-28 11:03",
+   "total": 39637356.55,
+   "mv": 957725.0
+  },
+  {
+   "ts": "2026-12-28 11:33",
+   "total": 39631730.55,
+   "mv": 952099.0
+  },
+  {
+   "ts": "2026-12-28 12:57",
+   "total": 39631730.55,
+   "mv": 952099.0
+  },
+  {
+   "ts": "2026-12-28 12:58",
+   "total": 39631730.55,
+   "mv": 952099.0
+  },
+  {
+   "ts": "2026-12-28 13:00",
+   "total": 39629497.55,
+   "mv": 949866.0
+  },
+  {
+   "ts": "2026-12-28 13:02",
+   "total": 39625466.55,
+   "mv": 945835.0
+  },
+  {
+   "ts": "2026-12-28 13:03",
+   "total": 39624277.55,
+   "mv": 944646.0
+  },
+  {
+   "ts": "2026-12-28 13:04",
+   "total": 39621870.55,
+   "mv": 942239.0
+  },
+  {
+   "ts": "2026-12-28 13:05",
+   "total": 39624306.55,
+   "mv": 944675.0
+  },
+  {
+   "ts": "2026-12-28 13:06",
+   "total": 39626510.55,
+   "mv": 946879.0
+  },
+  {
+   "ts": "2026-12-28 13:07",
+   "total": 39624799.55,
+   "mv": 945168.0
+  },
+  {
+   "ts": "2026-12-28 13:08",
+   "total": 39625031.55,
+   "mv": 945400.0
+  },
+  {
+   "ts": "2026-12-28 13:09",
+   "total": 39623726.55,
+   "mv": 944095.0
+  },
+  {
+   "ts": "2026-12-28 13:10",
+   "total": 39620478.55,
+   "mv": 940847.0
+  },
+  {
+   "ts": "2026-12-28 13:12",
+   "total": 39620681.55,
+   "mv": 941050.0
+  },
+  {
+   "ts": "2026-12-28 13:13",
+   "total": 39618941.55,
+   "mv": 939310.0
+  },
+  {
+   "ts": "2026-12-28 13:14",
+   "total": 39617491.55,
+   "mv": 937860.0
+  },
+  {
+   "ts": "2026-12-28 13:15",
+   "total": 39616621.55,
+   "mv": 936990.0
+  },
+  {
+   "ts": "2026-12-28 13:16",
+   "total": 39615751.55,
+   "mv": 936120.0
+  },
+  {
+   "ts": "2026-12-28 13:17",
+   "total": 39615316.55,
+   "mv": 935685.0
+  },
+  {
+   "ts": "2026-12-28 13:18",
+   "total": 39615751.55,
+   "mv": 936120.0
+  },
+  {
+   "ts": "2026-12-28 13:19",
+   "total": 39617230.55,
+   "mv": 937599.0
+  },
+  {
+   "ts": "2026-12-28 13:33",
+   "total": 39608733.55,
+   "mv": 929102.0
+  },
+  {
+   "ts": "2026-12-28 14:03",
+   "total": 39614051.66,
+   "mv": 1934262.0
+  },
+  {
+   "ts": "2026-12-28 14:33",
+   "total": 39609241.66,
+   "mv": 1929452.0
+  },
+  {
+   "ts": "2026-12-28 15:00",
+   "total": 39609241.66,
+   "mv": 1929452.0
+  },
+  {
+   "ts": "2026-12-29 09:26",
+   "total": 39595767.66,
+   "mv": 1915978.0
+  },
+  {
+   "ts": "2026-12-29 09:27",
+   "total": 39595767.66,
+   "mv": 1915978.0
+  },
+  {
+   "ts": "2026-12-29 09:28",
+   "total": 39595767.66,
+   "mv": 1915978.0
+  },
+  {
+   "ts": "2026-12-29 09:29",
+   "total": 39595767.66,
+   "mv": 1915978.0
+  },
+  {
+   "ts": "2026-12-29 09:30",
+   "total": 39578210.66,
+   "mv": 1898421.0
+  },
+  {
+   "ts": "2026-12-29 09:31",
+   "total": 39604822.66,
+   "mv": 1925033.0
+  },
+  {
+   "ts": "2026-12-29 09:32",
+   "total": 39610843.66,
+   "mv": 1931054.0
+  },
+  {
+   "ts": "2026-12-29 09:33",
+   "total": 39600781.66,
+   "mv": 1920992.0
+  },
+  {
+   "ts": "2026-12-29 09:34",
+   "total": 39603083.66,
+   "mv": 1923294.0
+  },
+  {
+   "ts": "2026-12-29 09:36",
+   "total": 39609047.66,
+   "mv": 1929258.0
+  },
+  {
+   "ts": "2026-12-29 09:37",
+   "total": 39606257.66,
+   "mv": 1926468.0
+  },
+  {
+   "ts": "2026-12-29 09:38",
+   "total": 39609394.66,
+   "mv": 1929605.0
+  },
+  {
+   "ts": "2026-12-29 09:39",
+   "total": 39603661.66,
+   "mv": 1923872.0
+  },
+  {
+   "ts": "2026-12-29 09:40",
+   "total": 39600373.66,
+   "mv": 1920584.0
+  },
+  {
+   "ts": "2026-12-29 09:41",
+   "total": 39596854.66,
+   "mv": 1917065.0
+  },
+  {
+   "ts": "2026-12-29 09:42",
+   "total": 39598745.66,
+   "mv": 1918956.0
+  },
+  {
+   "ts": "2026-12-29 09:44",
+   "total": 39598619.66,
+   "mv": 1918830.0
+  },
+  {
+   "ts": "2026-12-29 09:45",
+   "total": 39602011.66,
+   "mv": 1922222.0
+  },
+  {
+   "ts": "2026-12-29 09:46",
+   "total": 39607309.66,
+   "mv": 1927520.0
+  },
+  {
+   "ts": "2026-12-29 09:47",
+   "total": 39608996.66,
+   "mv": 1929207.0
+  },
+  {
+   "ts": "2026-12-29 09:48",
+   "total": 39609431.66,
+   "mv": 1929642.0
+  },
+  {
+   "ts": "2026-12-29 10:03",
+   "total": 39569441.66,
+   "mv": 959682.0
+  },
+  {
+   "ts": "2026-12-29 10:33",
+   "total": 39578037.66,
+   "mv": 968278.0
+  },
+  {
+   "ts": "2026-12-29 11:03",
+   "total": 39582335.66,
+   "mv": 972576.0
+  },
+  {
+   "ts": "2026-12-29 11:33",
+   "total": 39583563.66,
+   "mv": 973804.0
+  },
+  {
+   "ts": "2026-12-29 12:57",
+   "total": 39583563.66,
+   "mv": 973804.0
+  },
+  {
+   "ts": "2026-12-29 12:58",
+   "total": 39583563.66,
+   "mv": 973804.0
+  },
+  {
+   "ts": "2026-12-29 13:00",
+   "total": 39584177.66,
+   "mv": 974418.0
+  },
+  {
+   "ts": "2026-12-29 13:01",
+   "total": 39581721.66,
+   "mv": 971962.0
+  },
+  {
+   "ts": "2026-12-29 13:03",
+   "total": 39582949.66,
+   "mv": 973190.0
+  },
+  {
+   "ts": "2026-12-29 13:04",
+   "total": 39581107.66,
+   "mv": 971348.0
+  },
+  {
+   "ts": "2026-12-29 13:05",
+   "total": 39584177.66,
+   "mv": 974418.0
+  },
+  {
+   "ts": "2026-12-29 13:06",
+   "total": 39584177.66,
+   "mv": 974418.0
+  },
+  {
+   "ts": "2026-12-29 13:07",
+   "total": 39586019.66,
+   "mv": 976260.0
+  },
+  {
+   "ts": "2026-12-29 13:08",
+   "total": 39589703.66,
+   "mv": 979944.0
+  },
+  {
+   "ts": "2026-12-29 13:09",
+   "total": 39591545.66,
+   "mv": 981786.0
+  },
+  {
+   "ts": "2026-12-29 13:10",
+   "total": 39590317.66,
+   "mv": 980558.0
+  },
+  {
+   "ts": "2026-12-29 13:11",
+   "total": 39589089.66,
+   "mv": 979330.0
+  },
+  {
+   "ts": "2026-12-29 13:13",
+   "total": 39589089.66,
+   "mv": 979330.0
+  },
+  {
+   "ts": "2026-12-29 13:14",
+   "total": 39594615.66,
+   "mv": 984856.0
+  },
+  {
+   "ts": "2026-12-29 13:15",
+   "total": 39603825.66,
+   "mv": 994066.0
+  },
+  {
+   "ts": "2026-12-29 13:16",
+   "total": 39601983.66,
+   "mv": 992224.0
+  },
+  {
+   "ts": "2026-12-29 13:17",
+   "total": 39602597.66,
+   "mv": 992838.0
+  },
+  {
+   "ts": "2026-12-29 13:18",
+   "total": 39620403.66,
+   "mv": 1010644.0
+  },
+  {
+   "ts": "2026-12-29 13:19",
+   "total": 39609351.66,
+   "mv": 999592.0
+  },
+  {
+   "ts": "2026-12-29 13:33",
+   "total": 39618561.66,
+   "mv": 1008802.0
+  },
+  {
+   "ts": "2026-12-29 14:03",
+   "total": 39609965.66,
+   "mv": 1000206.0
+  },
+  {
+   "ts": "2026-12-29 14:33",
+   "total": 39609965.66,
+   "mv": 1000206.0
+  },
+  {
+   "ts": "2026-12-29 15:00",
+   "total": 39609965.66,
+   "mv": 1000206.0
+  },
+  {
+   "ts": "2026-12-30 09:26",
+   "total": 39604439.66,
+   "mv": 994680.0
+  },
+  {
+   "ts": "2026-12-30 09:27",
+   "total": 39604439.66,
+   "mv": 994680.0
+  },
+  {
+   "ts": "2026-12-30 09:28",
+   "total": 39604439.66,
+   "mv": 994680.0
+  },
+  {
+   "ts": "2026-12-30 09:29",
+   "total": 39604439.66,
+   "mv": 994680.0
+  },
+  {
+   "ts": "2026-12-30 09:31",
+   "total": 39606281.66,
+   "mv": 996522.0
+  },
+  {
+   "ts": "2026-12-30 09:32",
+   "total": 39625929.66,
+   "mv": 1016170.0
+  },
+  {
+   "ts": "2026-12-30 09:33",
+   "total": 39628385.66,
+   "mv": 1018626.0
+  },
+  {
+   "ts": "2026-12-30 09:34",
+   "total": 39629613.66,
+   "mv": 1019854.0
+  },
+  {
+   "ts": "2026-12-30 09:35",
+   "total": 39629613.66,
+   "mv": 1019854.0
+  },
+  {
+   "ts": "2026-12-30 09:36",
+   "total": 39627157.66,
+   "mv": 1017398.0
+  },
+  {
+   "ts": "2026-12-30 09:37",
+   "total": 39617333.66,
+   "mv": 1007574.0
+  },
+  {
+   "ts": "2026-12-30 09:38",
+   "total": 39637595.66,
+   "mv": 1027836.0
+  },
+  {
+   "ts": "2026-12-30 09:40",
+   "total": 39635139.66,
+   "mv": 1025380.0
+  },
+  {
+   "ts": "2026-12-30 09:41",
+   "total": 39633297.66,
+   "mv": 1023538.0
+  },
+  {
+   "ts": "2026-12-30 09:42",
+   "total": 39646191.66,
+   "mv": 1036432.0
+  },
+  {
+   "ts": "2026-12-30 09:43",
+   "total": 39643121.66,
+   "mv": 1033362.0
+  },
+  {
+   "ts": "2026-12-30 09:44",
+   "total": 39649261.66,
+   "mv": 1039502.0
+  },
+  {
+   "ts": "2026-12-30 09:45",
+   "total": 39653559.66,
+   "mv": 1043800.0
+  },
+  {
+   "ts": "2026-12-30 09:47",
+   "total": 39648033.66,
+   "mv": 1038274.0
+  },
+  {
+   "ts": "2026-12-30 09:48",
+   "total": 39644963.66,
+   "mv": 1035204.0
+  },
+  {
+   "ts": "2026-12-30 09:49",
+   "total": 39648647.66,
+   "mv": 1038888.0
+  },
+  {
+   "ts": "2026-12-30 10:03",
+   "total": 39627771.66,
+   "mv": 1018012.0
+  },
+  {
+   "ts": "2026-12-30 10:33",
+   "total": 39668295.66,
+   "mv": 1058536.0
+  },
+  {
+   "ts": "2026-12-30 11:00",
+   "total": 39659699.66,
+   "mv": 1049940.0
+  },
+  {
+   "ts": "2026-12-30 11:03",
+   "total": 39659699.66,
+   "mv": 1049940.0
+  },
+  {
+   "ts": "2026-12-30 11:04",
+   "total": 39661541.66,
+   "mv": 1051782.0
+  },
+  {
+   "ts": "2026-12-30 11:33",
+   "total": 39664611.66,
+   "mv": 1054852.0
+  },
+  {
+   "ts": "2026-12-30 12:57",
+   "total": 39664611.66,
+   "mv": 1054852.0
+  },
+  {
+   "ts": "2026-12-30 12:58",
+   "total": 39664611.66,
+   "mv": 1054852.0
+  },
+  {
+   "ts": "2026-12-30 13:00",
+   "total": 39659085.66,
+   "mv": 1049326.0
+  },
+  {
+   "ts": "2026-12-30 13:02",
+   "total": 39656015.66,
+   "mv": 1046256.0
+  },
+  {
+   "ts": "2026-12-30 13:03",
+   "total": 39654787.66,
+   "mv": 1045028.0
+  },
+  {
+   "ts": "2026-12-30 13:04",
+   "total": 39654787.66,
+   "mv": 1045028.0
+  },
+  {
+   "ts": "2026-12-30 13:05",
+   "total": 39652331.66,
+   "mv": 1042572.0
+  },
+  {
+   "ts": "2026-12-30 13:06",
+   "total": 39653559.66,
+   "mv": 1043800.0
+  },
+  {
+   "ts": "2026-12-30 13:07",
+   "total": 39659085.66,
+   "mv": 1049326.0
+  },
+  {
+   "ts": "2026-12-30 13:08",
+   "total": 39658471.66,
+   "mv": 1048712.0
+  },
+  {
+   "ts": "2026-12-30 13:09",
+   "total": 39660313.66,
+   "mv": 1050554.0
+  },
+  {
+   "ts": "2026-12-30 13:11",
+   "total": 39660927.66,
+   "mv": 1051168.0
+  },
+  {
+   "ts": "2026-12-30 13:12",
+   "total": 39665225.66,
+   "mv": 1055466.0
+  },
+  {
+   "ts": "2026-12-30 13:13",
+   "total": 39665225.66,
+   "mv": 1055466.0
+  },
+  {
+   "ts": "2026-12-30 13:14",
+   "total": 39663383.66,
+   "mv": 1053624.0
+  },
+  {
+   "ts": "2026-12-30 13:15",
+   "total": 39663997.66,
+   "mv": 1054238.0
+  },
+  {
+   "ts": "2026-12-30 13:16",
+   "total": 39667681.66,
+   "mv": 1057922.0
+  },
+  {
+   "ts": "2026-12-30 13:17",
+   "total": 39676277.66,
+   "mv": 1066518.0
+  },
+  {
+   "ts": "2026-12-30 13:18",
+   "total": 39681189.66,
+   "mv": 1071430.0
+  },
+  {
+   "ts": "2026-12-30 13:20",
+   "total": 39681189.66,
+   "mv": 1071430.0
+  },
+  {
+   "ts": "2026-12-30 13:33",
+   "total": 39706977.66,
+   "mv": 1097218.0
+  },
+  {
+   "ts": "2026-12-30 14:03",
+   "total": 39692340.02,
+   "mv": 8058848.0
+  },
+  {
+   "ts": "2026-12-30 14:33",
+   "total": 39641187.02,
+   "mv": 8007695.0
+  },
+  {
+   "ts": "2026-12-30 15:00",
+   "total": 39661691.02,
+   "mv": 8028199.0
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "hist": {
+  "u_buy": 7737,
+  "m_buy": 3748,
+  "both": 2205,
+  "u_sell": 15671,
+  "m_sell": 25477
+ },
+ "cur": {
+  "u_buy": 1,
+  "m_buy": 2,
+  "both": 1,
+  "u_sell": 32,
+  "m_sell": 42
+ }
+}

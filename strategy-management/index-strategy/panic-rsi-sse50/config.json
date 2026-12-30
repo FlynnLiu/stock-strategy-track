@@ -1,0 +1,197 @@
+{
+  "strategy_id": "panic-rsi-sse50",
+  "name": "上证50 · 深跌 × 空头拥挤 择时策略",
+  "version": "2.0.0",
+  "universe": {
+    "symbol": "sh000016",
+    "name": "上证50",
+    "index_code": "000016"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_sse50.csv"
+  },
+  "factors": [
+    {
+      "name": "ma20",
+      "label": "20日均线",
+      "kind": "rolling_mean",
+      "source": "index_close",
+      "params": { "window": 20 }
+    },
+    {
+      "name": "px_ma20",
+      "label": "收盘价偏离MA20",
+      "kind": "ma_ratio",
+      "source": "index_close",
+      "params": { "window": 20 }
+    },
+    {
+      "name": "px_ma20_p180",
+      "label": "深跌分位",
+      "kind": "rolling_pct",
+      "source": "px_ma20",
+      "params": { "window": 180 }
+    },
+    {
+      "name": "short_ratio",
+      "label": "融券/融资余额比",
+      "kind": "ratio",
+      "source": "margin_short",
+      "params": { "on": "margin_long" }
+    },
+    {
+      "name": "short_ratio_p180",
+      "label": "空头拥挤分位",
+      "kind": "rolling_pct",
+      "source": "short_ratio",
+      "params": { "window": 180 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "or",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "px_ma20_p180", "op": "<", "threshold": 0.05 },
+          { "factor": "short_ratio_p180", "op": ">", "threshold": 0.8 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "and",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "px_ma20_p180", "op": ">", "threshold": 0.7 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：上证50 指数（000016）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "卡玛 {metrics.卡玛比率:num2}" },
+      { "label": "深跌分位", "from": "state.px_ma20_p180", "fmt": "num3", "note": "买入需 &lt; 0.05　卖出需 &gt; 0.70" },
+      { "label": "空头拥挤分位", "from": "state.short_ratio_p180", "fmt": "num3", "note": "买入需 &gt; 0.80" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "换手 {metrics.换手次数:int} 次" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有上证50）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "上证50", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "信号分位",
+        "height": 260,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "深跌分位 &lt; 0.05 <b>或</b> 空头拥挤分位 &gt; 0.80 → 买入（两者任一成立）；深跌分位 &gt; 0.70 → 卖出。<b>注意</b>：空头腿可与卖腿同日成立 → 按「冲突清仓」处理（等价于「空头腿在价格偏高时失效」）。",
+        "hlines": [
+          { "v": 0.05, "color": "#d64541", "label": "深跌买入 0.05" },
+          { "v": 0.8, "color": "#00a06b", "label": "空头拥挤买入 0.80" },
+          { "v": 0.7, "color": "#3b7dd8", "label": "卖出 0.70（亦为冲突否决线）" }
+        ],
+        "series": [
+          { "col": "px_ma20_p180", "label": "深跌分位（价格偏离MA20·180日）", "color": "#d64541", "w": 1.9, "dp": 3 },
+          { "col": "short_ratio_p180", "label": "空头拥挤分位（融券/融资·180日）", "color": "#00a06b", "w": 1.6, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "原始指标",
+        "height": 240,
+        "desc": "收盘价偏离MA20＝收盘价 / 20日均线 − 1（越低＝跌得越深，均值回归的输入）；融券/融资余额比＝上交所全市场融券余量金额 / 融资余额（空头相对拥挤度）。⚠️ 两融为**交易所全市场口径的代理变量**，非上证50 成分股口径。",
+        "series": [
+          { "col": "px_ma20", "label": "收盘价偏离MA20", "color": "#d64541", "w": 1.7, "dp": 4 },
+          { "col": "short_ratio", "label": "融券/融资余额比（上交所全市场）", "color": "#00a06b", "w": 1.5, "dp": 4 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-rsi-sse50 · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "px_ma20_p180", "factor": "px_ma20_p180", "label": "深跌分位" },
+      { "key": "px_ma20", "factor": "px_ma20", "label": "收盘价偏离MA20" },
+      { "key": "short_ratio_p180", "factor": "short_ratio_p180", "label": "空头拥挤分位" },
+      { "key": "short_ratio", "factor": "short_ratio", "label": "融券/融资余额比" }
+    ],
+    "checks": [
+      { "key": "px_ma20_p180", "label": "深跌分位 < 0.05", "op": "<", "threshold": 0.05, "rule": "buy" },
+      { "key": "short_ratio_p180", "label": "空头拥挤分位 > 0.80", "op": ">", "threshold": 0.8, "rule": "buy" },
+      { "key": "px_ma20_p180", "label": "深跌分位 > 0.70", "op": ">", "threshold": 0.7, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：上证50 · 深跌 × 空头拥挤 择时　【v2.0.0 · 2026-10-17 探针重做后换腿；目录/ID 沿用历史命名】",
+      "口径：收盘价偏离MA20 的 180 日分位 < 0.05（深跌抄底）**或** 融券/融资余额比的 180 日分位 > 0.80（空头拥挤见底）→ 买入；偏离MA20 分位 > 0.70 → 卖出",
+      "★ 本项目首个「活跃冲突」策略：空头腿可与卖腿同日成立 → conflict=flat 生效（等价于空头腿在价格偏高时失效）。实测 flat/sell 时委托夏普 1.338，priority/buy 时仅 0.090。",
+      "适用标的：**大盘股**（上证50、沪深300）；中证1000 及以上小盘不适用（跨市场 8 市中 4 市为正，呈市值梯度）",
+      "长期检验：2018-09-17 ~ 2023-04-25（1106 天，信号完全预热后）年化 10.64%、夏普 0.793、超额 +8.89pp",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "上证50 指数（000016）"],
+      ["买入条件", "深跌分位 **严格小于 0.05** **或** 空头拥挤分位 **严格大于 0.80**（任一成立即买）"],
+      ["卖出条件", "深跌分位 **严格大于 0.70**"],
+      ["冲突处理", "买入与卖出同日成立 → **清仓转空仓**（本项目首个真会触发的冲突）"],
+      ["因子窗口", "180 个交易日滚动分位（约 8.5 个月）"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交"],
+      ["适用标的", "**大盘股**（上证50、沪深300）；小盘不适用"],
+      ["已知局限", "① 委托年化/夏普低于 v1.0.0（13.44%/1.646），换取 1106 天可验证的区间外 ② 跨市场 4/8 ③ 两融为交易所全市场口径的代理变量 ④ 执行延迟有凹陷（lag3 → 7.18%）"],
+      ["回测区间", "2023-04-26 至今"]
+    ]
+  }
+}

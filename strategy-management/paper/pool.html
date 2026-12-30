@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>底池 · 按策略看模拟盘</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f8fb;color:#1f2937;font-size:12.5px;line-height:1.5;
+  font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;
+  padding:12px 14px 30px}
+:root{--panel:#fff;--line:#e3e8ef;--sec:#5b6b7f;--muted:#97a3b4;--blue:#185FA5;
+  --red:#d64541;--green:#12864a}
+.up{color:var(--red)}.dn{color:var(--green)}.muted{color:var(--muted)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:11px 14px;margin-bottom:10px}
+h2{font-size:14px;font-weight:700;margin-bottom:3px}
+.sub{font-size:11px;color:var(--muted);margin-bottom:9px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:10px}
+.kpi{background:#fbfcfe;border:1px solid var(--line);border-radius:8px;padding:8px 11px}
+.kl{font-size:10.5px;color:var(--muted)}
+.kv{font-size:17px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+.kv.up{color:var(--red)}.kv.dn{color:var(--green)}
+.kn{font-size:10px;color:var(--muted);margin-top:1px}
+table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600;color:var(--sec);padding:6px 7px;font-size:10.5px;
+  border-bottom:1px solid var(--line);background:#fbfcfe;white-space:nowrap}
+th.num,td.num{text-align:right}
+td{padding:5px 7px;border-bottom:1px solid #f2f5f9}
+tr:last-child td{border-bottom:none}
+tr.tot td{border-top:2px solid var(--line);font-weight:700;background:#fcfdff}
+.nm{font-weight:600;white-space:nowrap}
+.cd{font-size:10px;color:var(--muted);margin-left:5px}
+.tag{display:inline-block;font-size:10px;line-height:1.6;padding:0 6px;border-radius:4px;
+  border:1px solid transparent}
+.tag.red{background:#fdeceb;color:#a8342f;border-color:#f6d5d2}
+.tag.gray{background:#f4f6f9;color:#7b8798;border-color:#e6eaf0}
+.tag.blue{background:#eef4fd;color:#1c4f88;border-color:#d6e4f8}
+.note{font-size:10.5px;color:var(--muted);line-height:1.8;margin-top:9px;
+  padding-top:8px;border-top:1px dashed var(--line)}
+.note b{color:var(--sec)}
+h3{font-size:12.5px;font-weight:700;margin:14px 0 6px;color:#1f2937}
+.scroll{overflow-x:auto}
+table.monthly{min-width:700px}
+table.matrix{min-width:840px}
+td.mo{font-weight:600;white-space:nowrap}
+.mo .star{color:var(--muted);font-weight:400;margin-left:2px}
+td.amt{white-space:nowrap}
+@media (max-width:1000px){.kpis{grid-template-columns:1fr}}
+</style></head><body>
+<div class="box">
+  <h2>底池 · 按策略看模拟盘表现</h2>
+  <div class="sub">基线 = 2026-09-30 <b>开盘价</b>买入持有不动（用<b>指数点位</b>，与账本同口径）；
+    每户本金 100,000；超额 = 策略收益 − 基线收益</div>
+  <div class="kpis">
+  <div class="kpi"><div class="kl">合计权益</div>
+    <div class="kv">583,928</div>
+    <div class="kn">本金 600,000 · 6 条策略</div></div>
+  <div class="kpi"><div class="kl">策略收益</div>
+    <div class="kv dn">-2.68%</div>
+    <div class="kn">金额 -16,072</div></div>
+  <div class="kpi"><div class="kl">基线（2026-09-30 开盘买入持有）</div>
+    <div class="kv dn">-16.50%</div>
+    <div class="kn">金额 -99,011（按指数点位）</div></div>
+  <div class="kpi"><div class="kl">超额</div>
+    <div class="kv up">+13.82%</div>
+    <div class="kn">金额 +82,939 · 持仓 1/6</div></div>
+</div>
+  <table>
+    <thead><tr><th>标的（指数）</th><th>策略</th><th>仓位</th>
+      <th class="num">策略收益</th><th class="num">09-30 开盘</th>
+      <th class="num">现指数</th><th class="num">基线收益</th>
+      <th class="num">超额</th><th class="num">最大回撤</th>
+      <th class="num">成交</th><th class="num">数据日</th></tr></thead>
+    <tbody><tr>
+  <td class="nm">科创50<span class="cd">sh000688</span></td>
+  <td class="muted">科创50 · 量能×动量 OR 共振 择时策略</td>
+  <td><span class="tag gray">空仓</span></td>
+  <td class="num up">+5.72%</td>
+  <td class="num">1,576.51</td>
+  <td class="num">1,217.91</td>
+  <td class="num dn">-22.75%</td>
+  <td class="num up">+28.46%</td>
+  <td class="num dn">-14.76%</td>
+  <td class="num">2</td>
+  <td class="num muted">12-30</td>
+</tr><tr>
+  <td class="nm">创业板指<span class="cd">sz399006</span></td>
+  <td class="muted">创业板指 · 量能双共振 择时策略</td>
+  <td><span class="tag gray">空仓</span></td>
+  <td class="num dn">-11.49%</td>
+  <td class="num">3,164.70</td>
+  <td class="num">2,195.34</td>
+  <td class="num dn">-30.63%</td>
+  <td class="num up">+19.14%</td>
+  <td class="num dn">-11.76%</td>
+  <td class="num">4</td>
+  <td class="num muted">12-30</td>
+</tr><tr>
+  <td class="nm">中证1000<span class="cd">sh000852</span></td>
+  <td class="muted">中证1000 · 放量择时策略</td>
+  <td><span class="tag gray">空仓</span></td>
+  <td class="num dn">-4.68%</td>
+  <td class="num">7,361.15</td>
+  <td class="num">5,879.39</td>
+  <td class="num dn">-20.13%</td>
+  <td class="num up">+15.45%</td>
+  <td class="num dn">-12.70%</td>
+  <td class="num">8</td>
+  <td class="num muted">12-30</td>
+</tr><tr>
+  <td class="nm">中证500<span class="cd">sh000905</span></td>
+  <td class="muted">中证500 · 量能 × 基差 双确认 择时策略</td>
+  <td><span class="tag gray">空仓</span></td>
+  <td class="num dn">-3.93%</td>
+  <td class="num">7,469.05</td>
+  <td class="num">6,311.39</td>
+  <td class="num dn">-15.50%</td>
+  <td class="num up">+11.57%</td>
+  <td class="num dn">-12.41%</td>
+  <td class="num">8</td>
+  <td class="num muted">12-30</td>
+</tr><tr>
+  <td class="nm">沪深300<span class="cd">sh000300</span></td>
+  <td class="muted">沪深300 · IVR恐慌 × 现货放量 择时策略</td>
+  <td><span class="tag gray">空仓</span></td>
+  <td class="num dn">-2.30%</td>
+  <td class="num">4,356.80</td>
+  <td class="num">3,950.52</td>
+  <td class="num dn">-9.33%</td>
+  <td class="num up">+7.03%</td>
+  <td class="num dn">-3.13%</td>
+  <td class="num">2</td>
+  <td class="num muted">12-30</td>
+</tr><tr>
+  <td class="nm">上证50<span class="cd">sh000016</span></td>
+  <td class="muted">上证50 · 深跌 × 空头拥挤 择时策略</td>
+  <td><span class="tag red">满仓</span></td>
+  <td class="num up">+0.61%</td>
+  <td class="num">2,814.12</td>
+  <td class="num">2,794.99</td>
+  <td class="num dn">-0.68%</td>
+  <td class="num up">+1.29%</td>
+  <td class="num dn">-3.49%</td>
+  <td class="num">7</td>
+  <td class="num muted">12-30</td>
+</tr><tr class="tot">
+  <td>合计</td><td></td><td></td>
+  <td class="num dn">-2.68%</td><td></td><td></td>
+  <td class="num dn">-16.50%</td>
+  <td class="num up">+13.82%</td>
+  <td></td><td class="num">31</td><td></td>
+</tr></tbody>
+  </table>
+  <div class="note">
+    · <b>为什么基线用指数而不是 ETF</b>：本模块账本的 close 就是指数点位
+      （如科创50 = 1530.006），shares 是「份」不是股。换 ETF 价会让实际与基线
+      不在同一条价格线上（科创50 2026-09-30 开盘 1576.5 / 收盘 1530.0，差 3%）。<br>
+    · <b>为什么基线用开盘价</b>：策略在 9-30 收盘后出信号、T+1 开盘成交，
+      所以「同一时点能买入」的对照就是 9-30 开盘价买入持有。<br>
+    · <b>超额为负</b>说明该策略在这段时间不如「什么都不做」；
+      持仓比例低时（空仓期）在上涨行情里必然跑输，这是择时策略的固有代价。
+  </div>
+  
+</div>
+<div class="box">
+  <h2>按月收益汇总</h2>
+  <div class="sub">月收益 = 当月末权益 / 上月末权益 − 1；首个统计月起点 = 2026-09-30 初始本金，
+    与基线「2026-09-30 开盘价买入持有」同起点；底池月度合计按 6 户权益加总计算（权益加权）</div>
+  <div class="scroll"><table class="monthly">
+    <thead><tr><th>月份</th>
+      <th class="num">策略收益</th><th class="num">基线收益</th><th class="num">超额</th>
+      <th class="num">策略盈亏（元）</th><th class="num">超额金额（元）</th>
+      <th class="num">月末合计权益</th></tr></thead>
+    <tbody><tr>
+  <td class="mo">2026-10</td>
+  <td class="num dn">-6.02%</td>
+  <td class="num dn">-15.60%</td>
+  <td class="num up">+9.58%</td>
+  <td class="num amt dn">-36,108</td>
+  <td class="num amt up">+57,478</td>
+  <td class="num">563,892</td>
+</tr><tr>
+  <td class="mo">2026-11</td>
+  <td class="num up">+8.70%</td>
+  <td class="num up">+6.51%</td>
+  <td class="num up">+2.19%</td>
+  <td class="num amt up">+49,077</td>
+  <td class="num amt up">+16,112</td>
+  <td class="num">612,969</td>
+</tr><tr>
+  <td class="mo">2026-12<span class="star">*</span></td>
+  <td class="num dn">-4.74%</td>
+  <td class="num dn">-7.12%</td>
+  <td class="num up">+2.38%</td>
+  <td class="num amt dn">-29,041</td>
+  <td class="num amt up">+9,349</td>
+  <td class="num">583,928</td>
+</tr><tr class="tot">
+  <td>累计（复利）</td>
+  <td class="num dn">-2.68%</td>
+  <td class="num dn">-16.50%</td>
+  <td class="num up">+13.82%</td>
+  <td class="num amt">-16,072</td>
+  <td class="num amt">+82,939</td>
+  <td class="num">583,928</td>
+</tr></tbody>
+  </table></div>
+  <h3>各策略月度收益</h3>
+  <div class="scroll"><table class="matrix">
+    <thead><tr><th>月份</th><th class="num">科创50</th><th class="num">创业板指</th><th class="num">中证1000</th><th class="num">中证500</th><th class="num">沪深300</th><th class="num">上证50</th>
+      <th class="num">底池合计</th><th class="num">基线</th><th class="num">超额</th></tr></thead>
+    <tbody><tr>
+  <td class="mo">2026-10</td><td class="num ">+0.00%</td><td class="num dn">-6.34%</td><td class="num dn">-12.70%</td><td class="num dn">-11.91%</td><td class="num dn">-2.28%</td><td class="num dn">-2.88%</td>
+  <td class="num dn"><b>-6.02%</b></td>
+  <td class="num dn">-15.60%</td>
+  <td class="num up">+9.58%</td>
+</tr><tr>
+  <td class="mo">2026-11</td><td class="num up">+23.40%</td><td class="num up">+4.08%</td><td class="num up">+11.03%</td><td class="num up">+9.99%</td><td class="num dn">-0.02%</td><td class="num up">+3.55%</td>
+  <td class="num up"><b>+8.70%</b></td>
+  <td class="num up">+6.51%</td>
+  <td class="num up">+2.19%</td>
+</tr><tr>
+  <td class="mo">2026-12<span class="star">*</span></td><td class="num dn">-14.33%</td><td class="num dn">-9.21%</td><td class="num dn">-1.65%</td><td class="num dn">-0.84%</td><td class="num ">+0.00%</td><td class="num up">+0.03%</td>
+  <td class="num dn"><b>-4.74%</b></td>
+  <td class="num dn">-7.12%</td>
+  <td class="num up">+2.38%</td>
+</tr><tr class="tot">
+  <td>累计（复利）</td><td class="num up">+5.72%</td><td class="num dn">-11.49%</td><td class="num dn">-4.68%</td><td class="num dn">-3.93%</td><td class="num dn">-2.30%</td><td class="num up">+0.61%</td>
+  <td class="num dn">-2.68%</td>
+  <td class="num dn">-16.50%</td>
+  <td class="num up">+13.82%</td>
+</tr></tbody>
+  </table></div>
+  <div class="note">
+    · <b>带 * 为最新月份（月内至今，截至 12-30）</b>，未满整月；此前月份为完整自然月。<br>
+    · 月收益与累计收益是复利关系：各月 (1+月收益) 连乘 − 1 ≈ 累计收益；
+      「累计（复利）」行直接取期末权益 ÷ 初始本金 − 1，与上方合计口径一致。<br>
+    · 基线月收益用 <code>equity.csv</code> 的 <code>benchmark</code>（指数点位，9-30 开盘 = 100,000）按同法计算；
+      超额 = 策略月收益 − 基线月收益，超额金额 = 策略盈亏 − 基线盈亏。
+  </div>
+</div>
+</body></html>

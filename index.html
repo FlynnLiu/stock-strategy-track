@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stock-strategy-track · 波段与策略追踪工作台</title>
+<style>
+  :root {
+    --bg: #f6f8fb; --panel: #ffffff; --line: #e3e8ef;
+    --text: #1f2937; --sec: #5b6b7f; --muted: #97a3b4; --accent: #2f5fd0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: var(--bg); color: var(--text); height: 100vh; display: flex; flex-direction: column;
+  }
+
+  /* ── 顶栏 ── */
+  .header { background: var(--panel); border-bottom: 1px solid var(--line); flex-shrink: 0; }
+  .bar { display: flex; align-items: baseline; gap: 10px; padding: 11px 20px 0; }
+  .bar h1 { font-size: 17px; font-weight: 700; letter-spacing: .01em; }
+  .bar h1 .thin { font-weight: 400; color: var(--muted); }
+  .bar .spacer { flex: 1; }
+  .actions { display: flex; gap: 6px; }
+  .act {
+    font-family: inherit; font-size: 11.5px; color: var(--sec); cursor: pointer;
+    background: #fff; border: 1px solid var(--line); border-radius: 6px;
+    padding: 4px 9px; line-height: 1.5; white-space: nowrap;
+  }
+  .act:hover { color: var(--accent); border-color: #c7d5ee; background: #f7faff; }
+
+  .sub { font-size: 11.5px; color: var(--sec); padding: 5px 20px 0; line-height: 1.6; }
+  .sub b { font-weight: 600; color: var(--text); }
+  .sub .cmd { color: var(--accent); }
+
+  /* ── Tab 栏（含分组标签）── */
+  .tabs {
+    display: flex; align-items: center; gap: 2px; margin-top: 8px;
+    padding: 0 14px; overflow-x: auto; scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .grp {
+    font-size: 10px; font-weight: 600; letter-spacing: .08em; color: var(--muted);
+    padding: 0 10px 0 12px; white-space: nowrap; flex: none;
+    border-left: 1px solid var(--line); margin-left: 4px;
+  }
+  .grp:first-child { border-left: none; margin-left: 0; padding-left: 2px; }
+  .tab {
+    font-family: inherit; font-size: 13px; color: var(--sec); cursor: pointer; flex: none;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    padding: 8px 14px 9px; white-space: nowrap; transition: color .15s, border-color .15s;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+
+  /* ── 内容区 ── */
+  .content { flex: 1; overflow: hidden; position: relative; }
+  .content iframe { width: 100%; height: 100%; border: none; display: none; background: var(--bg); }
+  .content iframe.active { display: block; }
+
+  .fallback { padding: 24px; font-size: 13px; line-height: 2; }
+  .fallback a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="bar">
+    <h1>stock-strategy-track <span class="thin">· 波段与策略追踪工作台</span></h1>
+    <div class="spacer"></div>
+    <div class="actions">
+      <button class="act" id="btn-reload" title="重新加载当前模块（数据更新后用它避开浏览器缓存）">↻ 刷新</button>
+      <button class="act" id="btn-open" title="在浏览器新标签页中打开当前模块">↗ 新窗口</button>
+    </div>
+  </div>
+  <div class="sub" id="subline"></div>
+  <div class="tabs" id="tabs"></div>
+</div>
+
+<div class="content" id="content"></div>
+
+<noscript>
+  <div class="fallback">
+    <p>该汇总页需要启用 JavaScript 才能切换 Tab。也可直接打开各模块页面：</p>
+    <p>
+      <a href="point-track/index.html">波段追踪</a>　·　
+      <a href="strategy-management/index.html">策略追踪</a>
+    </p>
+  </div>
+</noscript>
+
+<script>
+// 新增模块只需在此追加一项。字段：
+//   group 分组（相邻同组共用左侧组名标签）　name Tab 显示名　src 子页面相对路径
+//   desc  副标题描述　cmd 更新命令词（显示用）
+// ⚠️ 每个模块都是**独立完整页面**，本页只做 iframe 嵌套，不复制其内容；
+//    子模块内部（如策略追踪的多页导航）由其自己的汇总页管理，本页不感知。
+var MODULES = [
+  { group: '波段与策略', name: '波段追踪', src: 'point-track/index.html',
+    desc: '波段点：39 只个股（100 万/只，合计 3900 万）× 策略1（5日线）/ 策略2（5日线防贴顶+ATR止损）/ 策略3（60min）/ 策略4（资金流CMF）· 四本模拟仓并行（起点 12-07）· 116 只四策略回测对比 · 个股指标详情页',
+    cmd: '启动波段追踪 / 停止波段追踪', cmdSuffix: '（cd point-track && python service.py start / stop，端口 8775）' },
+
+  { group: '波段与策略', name: '策略追踪', src: 'strategy-management/index.html',
+    desc: '6 个指数择时策略：上证50 / 沪深300 / 中证500 / 中证1000 / 创业板指 / 科创50 · 模拟盘基准 2026-09-30 · 回测自 2023-04-26 · 含按月收益汇总',
+    cmd: '更新策略信号', cmdSuffix: '（cd strategy-management && python update_all.py all）' }
+];
+
+var tabsEl = document.getElementById('tabs');
+var contentEl = document.getElementById('content');
+var sublineEl = document.getElementById('subline');
+var current = 0;
+
+// ── 构建 Tab 与 iframe ──
+MODULES.forEach(function (m, i) {
+  // 组名标签：只在每组的第一个模块前插入
+  if (i === 0 || MODULES[i - 1].group !== m.group) {
+    var g = document.createElement('span');
+    g.className = 'grp';
+    g.textContent = m.group;
+    tabsEl.appendChild(g);
+  }
+
+  var btn = document.createElement('button');
+  btn.className = 'tab' + (i === 0 ? ' active' : '');
+  btn.type = 'button';
+  btn.textContent = m.name;
+  btn.title = m.desc;
+  btn.dataset.idx = i;              // ⚠️ 用 data-idx 定位，不靠 tab 的 DOM 序号（组名标签会打乱序号）
+  btn.addEventListener('click', function () { switchTab(i); });
+  tabsEl.appendChild(btn);
+
+  var frame = document.createElement('iframe');
+  frame.id = 'frame-' + i;
+  frame.src = m.src;                // 全部预加载：切换零延迟，各模块内部状态也得以保留
+  frame.title = m.name;
+  frame.setAttribute('loading', 'eager');
+  if (i === 0) frame.className = 'active';
+  contentEl.appendChild(frame);
+});
+
+// ── 切换 ──
+function switchTab(i) {
+  if (i < 0 || i >= MODULES.length) return;
+  current = i;
+
+  // 只遍历 .tab 按钮（跳过 .grp 组名标签），用 dataset.idx 对应模块
+  tabsEl.querySelectorAll('.tab').forEach(function (el) {
+    el.classList.toggle('active', Number(el.dataset.idx) === i);
+  });
+  Array.prototype.forEach.call(contentEl.children, function (el, j) {
+    el.classList.toggle('active', j === i);
+  });
+  // 切回 Tab 时通知子页检查墙上时钟（盘中追踪页内部已限制：仅在交易日自动刷新窗口内才补读，非窗口期忽略）
+  try {
+    var _f = contentEl.children[i];
+    if (_f && _f.contentWindow) _f.contentWindow.postMessage('realtime-resume', '*');
+  } catch (e) {}
+  renderSubline();
+}
+
+function renderSubline() {
+  var m = MODULES[current];
+  sublineEl.innerHTML =
+    m.desc + '　｜　命令词：<span class="cmd">' + m.cmd + '</span>' + (m.cmdSuffix != null ? m.cmdSuffix : '（只更新本模块）');
+}
+
+// ── 刷新当前模块：重建 iframe 节点以强制重新请求（file:// 下 location.reload 可能被拦）──
+document.getElementById('btn-reload').addEventListener('click', function () {
+  var old = contentEl.children[current];
+  if (!old) return;
+  var fresh = old.cloneNode(false);   // 保留 id/src/title/class
+  old.parentNode.replaceChild(fresh, old);
+});
+
+// ── 新窗口打开当前模块 ──
+document.getElementById('btn-open').addEventListener('click', function () {
+  window.open(MODULES[current].src, '_blank');
+});
+
+renderSubline();
+</script>
+</body>
+</html>

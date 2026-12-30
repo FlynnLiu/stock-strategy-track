@@ -1,0 +1,396 @@
+{
+ "meta": {
+  "note": "回测扩展标的（与 watchlist.json 合并按 code 去重；2026-12-26 盛达资源/江西铜业 移入底池、盛和资源新增入底池；同日早先 复旦微电/德赛西威/海目星/先导智能 移入、三安光电移入、百润股份新增：116 全集 = 底池 39 + 本扩展 77）。扩展只进回测/排序页，不进底池/实时/模拟仓。",
+  "updated": "2026-12-26",
+  "n_listed": 77,
+  "n_total_backtest": 116,
+  "unit_note": "回测每只独立 100 万本金，与底池模拟仓额度一致"
+ },
+ "stocks": [
+  {
+   "code": "000426",
+   "name": "兴业银锡",
+   "kind": "stock"
+  },
+  {
+   "code": "301536",
+   "name": "星宸科技",
+   "kind": "stock"
+  },
+  {
+   "code": "688322",
+   "name": "奥比中光",
+   "kind": "stock"
+  },
+  {
+   "code": "601869",
+   "name": "长飞光纤",
+   "kind": "stock"
+  },
+  {
+   "code": "300502",
+   "name": "新易盛",
+   "kind": "stock"
+  },
+  {
+   "code": "002384",
+   "name": "东山精密",
+   "kind": "stock"
+  },
+  {
+   "code": "600584",
+   "name": "长电科技",
+   "kind": "stock"
+  },
+  {
+   "code": "002281",
+   "name": "光迅科技",
+   "kind": "stock"
+  },
+  {
+   "code": "002916",
+   "name": "深南电路",
+   "kind": "stock"
+  },
+  {
+   "code": "002463",
+   "name": "沪电股份",
+   "kind": "stock"
+  },
+  {
+   "code": "603127",
+   "name": "昭衍新药",
+   "kind": "stock"
+  },
+  {
+   "code": "002164",
+   "name": "宁波东力",
+   "kind": "stock"
+  },
+  {
+   "code": "688787",
+   "name": "海天瑞声",
+   "kind": "stock"
+  },
+  {
+   "code": "003021",
+   "name": "兆威机电",
+   "kind": "stock"
+  },
+  {
+   "code": "002979",
+   "name": "雷赛智能",
+   "kind": "stock"
+  },
+  {
+   "code": "688498",
+   "name": "源杰科技",
+   "kind": "stock"
+  },
+  {
+   "code": "300054",
+   "name": "鼎龙股份",
+   "kind": "stock"
+  },
+  {
+   "code": "688256",
+   "name": "寒武纪",
+   "kind": "stock"
+  },
+  {
+   "code": "301313",
+   "name": "凡拓数创",
+   "kind": "stock"
+  },
+  {
+   "code": "603713",
+   "name": "密尔克卫",
+   "kind": "stock"
+  },
+  {
+   "code": "601168",
+   "name": "西部矿业",
+   "kind": "stock"
+  },
+  {
+   "code": "603993",
+   "name": "洛阳钼业",
+   "kind": "stock"
+  },
+  {
+   "code": "000960",
+   "name": "锡业股份",
+   "kind": "stock"
+  },
+  {
+   "code": "603186",
+   "name": "华正新材",
+   "kind": "stock"
+  },
+  {
+   "code": "002353",
+   "name": "杰瑞股份",
+   "kind": "stock"
+  },
+  {
+   "code": "688578",
+   "name": "艾力斯",
+   "kind": "stock"
+  },
+  {
+   "code": "688331",
+   "name": "荣昌生物",
+   "kind": "stock"
+  },
+  {
+   "code": "002821",
+   "name": "凯莱英",
+   "kind": "stock"
+  },
+  {
+   "code": "688131",
+   "name": "皓元医药",
+   "kind": "stock"
+  },
+  {
+   "code": "688026",
+   "name": "洁特生物",
+   "kind": "stock"
+  },
+  {
+   "code": "601689",
+   "name": "拓普集团",
+   "kind": "stock"
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "kind": "stock"
+  },
+  {
+   "code": "688008",
+   "name": "澜起科技",
+   "kind": "stock"
+  },
+  {
+   "code": "603986",
+   "name": "兆易创新",
+   "kind": "stock"
+  },
+  {
+   "code": "000021",
+   "name": "深科技",
+   "kind": "stock"
+  },
+  {
+   "code": "002837",
+   "name": "英维克",
+   "kind": "stock"
+  },
+  {
+   "code": "002851",
+   "name": "麦格米特",
+   "kind": "stock"
+  },
+  {
+   "code": "688102",
+   "name": "斯瑞新材",
+   "kind": "stock"
+  },
+  {
+   "code": "688981",
+   "name": "中芯国际",
+   "kind": "stock"
+  },
+  {
+   "code": "603203",
+   "name": "快克智能",
+   "kind": "stock"
+  },
+  {
+   "code": "688072",
+   "name": "拓荆科技",
+   "kind": "stock"
+  },
+  {
+   "code": "688012",
+   "name": "中微公司",
+   "kind": "stock"
+  },
+  {
+   "code": "300857",
+   "name": "协创数据",
+   "kind": "stock"
+  },
+  {
+   "code": "603629",
+   "name": "利通电子",
+   "kind": "stock"
+  },
+  {
+   "code": "000938",
+   "name": "紫光股份",
+   "kind": "stock"
+  },
+  {
+   "code": "000977",
+   "name": "浪潮信息",
+   "kind": "stock"
+  },
+  {
+   "code": "300726",
+   "name": "宏达电子",
+   "kind": "stock"
+  },
+  {
+   "code": "002636",
+   "name": "金安国纪",
+   "kind": "stock"
+  },
+  {
+   "code": "688293",
+   "name": "奥浦迈",
+   "kind": "stock"
+  },
+  {
+   "code": "002428",
+   "name": "云南锗业",
+   "kind": "stock"
+  },
+  {
+   "code": "300408",
+   "name": "三环集团",
+   "kind": "stock"
+  },
+  {
+   "code": "688825",
+   "name": "长鑫科技",
+   "kind": "stock"
+  },
+  {
+   "code": "688099",
+   "name": "晶晨股份",
+   "kind": "stock"
+  },
+  {
+   "code": "688507",
+   "name": "索辰科技",
+   "kind": "stock"
+  },
+  {
+   "code": "300496",
+   "name": "中科创达",
+   "kind": "stock"
+  },
+  {
+   "code": "002602",
+   "name": "世纪华通",
+   "kind": "stock"
+  },
+  {
+   "code": "300058",
+   "name": "蓝色光标",
+   "kind": "stock"
+  },
+  {
+   "code": "688111",
+   "name": "金山办公",
+   "kind": "stock"
+  },
+  {
+   "code": "300033",
+   "name": "同花顺",
+   "kind": "stock"
+  },
+  {
+   "code": "600570",
+   "name": "恒生电子",
+   "kind": "stock"
+  },
+  {
+   "code": "301171",
+   "name": "易点天下",
+   "kind": "stock"
+  },
+  {
+   "code": "603083",
+   "name": "剑桥科技",
+   "kind": "stock"
+  },
+  {
+   "code": "600487",
+   "name": "亨通光电",
+   "kind": "stock"
+  },
+  {
+   "code": "002436",
+   "name": "兴森科技",
+   "kind": "stock"
+  },
+  {
+   "code": "002156",
+   "name": "通富微电",
+   "kind": "stock"
+  },
+  {
+   "code": "688137",
+   "name": "近岸蛋白",
+   "kind": "stock"
+  },
+  {
+   "code": "688046",
+   "name": "药康生物",
+   "kind": "stock"
+  },
+  {
+   "code": "002600",
+   "name": "领益智造",
+   "kind": "stock"
+  },
+  {
+   "code": "301261",
+   "name": "恒工精密",
+   "kind": "stock"
+  },
+  {
+   "code": "002653",
+   "name": "海思科",
+   "kind": "stock"
+  },
+  {
+   "code": "300373",
+   "name": "扬杰科技",
+   "kind": "stock"
+  },
+  {
+   "code": "002703",
+   "name": "浙江世宝",
+   "kind": "stock"
+  },
+  {
+   "code": "300073",
+   "name": "当升科技",
+   "kind": "stock"
+  },
+  {
+   "code": "603501",
+   "name": "豪威集团",
+   "kind": "stock"
+  },
+  {
+   "code": "002074",
+   "name": "国轩高科",
+   "kind": "stock"
+  },
+  {
+   "code": "300059",
+   "name": "东方财富",
+   "kind": "stock"
+  },
+  {
+   "code": "600703",
+   "name": "三安光电",
+   "kind": "stock"
+  }
+ ]
+}

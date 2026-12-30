@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "note": "ETF 候选池。⚠️ 刻意与 watchlist.json 分离：不进模拟仓、不进买卖池、不被 service 轮询。仅用于回测评估。数据由 fetch_etf.py 抓取到 data/{code}.json。",
+  "updated": "2026-11-28",
+  "limit_note": "limit_pct 依据交易所规则：跟踪创业板/科创板指数的 ETF 为 20%，其余 10%。fetch_etf.py 会用实测最大单日涨跌校验并报警。",
+  "split_note": "ETF 份额折算（净值归一）会让不复权数据出现 -60% 级假暴跌，fetch_etf.py 会自动检测并前复权修正，折算日与比例记录在 data/{code}.json 的 splits 字段。"
+ },
+ "etfs": [
+  {"code": "563230", "name": "卫星ETF富国", "category": "板块", "limit_pct": 0.10},
+  {"code": "159992", "name": "创新药ETF银华", "category": "板块", "limit_pct": 0.10},
+  {"code": "159583", "name": "通信ETF富国", "category": "板块", "limit_pct": 0.10},
+  {"code": "159530", "name": "机器人ETF易方达", "category": "板块", "limit_pct": 0.10},
+  {"code": "159558", "name": "半导体设备ETF易方达", "category": "板块", "limit_pct": 0.10},
+  {"code": "588200", "name": "科创芯片ETF嘉实", "category": "板块", "limit_pct": 0.20},
+  {"code": "588170", "name": "科创半导体ETF华夏", "category": "板块", "limit_pct": 0.20},
+
+  {"code": "159967", "name": "创业板成长ETF华夏", "category": "指数", "limit_pct": 0.20},
+  {"code": "588020", "name": "科创成长ETF易方达", "category": "指数", "limit_pct": 0.20},
+  {"code": "512100", "name": "中证1000ETF南方", "category": "指数", "limit_pct": 0.10},
+  {"code": "510500", "name": "中证500ETF南方", "category": "指数", "limit_pct": 0.10}
+ ]
+}

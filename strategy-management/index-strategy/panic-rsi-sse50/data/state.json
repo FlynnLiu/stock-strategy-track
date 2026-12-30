@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-29",
+  "data_last_date": "2026-12-29",
+  "date": "2026-12-29",
+  "target_position": 1.0,
+  "target_position_label": "满仓做多",
+  "position": 1.0,
+  "nav": 1.4675690204700904,
+  "nav_bench": 1.0524130537451473,
+  "last_event": {
+    "date": "2026-12-11",
+    "action": "BUY",
+    "reason": "买入信号（空头拥挤分位 0.900 > 0.8）"
+  },
+  "index_close": 2756.515,
+  "px_ma20_p180": 0.3,
+  "px_ma20": -0.012020754942140721,
+  "short_ratio_p180": 0.9277777777777778,
+  "short_ratio": 0.01669297595727273,
+  "start": "2023-04-26"
+}

@@ -1,0 +1,246 @@
+{
+  "strategy_id": "panic-vol-turn-cyb",
+  "name": "创业板指 · 量能双共振 择时策略",
+  "version": "2.2.0",
+  "universe": {
+    "symbol": "sz399006",
+    "name": "创业板指",
+    "index_code": "399006"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_cyb.csv"
+  },
+  "factors": [
+    {
+      "name": "vol_ma20",
+      "label": "20日均量",
+      "kind": "rolling_mean",
+      "source": "index_volume",
+      "params": { "window": 20 }
+    },
+    {
+      "name": "vol_ratio",
+      "label": "成交量/20日均量",
+      "kind": "ratio",
+      "source": "index_volume",
+      "params": { "on": "vol_ma20" }
+    },
+    {
+      "name": "vol_ratio_pct60",
+      "label": "成交量分位（60 日）",
+      "kind": "rolling_pct",
+      "source": "vol_ratio",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "turnover",
+      "label": "换手率代理",
+      "kind": "raw",
+      "source": "etf_activity"
+    },
+    {
+      "name": "turnover_pct60",
+      "label": "换手率代理分位（60 日）",
+      "kind": "rolling_pct",
+      "source": "turnover",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "vol_ratio_pct60_max2",
+      "label": "成交量分位（近2日最高）",
+      "kind": "rolling_max",
+      "source": "vol_ratio_pct60",
+      "params": { "window": 2 }
+    },
+    {
+      "name": "ma60",
+      "label": "60日均线",
+      "kind": "rolling_mean",
+      "source": "index_close",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "px_ma60",
+      "label": "收盘价偏离MA60",
+      "kind": "ma_ratio",
+      "source": "index_close",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "px_ma60_max2",
+      "label": "偏离MA60（近2日最高）",
+      "kind": "rolling_max",
+      "source": "px_ma60",
+      "params": { "window": 2 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "and",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "vol_ratio_pct60", "op": ">", "threshold": 0.8 },
+          { "factor": "turnover_pct60", "op": ">", "threshold": 0.8 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "or",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "vol_ratio_pct60_max2", "op": "<", "threshold": 0.3 },
+          { "factor": "px_ma60_max2", "op": "<", "threshold": -0.15 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：创业板指（399006）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "卡玛 {metrics.卡玛比率:num2}" },
+      { "label": "成交量分位", "from": "state.vol_ratio_pct60", "fmt": "num3", "note": "买入需 &gt; 0.80　卖出看近2日最高 &lt; 0.30" },
+      { "label": "分位·近2日最高", "from": "state.vol_ratio_pct60_max2", "fmt": "num3", "note": "卖出条件：&lt; 0.30（连续2日跌破）" },
+      { "label": "换手率分位", "from": "state.turnover_pct60", "fmt": "num3", "note": "买入需 &gt; 0.80" },
+      { "label": "偏离MA60·近2日最高", "from": "state.px_ma60_max2", "fmt": "pct2", "tone": "neg", "note": "兜底卖出：&lt; −15.00%（连续2日深跌）" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "换手 {metrics.换手次数:int} 次" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有创业板指）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "创业板指", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "信号分位",
+        "height": 260,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "成交量分位 &gt; 0.80 且 换手率代理分位 &gt; 0.80 买入（放量 + 活跃双高共振）；卖出为 <b>OR</b> 两条：① 成交量分位「近2日最高」&lt; 0.30（量能退潮）② 收盘价偏离 MA60「近2日最高」&lt; −15%（<b>价格兜底</b>）。两腿同为 <b>60 日</b>滚动分位（2026-10-16 由 250 / 300 日改此窗口）；卖出确认由 v2.1.0（2026-10-17）引入，价格兜底腿由 <b>v2.2.0（2026-11-17）</b>引入——依据见 c4 与 VALIDATION.md。",
+        "hlines": [
+          { "v": 0.8, "color": "#d64541", "label": "买入阈值 0.80（两腿相同）" },
+          { "v": 0.3, "color": "#3b7dd8", "label": "卖出阈值 0.30（近2日最高）" }
+        ],
+        "series": [
+          { "col": "vol_ratio_pct60", "label": "成交量分位（放量）", "color": "#d64541", "w": 1.9, "dp": 3 },
+          { "col": "turnover_pct60", "label": "换手率分位（活跃）", "color": "#00a06b", "w": 1.6, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c4",
+        "title": "价格兜底腿（v2.2.0 新增）",
+        "height": 250,
+        "desc": "收盘价相对 60 日均线的偏离度。取「近 2 日最高」后 &lt; −15% 即卖出，等价于<b>连续 2 日收盘低于 MA60 达 15%</b>。<br>引入原因：原卖出条件只衡量「量能是否退潮」，在<b>放量阴跌</b>里量能分位始终不落（2026-10 指数 −23.7% 全程未破 0.30），策略只能一路持有到谷底。这条腿只看价格本身，<b>平时几乎不触发</b>（2013-2026 共 14 年，11 年读数与 v2.1.0 完全相同），只在崩盘里刹车。",
+        "hlines": [
+          { "v": -0.15, "color": "#3b7dd8", "label": "兜底卖出阈值 −15%（近2日最高）" },
+          { "v": 0.0, "color": "#8b95a3", "label": "MA60（0 轴）" }
+        ],
+        "series": [
+          { "col": "px_ma60", "label": "收盘价偏离 MA60", "color": "#d64541", "w": 1.8, "dp": 4 },
+          { "col": "px_ma60_max2", "label": "近2日最高（卖出判定用）", "color": "#3b7dd8", "w": 1.4, "dp": 4 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "原始指标",
+        "height": 240,
+        "desc": "成交量比＝创业板指日成交量 / 其 20 日均量（放量的直接体现）；换手率代理＝创业板ETF(159915) 成交额相对其 20 日均值的倍数（指数无公开日度换手率，故用 ETF 口径代理）。",
+        "series": [
+          { "col": "vol_ratio", "label": "成交量/20日均量", "color": "#d64541", "w": 1.7, "dp": 4 },
+          { "col": "turnover", "label": "换手率代理（ETF成交活跃度）", "color": "#00a06b", "w": 1.5, "dp": 3 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-vol-turn-cyb · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "vol_ratio_pct60", "factor": "vol_ratio_pct60", "label": "成交量分位" },
+      { "key": "vol_ratio_pct60_max2", "factor": "vol_ratio_pct60_max2", "label": "成交量分位（近2日最高）" },
+      { "key": "vol_ratio", "factor": "vol_ratio", "label": "成交量/20日均量" },
+      { "key": "turnover_pct60", "factor": "turnover_pct60", "label": "换手率分位" },
+      { "key": "turnover", "factor": "turnover", "label": "换手率代理" },
+      { "key": "px_ma60_max2", "factor": "px_ma60_max2", "label": "偏离MA60（近2日最高）" }
+    ],
+    "checks": [
+      { "key": "vol_ratio_pct60", "label": "成交量分位 > 0.80", "op": ">", "threshold": 0.8, "rule": "buy" },
+      { "key": "turnover_pct60", "label": "换手率分位 > 0.80", "op": ">", "threshold": 0.8, "rule": "buy" },
+      { "key": "vol_ratio_pct60_max2", "label": "成交量分位（近2日最高）< 0.30", "op": "<", "threshold": 0.3, "rule": "sell" },
+      { "key": "px_ma60_max2", "label": "偏离MA60（近2日最高）< −0.15", "op": "<", "threshold": -0.15, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：创业板指 · 量能双共振 择时（放量 + 现货活跃）+ 价格兜底",
+      "口径：成交量/20日均量60日分位 > 0.80 且 换手率代理60日分位 > 0.80 → 买入；卖出为 OR 两条：① 成交量分位「近2日最高」< 0.30（量能退潮）② 收盘价偏离 MA60「近2日最高」< −15%（连续2日深跌兜底）",
+      "适用标的：创业板指（无股指期货、无股指期权；跨市场 8 市场 7 个超额为正，唯中证2000 因标的即 ETF、成交量口径失真而失效）",
+      "长期检验：区间外 1047 天（2019-01~2023-04）超额 +23.6pp、夏普 1.838；更早独立样本 1458 天（2013-01~2018-12，含 2015 股灾）夏普 0.938、回撤 −26.72%。RSI/MACD 是「牛市特征」（熊市转负）",
+      "v2.1.0（2026-10-17）：买入不变，卖出改为「近2日最高 < 0.30」。合并 2019-2026 夏普 1.405→1.515、卡玛 1.42→1.68、同暴露回撤 −20.58%→−17.49%；代价是持仓暴露 37%→44%、急跌日更吃亏",
+      "v2.2.0（2026-11-17）：买入不变，卖出追加「偏离MA60近2日最高 < −15%」兜底腿。委托段年化 21.49%→28.73%、夏普 0.917→1.210、回撤 −27.10%→−20.58%；三段窗口（3366 天）全部改善或打平；分年 14 年里 11 年读数完全相同，仅在 2015/2016/2022/2026 四次崩盘生效",
+      "⚠️ 保留项：⑦ DSR 0.9466（N=130）差 0.0034 未过（夏普升至 1.210 → 零假设期望最大夏普 0.426）；本腿为市场特异修法，套到科创50（夏普 −0.168）、中证1000（−0.119）会变差",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "创业板指（399006）"],
+      ["买入条件", "成交量分位 **严格大于 0.80** 且 换手率分位 **严格大于 0.80**"],
+      ["卖出条件（OR）", "① 成交量分位「**近2日最高**」**严格小于 0.30**（= 连续 2 日跌破）　② 收盘价偏离 MA60「**近2日最高**」**严格小于 −15%**（= 连续 2 日收盘低于 MA60 达 15%）"],
+      ["价格兜底腿", "v2.2.0 新增。原条件只衡量「量能是否退潮」，放量阴跌里恒不触发（2026-10 指数 −23.7% 全程量能分位未破 0.30）"],
+      ["冲突处理", "两条卖出腿与买腿同日成立 → 清仓（flat）；实测兜底腿与买腿同日成立 9 天，flat 与 sell 并列最优"],
+      ["因子窗口", "成交量 **60 日** / 换手率 **60 日**滚动分位（约一季）；兜底腿用 **60 日**均线 + **近2日**最高"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交"],
+      ["适用标的", "创业板指（**中小盘成长**；跨市场 7/8 超额为正，中证2000 例外）。**兜底腿不可外推**：科创50 −0.168 夏普、中证1000 −0.119"],
+      ["已知局限", "① 持仓暴露 44%→42%，但极端 V 型反转时兜底腿会错过反弹起段 ② 2025 大牛市超额仅 +10.3pp ③ 换手率用 ETF 口径代理 ④ ⑦DSR 未过（差 0.0034）"],
+      ["回测区间", "2023-04-26 至今（v2.2.0 起）"]
+    ]
+  }
+}

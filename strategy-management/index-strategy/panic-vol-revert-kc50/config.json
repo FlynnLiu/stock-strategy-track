@@ -1,0 +1,208 @@
+{
+  "strategy_id": "panic-vol-revert-kc50",
+  "name": "科创50 · 量能×动量 OR 共振 择时策略",
+  "version": "3.0.0",
+  "universe": {
+    "symbol": "sh000688",
+    "name": "科创50",
+    "index_code": "000688"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_kc50.csv"
+  },
+  "factors": [
+    {
+      "name": "vol_ma60",
+      "label": "60日均量",
+      "kind": "rolling_mean",
+      "source": "index_volume",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "vol_ratio60",
+      "label": "成交量/60日均量",
+      "kind": "ratio",
+      "source": "index_volume",
+      "params": { "on": "vol_ma60" }
+    },
+    {
+      "name": "vol_ratio60_p180",
+      "label": "量能分位（180 日）",
+      "kind": "rolling_pct",
+      "source": "vol_ratio60",
+      "params": { "window": 180 }
+    },
+    {
+      "name": "macd",
+      "label": "MACD柱（价格归一化）",
+      "kind": "macd",
+      "source": "index_close",
+      "params": { "fast": 12, "slow": 26, "signal": 9, "norm": true }
+    },
+    {
+      "name": "macd_p180",
+      "label": "MACD 分位（180 日）",
+      "kind": "rolling_pct",
+      "source": "macd",
+      "params": { "window": 180 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "or",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "vol_ratio60_p180", "op": ">", "threshold": 0.8 },
+          { "factor": "macd_p180", "op": ">", "threshold": 0.65 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "and",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "vol_ratio60_p180", "op": "<", "threshold": 0.4 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：科创50 指数（000688）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "卡玛 {metrics.卡玛比率:num2}" },
+      { "label": "量能分位（180 日）", "from": "state.vol_ratio60_p180", "fmt": "num3", "note": "买入需 &gt; 0.80（或 动量腿成立）　卖出 &lt; 0.40" },
+      { "label": "MACD 分位（180 日）", "from": "state.macd_p180", "fmt": "num3", "note": "买入需 &gt; 0.65（与量能腿<b>二选一</b>）" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "换手 {metrics.换手次数:int} 次" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有科创50）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "科创50", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "量能腿分位（放量）",
+        "height": 250,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "成交量/60日均量的 <b>180 日</b>滚动分位 &gt; 0.80 时<b>买入</b>（放量）；回落至 &lt; 0.40 时<b>卖出</b>。窗口取 180 日的依据：委托段 IC +0.22、区间外 +0.17（衰减比 0.75），且 180 日窗口在邻域平台上最厚。",
+        "hlines": [
+          { "v": 0.8, "color": "#d64541", "label": "买入 0.80" },
+          { "v": 0.4, "color": "#3b7dd8", "label": "卖出 0.40" }
+        ],
+        "series": [
+          { "col": "vol_ratio60_p180", "label": "量能分位（180 日）", "color": "#d64541", "w": 1.9, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "动量腿分位（MACD）",
+        "height": 250,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "MACD 柱（DIF−DEA，按价格归一化）的 <b>180 日</b>滚动分位 &gt; 0.65 时<b>买入</b>。与量能腿是 <b>OR</b> 关系：只要「放量」或「动量强」任一成立即建仓。依据：`macd` 在 11 个分位窗口上<b>全部两段同号</b>，是科创50 最稳定的动量形态。",
+        "hlines": [
+          { "v": 0.65, "color": "#d99414", "label": "买入 0.65" }
+        ],
+        "series": [
+          { "col": "macd_p180", "label": "MACD 分位（180 日）", "color": "#d99414", "w": 1.9, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c4",
+        "title": "原始指标",
+        "height": 240,
+        "desc": "成交量比＝科创50 指数日成交量 / 其 60 日均量（放量的直接体现）；MACD 柱＝DIF−DEA 除以收盘价（正 = 多头动能）。",
+        "series": [
+          { "col": "vol_ratio60", "label": "成交量/60日均量", "color": "#d64541", "w": 1.7, "dp": 4 },
+          { "col": "macd", "label": "MACD柱（归一化）", "color": "#d99414", "w": 1.5, "dp": 5 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-vol-revert-kc50 · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "vol_ratio60_p180", "factor": "vol_ratio60_p180", "label": "量能分位（180 日）" },
+      { "key": "vol_ratio60", "factor": "vol_ratio60", "label": "成交量/60日均量" },
+      { "key": "macd_p180", "factor": "macd_p180", "label": "MACD 分位（180 日）" },
+      { "key": "macd", "factor": "macd", "label": "MACD柱" }
+    ],
+    "checks": [
+      { "key": "vol_ratio60_p180", "label": "量能分位 > 0.80", "op": ">", "threshold": 0.8, "rule": "buy" },
+      { "key": "macd_p180", "label": "MACD 分位 > 0.65", "op": ">", "threshold": 0.65, "rule": "buy" },
+      { "key": "vol_ratio60_p180", "label": "量能分位 < 0.40", "op": "<", "threshold": 0.4, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：科创50 · 量能×动量 OR 共振 择时（放量 或 动量强，二选一即建仓）",
+      "口径：成交量/60日均量180日分位 > 0.80 **或** MACD柱180日分位 > 0.65 → 买入；量能分位 < 0.40 → 卖出；两者同日成立 → 清仓（conflict.mode=flat）",
+      "适用标的：科创50（无股指期货、无股指期权；跨市场检验 7/8 为正：创业板指 +23.03% / 中证1000 +21.02% / 国证2000 +18.84% / 中证500 +14.15% / 沪深300 +3.59% / 中证2000 +2.94%；失效为上证50 −1.10%）",
+      "长期检验：区间外 791 天（2020-09-25~2023-12-31）年化 17.06%、夏普 0.978、超额 +31.59pp；稳健分 30.93%（现任 v2.0.0 为 24.74%）",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "科创50 指数（000688）"],
+      ["买入条件", "量能分位（180 日）**严格大于 0.80**　**或**　MACD 分位（180 日）**严格大于 0.65**"],
+      ["卖出条件", "量能分位 **严格小于 0.40**"],
+      ["冲突处理", "买入腿与卖出腿同日成立（量能 < 0.40 但 MACD > 0.65）→ **清仓**；实测重合 134 天（占卖出触发 22.4%）"],
+      ["因子窗口", "量能 **180 日**滚动分位；MACD **180 日**滚动分位"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交"],
+      ["适用标的", "科创50（**小盘成长**；跨市场 7/8 为正 —— 仅上证50 失效）"],
+      ["已知局限", "① 委托段夏普 1.485 与 v2.0.0（1.491）基本持平，年化优势约 2.3pp 来自持仓暴露上升（34.5%→46.5%）② 合并区间回撤 −21.10%（v2.0.0 −17.85%），峰 2023-04-20 → 谷 2024-02-02 ③ 15bp 起夏普优势消失 ④ ②参数曲面排位 45/75"],
+      ["回测区间", "2023-04-26 至今（v3.0.0 起）"]
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-29",
+  "data_last_date": "2026-12-29",
+  "date": "2026-12-29",
+  "target_position": 0.0,
+  "target_position_label": "空仓观望",
+  "position": 0.0,
+  "nav": 1.5317865348776727,
+  "nav_bench": 0.9872159298815691,
+  "last_event": {
+    "date": "2026-11-13",
+    "action": "SELL",
+    "reason": "卖出信号（期权偏斜分位 0.256 < 0.3）"
+  },
+  "index_close": 3912.007,
+  "iv_skew_p90": 0.022222222222222223,
+  "iv_skew": -0.02857822573180971,
+  "etf_turnover_p120": 0.5166666666666667,
+  "etf_turnover": 1.848785319433118,
+  "start": "2023-04-26"
+}

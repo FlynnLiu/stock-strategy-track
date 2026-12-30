@@ -1,0 +1,197 @@
+{
+  "strategy_id": "panic-ivr-turnover-hs300",
+  "name": "沪深300 · IVR恐慌 × 现货放量 择时策略",
+  "version": "2.0.0",
+  "universe": {
+    "symbol": "sh000300",
+    "name": "沪深300",
+    "index_code": "000300"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_hs300.csv"
+  },
+  "factors": [
+    {
+      "name": "iv_skew",
+      "label": "期权偏斜",
+      "kind": "spread",
+      "source": "iv_put_15",
+      "params": { "on": "iv_call_15" }
+    },
+    {
+      "name": "iv_skew_p90",
+      "label": "期权偏斜分位",
+      "kind": "rolling_pct",
+      "source": "iv_skew",
+      "params": { "window": 90 }
+    },
+    {
+      "name": "etf_turnover",
+      "label": "真实换手率（510300）",
+      "kind": "raw",
+      "source": "etf_turnover"
+    },
+    {
+      "name": "etf_turnover_p120",
+      "label": "真实换手率分位",
+      "kind": "rolling_pct",
+      "source": "etf_turnover",
+      "params": { "window": 120 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "and",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "iv_skew_p90", "op": ">", "threshold": 0.65 },
+          { "factor": "etf_turnover_p120", "op": ">", "threshold": 0.5 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "and",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "iv_skew_p90", "op": "<", "threshold": 0.3 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：沪深300 指数（000300）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "卡玛 {metrics.卡玛比率:num2}" },
+      { "label": "期权偏斜分位", "from": "state.iv_skew_p90", "fmt": "num3", "note": "买入需 &gt; 0.65　卖出 &lt; 0.30" },
+      { "label": "换手率分位", "from": "state.etf_turnover_p120", "fmt": "num3", "note": "买入需 &gt; 0.50" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "换手 {metrics.换手次数:int} 次" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有沪深300）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "沪深300", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "信号分位",
+        "height": 260,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "期权偏斜分位 &gt; 0.65 且 真实换手率分位 &gt; 0.50 买入（期权恐慌 + 现货放量共振）；偏斜分位 &lt; 0.30 卖出。",
+        "hlines": [
+          { "v": 0.65, "color": "#d64541", "label": "偏斜买入 0.65" },
+          { "v": 0.5, "color": "#00a06b", "label": "换手买入 0.50" },
+          { "v": 0.3, "color": "#3b7dd8", "label": "偏斜卖出 0.30" }
+        ],
+        "series": [
+          { "col": "iv_skew_p90", "label": "期权偏斜分位（恐慌）", "color": "#d64541", "w": 1.9, "dp": 3 },
+          { "col": "etf_turnover_p120", "label": "真实换手率分位（现货放量）", "color": "#00a06b", "w": 1.6, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "原始指标 · 期权偏斜",
+        "height": 240,
+        "desc": "期权偏斜＝沪深300股指期权（IO）隐波曲面在 1 个月期、−15%虚值Put 与 +15%虚值Call 两点的 IV 之差（Put隐波 − Call隐波），衡量「下行保护需求」的昂贵程度；与 IV比值（Put/Call）秩相关 0.9933，属同一信息的两种写法。",
+        "series": [
+          { "col": "iv_skew", "label": "期权偏斜（Put隐波−Call隐波）", "color": "#d64541", "w": 1.7, "dp": 4 }
+        ]
+      },
+      {
+        "id": "c4",
+        "title": "原始指标 · 真实换手率",
+        "height": 240,
+        "desc": "沪深300ETF(510300) 的真实换手率（东财口径，%）。指数本身无公开日度换手率，故用 ETF 口径；与「成交额/20日均值」代理的秩相关仅 0.355 → 两者是不同信息。",
+        "series": [
+          { "col": "etf_turnover", "label": "510300 真实换手率（%）", "color": "#00a06b", "w": 1.5, "dp": 3 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-ivr-turnover-hs300 · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "iv_skew_p90", "factor": "iv_skew_p90", "label": "偏斜分位" },
+      { "key": "iv_skew", "factor": "iv_skew", "label": "期权偏斜" },
+      { "key": "etf_turnover_p120", "factor": "etf_turnover_p120", "label": "换手率分位" },
+      { "key": "etf_turnover", "factor": "etf_turnover", "label": "真实换手率(%)" }
+    ],
+    "checks": [
+      { "key": "iv_skew_p90", "label": "期权偏斜分位 > 0.65", "op": ">", "threshold": 0.65, "rule": "buy" },
+      { "key": "etf_turnover_p120", "label": "真实换手率分位 > 0.50", "op": ">", "threshold": 0.5, "rule": "buy" },
+      { "key": "iv_skew_p90", "label": "期权偏斜分位 < 0.30", "op": "<", "threshold": 0.3, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：沪深300 · 期权偏斜恐慌 × 现货放量 择时（跨市场情绪共振）",
+      "口径：期权偏斜90日滚动分位 > 0.65 且 510300真实换手率120日滚动分位 > 0.50 → 买入；偏斜分位 < 0.30 → 卖出",
+      "适用标的：沪深300（跨市场检验 3/3 为正，含中证1000、上证50）",
+      "长期检验：区间外 776 天（2020-02-18~2023-04-25，信号完全预热后）年化 11.36%、夏普 0.855、超额 +12.28pp",
+      "执行要求：信号后须在 T+1~T+3 完成调仓（lag 5 会崩塌，见 VALIDATION.md）",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "沪深300 指数（000300）"],
+      ["买入条件", "期权偏斜分位 **严格大于 0.65** 且 真实换手率分位 **严格大于 0.50**"],
+      ["卖出条件", "期权偏斜分位 **严格小于 0.30**"],
+      ["冲突处理", "两条件同时成立 → 清仓转空仓"],
+      ["因子窗口", "偏斜 **90** 日 / 真实换手率 **120** 日滚动分位"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交；须在 T+1~T+3 完成调仓"],
+      ["适用标的", "沪深300（已验证跨市场 3/3 为正）"],
+      ["已知局限", "① 执行延迟敏感（lag 5 崩塌）② 换手率用 ETF 口径 ③ 2025 年跑输 9.8pp ④ DSR 未过"],
+      ["回测区间", "2023-04-26 至今"]
+    ]
+  }
+}

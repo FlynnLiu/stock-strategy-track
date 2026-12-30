@@ -1,0 +1,188 @@
+{
+  "strategy_id": "panic-volume-a1000",
+  "name": "中证1000 · 放量择时策略",
+  "version": "2.0.0",
+  "universe": {
+    "symbol": "sh000852",
+    "name": "中证1000",
+    "index_code": "000852"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_a1000_long.csv"
+  },
+
+  "factors": [
+    {
+      "name": "index_volume",
+      "label": "当日成交量",
+      "kind": "raw",
+      "source": "index_volume"
+    },
+    {
+      "name": "vol_ma60",
+      "label": "成交量60日均量",
+      "kind": "rolling_mean",
+      "source": "index_volume",
+      "params": { "window": 60 }
+    },
+    {
+      "name": "vol_ratio60",
+      "label": "成交量/60日均量",
+      "kind": "ratio",
+      "source": "index_volume",
+      "params": { "on": "vol_ma60" }
+    },
+    {
+      "name": "vol_ratio60_p20",
+      "label": "放量分位(20日)",
+      "kind": "rolling_pct",
+      "source": "vol_ratio60",
+      "params": { "window": 20 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "and",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "vol_ratio60_p20", "op": ">", "threshold": 0.85 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "and",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "vol_ratio60_p20", "op": "<", "threshold": 0.45 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：中证1000 指数（000852）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "换手 {metrics.换手次数:int} 次" },
+      { "label": "放量分位", "from": "state.vol_ratio60_p20", "fmt": "num3", "note": "买入需 &gt; 0.85 / 卖出 &lt; 0.45" },
+      { "label": "成交量/60日均量", "from": "state.vol_ratio60", "fmt": "num3", "note": "分位的原料" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "满仓做多 / 空仓" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "中证1000", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "放量分位（信号）",
+        "height": 260,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "「成交量/60日均量」的 20 日滚动分位。&gt; 0.85 触发买入（近一月最放量的那一档）；&lt; 0.45 触发卖出。",
+        "hlines": [
+          { "v": 0.85, "color": "#d64541", "label": "买入阈值 0.85" },
+          { "v": 0.45, "color": "#00a06b", "label": "卖出阈值 0.45" }
+        ],
+        "series": [
+          { "col": "vol_ratio60_p20", "label": "放量分位(20日)", "color": "#d64541", "w": 1.9, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "成交量与60日均量",
+        "height": 250,
+        "desc": "蓝色＝当日成交量；灰色＝60 日移动平均。两者之比即「放量倍数」，再做 20 日滚动分位得到上面那条信号线。",
+        "series": [
+          { "col": "index_volume", "label": "成交量", "color": "#3b7dd8", "w": 1.4, "op": 0.9 },
+          { "col": "vol_ma60", "label": "60日均量", "color": "#8b95a3", "w": 1.6, "dp": 0 }
+        ],
+        "tooltip_extra": [
+          { "col": "vol_ratio60", "label": "成交量/60日均量", "dp": 3 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-volume-a1000 · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "vol_ratio60_p20", "factor": "vol_ratio60_p20", "label": "放量分位(20日)" },
+      { "key": "vol_ratio60", "factor": "vol_ratio60", "label": "成交量/60日均量" },
+      { "key": "vol_ma60", "factor": "vol_ma60", "label": "成交量60日均量" },
+      { "key": "index_volume", "factor": "index_volume", "label": "当日成交量" }
+    ],
+    "checks": [
+      { "key": "vol_ratio60_p20", "label": "放量分位(20日)", "op": ">", "threshold": 0.85, "rule": "buy" },
+      { "key": "vol_ratio60_p20", "label": "放量分位(20日)", "op": "<", "threshold": 0.45, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：中证1000 · 放量择时（单因子）",
+      "口径：放量分位＝（当日成交量 / 成交量60日均量）在过去 20 个交易日的滚动百分位",
+      "规则：放量分位 > 0.85 买入；< 0.45 卖出；仓位 1 = 满仓做多 / 0 = 空仓；T 日收盘出信号、T+1 开盘成交",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "中证1000 指数（000852）"],
+      ["买入条件", "放量分位（成交量/60日均量的 20 日滚动分位）**严格大于 0.85**"],
+      ["卖出条件", "放量分位**严格小于 0.45**"],
+      ["冲突处理", "两条件同时成立 → 清仓转空仓（实测买卖阈值不相交，为死代码）"],
+      ["分位窗口", "20 个交易日滚动（分位自身再叠加 60 日均量窗口）"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交"],
+      ["最大持仓", "未启用"],
+      ["因子数", "1（本项目唯一单因子正式策略；双腿/三腿全网格均无增益）"],
+      ["数据面板", "panel_a1000_long.csv（指数全历史 2014-10-17 起）"],
+      ["回测区间", "2023-04-26 至今"]
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+._*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 运行时产物（进程号 / 日志 / 临时缓存）
+*.log
+*.out
+point-track/data/run/*.pid
+point-track/data/run/*.log
+point-track/data/run/*.tmp
+point-track/data/run/m30_cache.json
+point-track/data/run/live.json
+point-track/data/archive/
+point-track/data/_removed/
+**/__pycache__/

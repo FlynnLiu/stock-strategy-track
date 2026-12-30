@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正式策略工作台</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f5f6f8; --card:#fff; --line:#e4e7ec; --text:#1b2230; --muted:#6b7480;
+  --red:#d64541; --red-soft:#fdeceb; --blue:#3b7dd8; --blue-soft:#eaf2fd;
+  --amber:#d99414; --amber-soft:#fdf4e3; --green:#00a06b; --grey:#8b95a3;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.04);
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);
+  font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  display:flex;flex-direction:column;overflow:hidden}
+
+/* ── 顶栏 ── */
+.top{background:var(--card);border-bottom:1px solid var(--line);padding:12px 20px 0;box-shadow:var(--shadow);z-index:10}
+.title-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+h1{font-size:17px;font-weight:650;letter-spacing:.2px}
+.sub{color:var(--muted);font-size:12px;margin-left:10px;font-weight:400}
+.hint{color:var(--muted);font-size:11.5px}
+
+/* ── Tab ── */
+.tabs{display:flex;gap:4px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{position:relative;display:flex;align-items:center;gap:8px;padding:8px 15px 9px;
+  border:1px solid transparent;border-bottom:none;border-radius:8px 8px 0 0;
+  background:transparent;color:var(--muted);font-size:13px;cursor:pointer;white-space:nowrap;
+  transition:background .12s,color .12s;font-family:inherit}
+.tab:hover{background:#f1f3f5;color:var(--text)}
+.tab.on{background:var(--bg);border-color:var(--line);color:var(--text);font-weight:620}
+.tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--bg)}
+.tab .dot{width:7px;height:7px;border-radius:50%;flex:none}
+
+/* ── 信息条 ── */
+.strip{display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  padding:9px 20px;background:var(--card);border-bottom:1px solid var(--line);font-size:12.5px}
+.strip .k{color:var(--muted);font-size:11.5px}
+.strip .v{font-variant-numeric:tabular-nums;font-weight:600}
+.strip .pos{color:var(--red)} .strip .neg{color:var(--green)}
+.strip .sep{width:1px;height:20px;background:var(--line)}
+.strip .edge{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:6px;
+  background:var(--amber-soft);color:#8a5d00;font-size:11.5px;font-weight:500}
+.strip .edge::before{content:'⚠';font-size:12px}
+.spacer{flex:1}
+.links{display:flex;gap:6px}
+.links a{color:var(--blue);text-decoration:none;font-size:11.5px;padding:3px 9px;
+  border:1px solid #cfe1f8;border-radius:6px;background:var(--blue-soft)}
+.links a:hover{background:#dceafb}
+
+/* ── 内容区 ── */
+.body{flex:1;position:relative;padding:12px 20px 16px;min-height:0}
+.frame-wrap{position:absolute;inset:12px 20px 16px;border:1px solid var(--line);
+  border-radius:10px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+iframe{width:100%;height:100%;border:0;display:block}
+.loading,.missing{position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:10px;color:var(--muted);font-size:13px}
+.spin{width:22px;height:22px;border:2.5px solid var(--line);border-top-color:var(--red);
+  border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.missing code{background:#f0f2f5;padding:2px 7px;border-radius:4px;font-size:12px}
+.missing a{color:var(--blue);text-decoration:none}
+@media (max-width:720px){
+  .strip{gap:12px;padding:8px 14px}
+  .frame-wrap{inset:10px 12px 12px}
+  .body{padding:10px 12px 12px}
+}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="title-row">
+      <div>
+        <h1>正式策略工作台
+          <span class="sub">9 个正式策略　·　探针（研究阶段）见 <code>probe/</code></span>
+        </h1>
+      </div>
+      <div class="hint">生成于 2026-12-30 16:01　·　
+        <a href="overview.html" style="color:var(--blue);text-decoration:none;font-weight:600">⇄ 一屏总览（信号 / 绩效）</a>　·　
+        由 <code>build_dashboard.py</code> 自动汇总</div>
+    </div>
+    <div class="tabs"><button class="tab" data-key="__overview__" title="策略总览 · 信号与绩效一屏"><span class="dot" style="background:#3b7dd8"></span>总览</button><button class="tab" data-key="__paper__" title="模拟盘 · 10-01 起逐日跟单（每户 10 万）"><span class="dot" style="background:#d99414"></span>模拟盘</button><button class="tab" data-key="__pool__" title="底池 · 按策略看模拟盘表现"><span class="dot" style="background:#3f9c6b"></span>底池</button><button class="tab" data-key="panic-rsi-sse50" title="上证50 · 深跌 × 空头拥挤 择时策略"><span class="dot" style="background:#d64541"></span>上证50</button><button class="tab" data-key="panic-ivr-turnover-hs300" title="沪深300 · IVR恐慌 × 现货放量 择时策略"><span class="dot" style="background:#d64541"></span>沪深300</button><button class="tab" data-key="panic-volume-csi500" title="中证500 · 量能 × 基差 双确认 择时策略"><span class="dot" style="background:#d64541"></span>中证500</button><button class="tab" data-key="panic-volume-a1000" title="中证1000 · 放量择时策略"><span class="dot" style="background:#d64541"></span>中证1000</button><button class="tab" data-key="panic-vol-revert-kc50" title="科创50 · 量能×动量 OR 共振 择时策略"><span class="dot" style="background:#d64541"></span>科创50</button><button class="tab" data-key="panic-vol-turn-cyb" title="创业板指 · 量能双共振 择时策略"><span class="dot" style="background:#d64541"></span>创业板指</button></div>
+  </div>
+
+  <div class="strip" id="strip"></div>
+
+  <div class="body">
+    <div class="frame-wrap" id="frameWrap"></div>
+  </div>
+
+<script>window.__DATA__={"items":[{"key":"__overview__","name":"策略总览 · 信号与绩效一屏","universe":"总览","dot":"#3b7dd8","href":"overview.html","strip":"<span><span class=\"k\">数据日<\/span> <span class=\"v\">2026-12-29<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">正式策略<\/span> <span class=\"v\">6<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">持仓 / 空仓<\/span> <span class=\"v\">1 / 5<\/span><\/span><span><span class=\"k\">当日新信号<\/span> <span class=\"v\">无<\/span><\/span><span class=\"edge\">点任意行 → 切到该策略完整看板<\/span>","main":{},"bench":{},"links":[]},{"key":"__paper__","name":"模拟盘 · 10-01 起逐日跟单（每户 10 万）","universe":"模拟盘","dot":"#d99414","href":"paper/paper.html","strip":"<span><span class=\"k\">数据日<\/span> <span class=\"v\">2026-12-30<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">账户<\/span> <span class=\"v\">6 户 · 每户 100,000<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">合计权益<\/span> <span class=\"v\">583,928<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">合计收益<\/span> <span class=\"v neg\">-2.68%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">持仓 / 空仓<\/span> <span class=\"v\">1 / 5<\/span><\/span><span class=\"edge\">基准日 2026-09-30 收盘 · T+1 开盘成交 · 0bp<\/span>","main":{},"bench":{},"links":[]},{"key":"__pool__","name":"底池 · 按策略看模拟盘表现","universe":"底池","dot":"#3f9c6b","href":"paper/pool.html","strip":"<span><span class=\"k\">策略<\/span> <span class=\"v\">6 条<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">合计收益<\/span> <span class=\"v neg\">-2.68%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">基线收益<\/span> <span class=\"v\">-16.50%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">超额<\/span> <span class=\"v pos\">+13.82%<\/span><\/span><span class=\"edge\">基线 = 09-30 开盘价买入持有（指数点位）· 每户 10 万<\/span>","main":{},"bench":{},"links":[]},{"key":"panic-rsi-sse50","name":"上证50 · 深跌 × 空头拥挤 择时策略","title":"上证50 · 深跌 × 空头拥挤 择时策略 · 信号看板","href":"index-strategy/panic-rsi-sse50/index.html","universe":"上证50","version":"2.0.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":0.4675690204700904,"年化收益":0.11446376836330985,"最大回撤":-0.10271293170866203,"夏普比率":1.2952583289436397},"bench":{"交易日数":892,"累计收益":0.052413053745147264,"年化收益":0.014536923704393523,"年化波动":0.15585680785737804,"夏普比率":0.17032118701046628,"索提诺比率":0.25862948548000125,"最大回撤":-0.19154490110181444,"卡玛比率":0.07589303406550361,"日胜率":0.48878923766816146},"extra":{"持仓占比":0.3991031390134529,"换手":59},"links":[{"label":"体检报告","href":"index-strategy/panic-rsi-sse50/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-rsi-sse50/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-rsi-sse50/config.json","exists":true}],"note":"仅适用大盘股；极端单边牛市会大幅跑输（2020 沪深300 超额 −27pp）","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">上证50<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">11.45%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">46.76%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-10.27%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">1.30<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">1.45%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">仅适用大盘股；极端单边牛市会大幅跑输（2020 沪深300 超额 −27pp）<\/span><span class=\"k\">v2.0.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-rsi-sse50/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-rsi-sse50/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-rsi-sse50/config.json\" target=\"_blank\">配置<\/a><\/span>"},{"key":"panic-ivr-turnover-hs300","name":"沪深300 · IVR恐慌 × 现货放量 择时策略","title":"沪深300 · IVR恐慌 × 现货放量 择时策略 · 信号看板","href":"index-strategy/panic-ivr-turnover-hs300/index.html","universe":"沪深300","version":"2.0.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":0.5317865348776727,"年化收益":0.12802982147708164,"最大回撤":-0.11872767836028586,"夏普比率":0.9790693088731074},"bench":{"交易日数":892,"累计收益":-0.012784070118430857,"年化收益":-0.003628329184497625,"年化波动":0.17597014320400928,"夏普比率":0.06715546511191009,"索提诺比率":0.09970134471564567,"最大回撤":-0.22954555426473233,"卡玛比率":-0.015806575719227885,"日胜率":0.4910313901345291},"extra":{"持仓占比":0.44506726457399104,"换手":38},"links":[{"label":"体检报告","href":"index-strategy/panic-ivr-turnover-hs300/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-ivr-turnover-hs300/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-ivr-turnover-hs300/config.json","exists":true}],"note":"执行延迟敏感（须 T+1~T+2 调仓）；换手率用 ETF 口径代理；2025 年无超额","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">沪深300<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">12.80%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">53.18%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-11.87%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">0.98<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">-0.36%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">执行延迟敏感（须 T+1~T+2 调仓）；换手率用 ETF 口径代理；2025 年无超额<\/span><span class=\"k\">v2.0.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-ivr-turnover-hs300/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-ivr-turnover-hs300/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-ivr-turnover-hs300/config.json\" target=\"_blank\">配置<\/a><\/span>"},{"key":"panic-volume-csi500","name":"中证500 · 量能 × 基差 双确认 择时策略","title":"中证500 · 量能 × 基差 双确认 择时策略 · 信号看板","href":"index-strategy/panic-volume-csi500/index.html","universe":"中证500","version":"2.0.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":0.8961710933089555,"年化收益":0.19812882048336622,"最大回撤":-0.13775297974505052,"夏普比率":1.4473412886776962},"bench":{"交易日数":892,"累计收益":0.03233884474613791,"年化收益":0.009032015188797926,"年化波动":0.24683875829680937,"夏普比率":0.15950026912350806,"索提诺比率":0.2338086401502748,"最大回撤":-0.3507817576917087,"卡玛比率":0.02574824656855698,"日胜率":0.49327354260089684},"extra":{"持仓占比":0.218609865470852,"换手":110},"links":[{"label":"体检报告","href":"index-strategy/panic-volume-csi500/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-volume-csi500/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-volume-csi500/config.json","exists":true}],"note":"仅适用中小盘（上证50 超额 −1.31%）；2025 大牛市无超额；换手率用 ETF 口径代理","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">中证500<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">19.81%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">89.62%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-13.78%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">1.45<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">0.90%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">仅适用中小盘（上证50 超额 −1.31%）；2025 大牛市无超额；换手率用 ETF 口径代理<\/span><span class=\"k\">v2.0.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-volume-csi500/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-volume-csi500/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-volume-csi500/config.json\" target=\"_blank\">配置<\/a><\/span>"},{"key":"panic-volume-a1000","name":"中证1000 · 放量择时策略","title":"中证1000 · 放量择时策略 · 信号看板","href":"index-strategy/panic-volume-a1000/index.html","universe":"中证1000","version":"2.0.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":1.0014150761479605,"年化收益":0.21655326285987786,"最大回撤":-0.19310388497614195,"夏普比率":1.212886446521306},"bench":{"交易日数":892,"累计收益":-0.10139175637893572,"年化收益":-0.02975119384383962,"年化波动":0.27352959822784956,"夏普比率":0.026496714825474655,"索提诺比率":0.0369137154863931,"最大回撤":-0.3822934801579406,"卡玛比率":-0.07782291717752607,"日胜率":0.5246636771300448},"extra":{"持仓占比":0.32847533632286996,"换手":90},"links":[{"label":"体检报告","href":"index-strategy/panic-volume-a1000/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-volume-a1000/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-volume-a1000/config.json","exists":true}],"note":"仅适用中小盘（沪深300 超额 −1.42%，八市场里唯一失效）；执行延迟敏感（lag2 塌陷），须 T+1 内调仓；⑦DSR 委托段口径未过（见体检报告）；v2.0.0 = 2026-11-23 重探后回归（规则未变，区间外 2056 天）","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">中证1000<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">21.66%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">100.14%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-19.31%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">1.21<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">-2.98%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">仅适用中小盘（沪深300 超额 −1.42%，八市场里唯一失效）；执行延迟敏感（lag2 塌陷），须 T+1 内调仓；⑦DSR 委托段口径未过（见体检报告）；v2.0.0 = 2026-11-23 重探后回归（规则未变，区间外 2056 天）<\/span><span class=\"k\">v2.0.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-volume-a1000/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-volume-a1000/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-volume-a1000/config.json\" target=\"_blank\">配置<\/a><\/span>"},{"key":"panic-vol-revert-kc50","name":"科创50 · 量能×动量 OR 共振 择时策略","title":"科创50 · 量能×动量 OR 共振 择时策略 · 信号看板","href":"index-strategy/panic-vol-revert-kc50/index.html","universe":"科创50","version":"3.0.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":2.095149616059278,"年化收益":0.37601467699117075,"最大回撤":-0.18438109989250762,"夏普比率":1.2225570308944613},"bench":{"交易日数":892,"累计收益":0.12978321330902998,"年化收益":0.035074751079265054,"年化波动":0.37009370282551446,"夏普比率":0.2743338135387355,"索提诺比率":0.4653213759454196,"最大回撤":-0.47855371592012874,"卡玛比率":0.07329323733664013,"日胜率":0.48878923766816146},"extra":{"持仓占比":0.4562780269058296,"换手":61},"links":[{"label":"体检报告","href":"index-strategy/panic-vol-revert-kc50/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-vol-revert-kc50/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-vol-revert-kc50/config.json","exists":true}],"note":"量能 OR 动量；跨市场 7/8（仅上证50 失效）；持仓升至 43.8%，合并回撤 −21.1% 偏大；15bp 起夏普优势消失","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">科创50<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">37.60%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">209.51%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-18.44%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">1.22<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">3.51%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">量能 OR 动量；跨市场 7/8（仅上证50 失效）；持仓升至 43.8%，合并回撤 −21.1% 偏大；15bp 起夏普优势消失<\/span><span class=\"k\">v3.0.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-vol-revert-kc50/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-vol-revert-kc50/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-vol-revert-kc50/config.json\" target=\"_blank\">配置<\/a><\/span>"},{"key":"panic-vol-turn-cyb","name":"创业板指 · 量能双共振 择时策略","title":"创业板指 · 量能双共振 择时策略 · 信号看板","href":"index-strategy/panic-vol-turn-cyb/index.html","universe":"创业板指","version":"2.2.0","start":"2023-04-26","end":"2026-12-29","main":{"累计收益":1.2398325150847107,"年化收益":0.2558559213299978,"最大回撤":-0.20577501494608996,"夏普比率":1.1041913438404776},"bench":{"交易日数":892,"累计收益":-0.026429348886948256,"年化收益":-0.007538471686730497,"年化波动":0.33667223994974044,"夏普比率":0.1438139361059732,"索提诺比率":0.22836785864616846,"最大回撤":-0.5005513508840018,"卡玛比率":-0.015060336313980837,"日胜率":0.47085201793721976},"extra":{"持仓占比":0.40919282511210764,"换手":42},"links":[{"label":"体检报告","href":"index-strategy/panic-vol-turn-cyb/VALIDATION.md","exists":true},{"label":"追踪日志","href":"index-strategy/panic-vol-turn-cyb/TRACKING.md","exists":true},{"label":"配置","href":"index-strategy/panic-vol-turn-cyb/config.json","exists":true}],"note":"仅适用中盘成长（跨市场 7/8 超额为正，中证2000 例外）；v2.2.0 加价格兜底（连续2日低于MA60 达15% 即卖），回撤 −27.1%→−20.6%、持仓反降至 41.6%；但该腿市场特异、不可外推（科创50 −0.168、中证1000 −0.119 夏普）；⑦DSR 0.9466 未过（差 0.0034）；lag3 保留 81%","strip":"<span><span class=\"k\">标的<\/span> <span class=\"v\">创业板指<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">年化<\/span> <span class=\"v pos\">25.59%<\/span><\/span><span><span class=\"k\">累计<\/span> <span class=\"v pos\">123.98%<\/span><\/span><span><span class=\"k\">最大回撤<\/span> <span class=\"v neg\">-20.58%<\/span><\/span><span><span class=\"k\">夏普<\/span> <span class=\"v\">1.10<\/span><\/span><span><span class=\"k\">基准年化<\/span> <span class=\"v\">-0.75%<\/span><\/span><span class=\"sep\"><\/span><span><span class=\"k\">区间<\/span> <span class=\"v\">2023-04-26 ~ 2026-12-29<\/span><\/span><span class=\"edge\">仅适用中盘成长（跨市场 7/8 超额为正，中证2000 例外）；v2.2.0 加价格兜底（连续2日低于MA60 达15% 即卖），回撤 −27.1%→−20.6%、持仓反降至 41.6%；但该腿市场特异、不可外推（科创50 −0.168、中证1000 −0.119 夏普）；⑦DSR 0.9466 未过（差 0.0034）；lag3 保留 81%<\/span><span class=\"k\">v2.2.0<\/span><span class=\"spacer\"><\/span><span class=\"links\"><a href=\"index-strategy/panic-vol-turn-cyb/VALIDATION.md\" target=\"_blank\">体检报告<\/a><a href=\"index-strategy/panic-vol-turn-cyb/TRACKING.md\" target=\"_blank\">追踪日志<\/a><a href=\"index-strategy/panic-vol-turn-cyb/config.json\" target=\"_blank\">配置<\/a><\/span>"}]};</script>
+<script>
+const D = window.__DATA__;
+const items = D.items;
+const wrap = document.getElementById('frameWrap');
+let current = null;
+const loaded = {};          // key -> iframe 元素（惰性创建后常驻）
+
+function ensureFrame(it){
+  if(!loaded[it.key]){
+    const f = document.createElement('iframe');
+    f.title = it.name;
+    f.setAttribute('loading','lazy');
+    // 先插入 loading 占位，再设 src
+    const ld = document.createElement('div');
+    ld.className = 'loading';
+    ld.innerHTML = '<div class="spin"></div><div>正在加载看板…</div>';
+    wrap.appendChild(ld);
+    f.addEventListener('load', function(){ ld.remove(); }, {once:true});
+    f.src = it.href;                       // 首次激活才真正请求
+    f.style.display = 'none';
+    wrap.appendChild(f);
+    loaded[it.key] = f;
+  }
+  return loaded[it.key];
+}
+
+function activate(key, push){
+  const it = items.find(x => x.key === key);
+  if(!it) return;
+  if(current && current !== key && loaded[current]) loaded[current].style.display = 'none';
+  Object.keys(loaded).forEach(k => {
+    if(k !== key) loaded[k].style.display = 'none';
+    const ld = wrap.querySelector('.loading');
+    if(ld && k !== key) ld.remove();
+  });
+  const f = ensureFrame(it);
+  f.style.display = 'block';
+  current = key;
+
+  document.querySelectorAll('.tab').forEach(t =>
+    t.classList.toggle('on', t.dataset.key === key));
+
+  // 信息条
+  const s = document.getElementById('strip');
+  s.innerHTML = it.strip;
+  s.style.display = 'flex';
+
+  if(push && location.hash.slice(1) !== key) location.hash = key;
+}
+
+document.querySelectorAll('.tab').forEach(t =>
+  t.addEventListener('click', () => activate(t.dataset.key, true)));
+
+// 「总览」iframe 里点某一行 → 切到该策略的 Tab（而不是新开窗口）
+// ⚠️ file:// 下父页面读不到 iframe 的 contentDocument（安全限制），
+//    所以只能由子页面 postMessage 上来，不要尝试反向 DOM 访问。
+window.addEventListener('message', function(e){
+  const d = e.data;
+  if(d && d.type === 'wb:open' && d.key && items.some(x => x.key === d.key)){
+    activate(d.key, true);
+  }
+});
+
+window.addEventListener('hashchange', () => {
+  const k = location.hash.slice(1);
+  if(k && k !== current) activate(k, false);
+});
+
+// 初始：hash 优先，否则第一个
+const init = location.hash.slice(1);
+activate(items.some(x => x.key === init) ? init : items[0].key, false);
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-29",
+  "data_last_date": "2026-12-29",
+  "date": "2026-12-29",
+  "target_position": 0.0,
+  "target_position_label": "空仓观望",
+  "position": 0.0,
+  "nav": 2.2398325150847107,
+  "nav_bench": 0.9735706511130517,
+  "last_event": {
+    "date": "2026-12-08",
+    "action": "SELL",
+    "reason": "卖出信号（成交量分位（近2日最高） 0.250 < 0.3）"
+  },
+  "index_close": 2199.484,
+  "vol_ratio_pct60": 0.2,
+  "vol_ratio_pct60_max2": 0.2,
+  "vol_ratio": 0.8495949464957498,
+  "turnover_pct60": 0.15,
+  "turnover": 0.6761391592967171,
+  "px_ma60_max2": -0.11295107903393176,
+  "start": "2023-04-26"
+}

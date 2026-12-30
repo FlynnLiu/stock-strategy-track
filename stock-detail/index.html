@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>指标详情</title>
+<style>
+  :root {
+    --bg:#f6f8fb; --panel:#fff; --line:#e3e8ef; --line2:#eef2f7;
+    --text:#1f2937; --sec:#5b6b7f; --muted:#97a3b4; --blue:#185FA5;
+    --red:#d64541; --green:#12864a; --amber:#b87514;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { min-height:100%; }
+  body {
+    font-family:-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background:var(--bg); color:var(--text); font-size:13px; line-height:1.5;
+  }
+  .up { color:var(--red); } .dn { color:var(--green); }
+  .muted { color:var(--muted); } .sm { font-size:11px; }
+  .hd {
+    background:var(--panel); border-bottom:1px solid var(--line);
+    padding:12px 20px 10px; position:sticky; top:0; z-index:5;
+  }
+  .hd .top { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .btn {
+    font-family:inherit; font-size:12px; color:var(--sec); cursor:pointer;
+    background:#fff; border:1px solid var(--line); border-radius:6px;
+    padding:5px 11px; line-height:1.4; white-space:nowrap; text-decoration:none;
+  }
+  .btn:hover { color:var(--blue); border-color:#c7d5ee; background:#f7faff; }
+  .btn:disabled { opacity:.55; cursor:default; }
+  .btn.primary { color:var(--blue); border-color:#c7d5ee; background:#eef4ff; font-weight:600; }
+  .hd h1 { font-size:18px; font-weight:700; letter-spacing:.01em; }
+  .hd h1 .code { font-size:13px; font-weight:500; color:var(--muted); margin-left:6px; }
+  .chip {
+    font-size:10.5px; color:var(--sec); background:#eef2f7; border:1px solid var(--line);
+    border-radius:999px; padding:1px 9px; white-space:nowrap;
+  }
+  .spacer { flex:1; }
+  .quote { display:flex; gap:18px; flex-wrap:wrap; align-items:baseline; margin-top:8px; }
+  .quote .big { font-size:25px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .quote .chg { font-size:14px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .quote .kv { font-size:12px; color:var(--sec); }
+  .quote .kv b { color:var(--text); font-weight:600; font-variant-numeric:tabular-nums; }
+  .meta { font-size:11px; color:var(--muted); margin-top:5px; display:flex; gap:14px; flex-wrap:wrap; }
+  .errbar {
+    display:none; margin-top:8px; padding:7px 10px; border-radius:6px;
+    background:#fff7e6; border:1px solid #f2d49b; color:var(--amber); font-size:11.5px;
+  }
+  .errbar.on { display:block; }
+  main { padding:12px 14px 30px; width:100%; }
+  .card {
+    background:var(--panel); border:1px solid var(--line); border-radius:9px;
+    margin-bottom:12px; overflow:hidden; box-shadow:0 1px 2px rgba(15,23,42,.03);
+  }
+  .cardh {
+    display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+    padding:8px 13px; border-bottom:1px solid var(--line2); background:#fbfcfe;
+  }
+  .cardh h2 { font-size:13px; font-weight:700; }
+  .cardh h2 .thin { font-weight:400; color:var(--muted); font-size:11px; margin-left:4px; }
+  .lg { display:flex; gap:12px; flex-wrap:wrap; font-size:11px; color:var(--sec); font-variant-numeric:tabular-nums; }
+  .lg .k { white-space:nowrap; }
+  .lg .k i { display:inline-block; width:10px; height:3px; border-radius:1px; margin-right:4px; vertical-align:2px; }
+  .chartbox { padding:6px 4px 4px; width:100%; overflow:hidden; }
+  .chartbox svg { display:block; }
+  .ax { font-size:10.5px; fill:#7c899b; font-variant-numeric:tabular-nums; }
+  .axp { font-size:10.5px; }
+  .note { padding:6px 13px 9px; font-size:10.5px; color:var(--muted); line-height:1.7; }
+  .note code { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:10px; background:#f4f6fa; border:1px solid var(--line2); padding:0 4px; border-radius:3px; }
+  .tip {
+    display:none; position:fixed; z-index:99; pointer-events:none;
+    background:rgba(20,28,40,.92); color:#fff; font-size:11px; line-height:1.65;
+    padding:7px 9px; border-radius:6px; max-width:290px; font-variant-numeric:tabular-nums;
+    box-shadow:0 4px 14px rgba(0,0,0,.22);
+  }
+  .tip b { color:#fff; }
+  .tip .m { color:#aebacb; }
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="top">
+    <a class="btn" id="btnBack" href="#">← 返回</a>
+    <h1 id="title">指标详情</h1>
+    <span class="chip" id="srcChip"></span>
+    <span class="spacer"></span>
+    <span class="muted sm" id="nextInfo"></span>
+    <button class="btn primary" id="btnRefresh" type="button">⟳ 刷新数据</button>
+  </div>
+  <div class="quote" id="quoteBar"><span class="muted">加载中…</span></div>
+  <div class="meta" id="metaBar"></div>
+  <div class="errbar" id="errBar"></div>
+</header>
+<main>
+  <section class="card">
+    <div class="cardh"><h2>分时图 <span class="thin">价格 + 分时均价线</span></h2><span class="lg" id="lgMin"></span></div>
+    <div class="chartbox" id="cMin"></div>
+  </section>
+  <section class="card">
+    <div class="cardh"><h2>K 线图 <span class="thin">近半年 · 前复权 · MA5 / 10 / 20 / 60 / 250</span></h2><span class="lg" id="lgK"></span></div>
+    <div class="chartbox" id="cK"></div>
+  </section>
+  <section class="card">
+    <div class="cardh"><h2>成交量 <span class="thin">手 · 与 K 线同日</span></h2><span class="lg" id="lgV"></span></div>
+    <div class="chartbox" id="cV"></div>
+  </section>
+  <section class="card">
+    <div class="cardh"><h2>布林威廉图 <span class="thin">BOLLB · WIDTH · WR · WRMA · B / S / 破</span></h2><span class="lg" id="lgB"></span></div>
+    <div class="chartbox" id="cB"></div>
+    <div class="note">
+      公式：<code>BOLLB=(C-LOWER)/(UPPER-LOWER)</code>（红粗线）
+      <code>WIDTH=0.6*(UPPER-LOWER)/MID</code>（品红线）
+      <code>WR=(HHV(H,14)-C)/(HHV(H,14)-LLV(L,14))</code>（细线）
+      <code>WRMA=MA(WR,3)</code>（绿线）
+      <code>BIAS=(C-LOWER)/LOWER*100</code>（NODRAW，仅用于「破」）
+      · <b>B</b> = BOLLB 上穿 WIDTH 且 MD≥REF(MD,1) · <b>S</b> = 前一日 BOLLB&gt;1 且当日 BOLLB&lt;1 · <b>破</b> = BIAS&lt;0
+      · 灰点线为 0 / 0.5 / 1 参考线；指标在 MA20 / EMA 预热完成后才出值，图形只画近半年区间。
+    </div>
+  </section>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+(function () {
+  'use strict';
+  var qs = new URLSearchParams(location.search);
+  var CODE = (qs.get('code') || '').trim();
+  var SRC = (qs.get('src') || '').trim();
+  if (!SRC) SRC = 'point';
+  var PORTS = { point: 8775 };
+  var SRC_NAME = { point: '波段追踪 · 127.0.0.1:8775' };
+  var API = 'http://127.0.0.1:' + (PORTS[SRC] || 8775);
+  var BACK = '../point-track/index.html';
+  var state = { data: null, loading: false, nextAt: null, timer: null };
+  var PD = 2;
+  var tip = document.getElementById('tip');
+  var UP = '#d64541', DN = '#12864a';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function fmt(v, d) {
+    if (v == null || isNaN(v)) return '—';
+    return Number(v).toFixed(d == null ? PD : d);
+  }
+  function pct(v, d) {
+    if (v == null || isNaN(v)) return '—';
+    return (v >= 0 ? '+' : '') + Number(v).toFixed(d == null ? 2 : d) + '%';
+  }
+  function fmtVol(v) {
+    if (v == null || isNaN(v)) return '—';
+    if (v >= 1e8) return (v / 1e8).toFixed(2) + '亿手';
+    if (v >= 1e4) return (v / 1e4).toFixed(1) + '万手';
+    return Math.round(v) + '手';
+  }
+  function showErr(msg) {
+    var el = document.getElementById('errBar');
+    el.textContent = msg; el.classList.add('on');
+  }
+  function hideErr() { document.getElementById('errBar').classList.remove('on'); }
+  function showTip(html, x, y) {
+    tip.innerHTML = html; tip.style.display = 'block';
+    var r = tip.getBoundingClientRect();
+    var left = x + 14, top = y + 14;
+    if (left + r.width > window.innerWidth - 8) left = x - r.width - 12;
+    if (top + r.height > window.innerHeight - 8) top = y - r.height - 12;
+    tip.style.left = Math.max(4, left) + 'px';
+    tip.style.top = Math.max(4, top) + 'px';
+  }
+  function hideTip() { tip.style.display = 'none'; }
+
+  function seriesPath(vals, from, xOf, yOf) {
+    var d = '', pen = false;
+    for (var i = from; i < vals.length; i++) {
+      var v = vals[i];
+      if (v == null || isNaN(v)) { pen = false; continue; }
+      d += (d ? ' ' : '') + (pen ? 'L' : 'M') + xOf(i).toFixed(1) + ',' + yOf(v).toFixed(1);
+      pen = true;
+    }
+    return d;
+  }
+
+  // ------------------------------------------------------------------ 分时图
+  function drawMinute() {
+    var d = state.data, m = d.minute, q = d.quote;
+    var box = document.getElementById('cMin');
+    var W = Math.max(360, box.clientWidth || 1000), H = 300;
+    var padL = 58, padR = 64, padT = 14, padB = 24;
+    var pW = W - padL - padR, pH = H - padT - padB;
+    var prev = q.prev_close || (m.p.length ? m.p[0] : 1);
+    function toSlot(t) {
+      var a = String(t).split(':'), mins = (+a[0]) * 60 + (+a[1]);
+      if (mins >= 570 && mins <= 690) return mins - 570;
+      if (mins >= 780 && mins <= 900) return 121 + (mins - 780);
+      return null;
+    }
+    var pts = [], i, maxDev = prev * 0.004;
+    for (i = 0; i < m.p.length; i++) {
+      var sl = toSlot(m.t[i]);
+      if (sl == null) continue;
+      pts.push([sl, m.p[i], m.avg[i], i]);
+      maxDev = Math.max(maxDev, Math.abs(m.p[i] - prev), Math.abs(m.avg[i] - prev));
+    }
+    maxDev *= 1.10;
+    var yMax = prev + maxDev, yMin = prev - maxDev;
+    function xOf(s) { return padL + (s / 241) * pW; }
+    function yOf(v) { return padT + (yMax - v) / (yMax - yMin) * pH; }
+    var out = ['<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">'];
+    for (i = 0; i <= 4; i++) {
+      var v = yMax - (yMax - yMin) * i / 4, y = yOf(v);
+      out.push('<line x1="' + padL + '" y1="' + y + '" x2="' + (padL + pW) + '" y2="' + y + '" stroke="' + (i === 2 ? '#cbd5e1' : '#eef2f7') + '" stroke-width="1"' + (i === 2 ? ' stroke-dasharray="4 3"' : '') + '/>');
+      var ltxt = (i === 2) ? '0.00%' : pct((v / prev - 1) * 100, 2);
+      out.push('<text x="' + (padL - 6) + '" y="' + (y + 3.5) + '" text-anchor="end" class="ax ' + (v > prev ? 'up' : (v < prev ? 'dn' : '')) + '">' + ltxt + '</text>');
+      out.push('<text x="' + (padL + pW + 6) + '" y="' + (y + 3.5) + '" class="ax">' + v.toFixed(PD) + '</text>');
+    }
+    var ticks = [[0, '09:30', 'start'], [60, '10:30', 'middle'], [120, '11:30/13:00', 'middle'], [180, '14:00', 'middle'], [241, '15:00', 'end']];
+    ticks.forEach(function (t) {
+      var x = xOf(t[0]);
+      out.push('<line x1="' + x + '" y1="' + padT + '" x2="' + x + '" y2="' + (padT + pH) + '" stroke="#eef2f7" stroke-width="1"/>');
+      out.push('<text x="' + x + '" y="' + (H - 6) + '" text-anchor="' + t[2] + '" class="ax">' + t[1] + '</text>');
+    });
+    if (pts.length) {
+      var priceD = '', avgD = '';
+      pts.forEach(function (p, j) {
+        var xs = xOf(p[0]).toFixed(1);
+        priceD += (j ? 'L' : 'M') + xs + ',' + yOf(p[1]).toFixed(1) + ' ';
+        avgD += (j ? 'L' : 'M') + xs + ',' + yOf(p[2]).toFixed(1) + ' ';
+      });
+      var area = priceD + 'L' + xOf(pts[pts.length - 1][0]).toFixed(1) + ',' + (padT + pH) +
+        ' L' + xOf(pts[0][0]).toFixed(1) + ',' + (padT + pH) + ' Z';
+      out.push('<path d="' + area + '" fill="#2563eb" fill-opacity="0.06" stroke="none"/>');
+      out.push('<path d="' + priceD + '" fill="none" stroke="#2563eb" stroke-width="1.6"/>');
+      out.push('<path d="' + avgD + '" fill="none" stroke="#f59e0b" stroke-width="1.25"/>');
+      var lp = pts[pts.length - 1];
+      out.push('<circle cx="' + xOf(lp[0]) + '" cy="' + yOf(lp[1]) + '" r="3" fill="#2563eb"/>');
+    }
+    out.push('<g class="mh" style="display:none"><line class="mhv" y1="' + padT + '" y2="' + (padT + pH) + '" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>' +
+      '<circle class="mhc1" r="3.5" fill="#2563eb" stroke="#fff" stroke-width="1"/>' +
+      '<circle class="mhc2" r="3" fill="#f59e0b" stroke="#fff" stroke-width="1"/></g>');
+    out.push('</svg>');
+    box.innerHTML = out.join('');
+    var svg = box.querySelector('svg'), gh = box.querySelector('.mh');
+    svg.addEventListener('mousemove', function (e) {
+      if (!pts.length) return;
+      var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+      if (x < padL || x > padL + pW) { gh.style.display = 'none'; hideTip(); return; }
+      var sl = (x - padL) / pW * 241, best = pts[0];
+      for (var k = 1; k < pts.length; k++) if (Math.abs(pts[k][0] - sl) < Math.abs(best[0] - sl)) best = pts[k];
+      var bx = xOf(best[0]), by = yOf(best[1]), bay = yOf(best[2]);
+      gh.style.display = '';
+      var vl = gh.querySelector('.mhv'); vl.setAttribute('x1', bx); vl.setAttribute('x2', bx);
+      var c1 = gh.querySelector('.mhc1'); c1.setAttribute('cx', bx); c1.setAttribute('cy', by);
+      var c2 = gh.querySelector('.mhc2'); c2.setAttribute('cx', bx); c2.setAttribute('cy', bay);
+      var ch = (best[1] / prev - 1) * 100;
+      showTip('<b>' + esc(m.date) + ' ' + esc(m.t[best[3]]) + '</b><br>' +
+        '价格 <b>' + fmt(best[1]) + '</b>　<span class="' + (ch >= 0 ? '' : '') + '">' + pct(ch) + '</span><br>' +
+        '均价 <b>' + fmt(best[2]) + '</b>　昨收 ' + fmt(prev), e.clientX, e.clientY);
+    });
+    svg.addEventListener('mouseleave', function () { gh.style.display = 'none'; hideTip(); });
+  }
+
+  // ------------------------------------------------------------------ K 线图
+  function kGeom(boxW, H) {
+    var d = state.data.daily, from = d.disp_from, n = d.count, cnt = n - from;
+    var padL = 58, padR = 64, padT = 14, padB = 24;
+    var pW = boxW - padL - padR, pH = H - padT - padB;
+    var step = pW / Math.max(1, cnt);
+    return { d: d, from: from, n: n, cnt: cnt, padL: padL, padR: padR, padT: padT, padB: padB, pW: pW, pH: pH, step: step, H: H };
+  }
+  function xIndex(g, i) { return g.padL + (i - g.from + 0.5) * g.step; }
+
+  function drawK() {
+    var box = document.getElementById('cK');
+    var W = Math.max(360, box.clientWidth || 1000), H = 380;
+    var g = kGeom(W, H), d = g.d, i;
+    var hi = -Infinity, lo = Infinity;
+    var maKeys = ['ma5', 'ma10', 'ma20', 'ma60', 'ma250'];
+    for (i = g.from; i < g.n; i++) {
+      hi = Math.max(hi, d.high[i]); lo = Math.min(lo, d.low[i]);
+      maKeys.forEach(function (k) { var v = d[k][i]; if (v != null) { hi = Math.max(hi, v); lo = Math.min(lo, v); } });
+    }
+    var pad = (hi - lo) * 0.06 || hi * 0.01;
+    var yMax = hi + pad, yMin = lo - pad;
+    function yOf(v) { return g.padT + (yMax - v) / (yMax - yMin) * g.pH; }
+    var out = ['<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">'];
+    for (i = 0; i <= 4; i++) {
+      var v = yMax - (yMax - yMin) * i / 4, y = yOf(v);
+      out.push('<line x1="' + g.padL + '" y1="' + y + '" x2="' + (g.padL + g.pW) + '" y2="' + y + '" stroke="#eef2f7" stroke-width="1"/>');
+      out.push('<text x="' + (g.padL + g.pW + 6) + '" y="' + (y + 3.5) + '" class="ax">' + v.toFixed(PD) + '</text>');
+    }
+    // 月份竖线 + 底部日期
+    var lastLab = -999;
+    for (i = g.from; i < g.n; i++) {
+      var ym = d.dates[i].slice(0, 7);
+      if (i === g.from || ym !== d.dates[i - 1].slice(0, 7)) {
+        var x = xIndex(g, i) - g.step * 0.5;
+        x = Math.max(g.padL, x);
+        out.push('<line x1="' + x + '" y1="' + g.padT + '" x2="' + x + '" y2="' + (g.padT + g.pH) + '" stroke="#f1f5f9" stroke-width="1"/>');
+        if ((i - g.from) - lastLab >= 8) {
+          out.push('<text x="' + (x + 3) + '" y="' + (H - 6) + '" class="ax">' + d.dates[i].slice(5) + '</text>');
+          lastLab = i - g.from;
+        }
+      }
+    }
+    var bodyW = Math.max(1.5, Math.min(10, g.step * 0.66));
+    for (i = g.from; i < g.n; i++) {
+      var up = d.close[i] >= d.open[i], col = up ? UP : DN, cx = xIndex(g, i);
+      out.push('<line x1="' + cx.toFixed(1) + '" y1="' + yOf(d.high[i]).toFixed(1) + '" x2="' + cx.toFixed(1) + '" y2="' + yOf(d.low[i]).toFixed(1) + '" stroke="' + col + '" stroke-width="1"/>');
+      var y1 = yOf(Math.max(d.open[i], d.close[i])), y2 = yOf(Math.min(d.open[i], d.close[i]));
+      var bh = Math.max(1, y2 - y1);
+      out.push('<rect x="' + (cx - bodyW / 2).toFixed(1) + '" y="' + y1.toFixed(1) + '" width="' + bodyW.toFixed(1) + '" height="' + bh.toFixed(1) + '" fill="' + col + '"/>');
+    }
+    var maCol = { ma5: '#f59e0b', ma10: '#2563eb', ma20: '#9333ea', ma60: '#0891b2', ma250: '#db2777' };
+    maKeys.forEach(function (k) {
+      var p = seriesPath(d[k], g.from, function (ii) { return xIndex(g, ii); }, yOf);
+      if (p) out.push('<path d="' + p + '" fill="none" stroke="' + maCol[k] + '" stroke-width="1.25" stroke-linejoin="round"/>');
+    });
+    out.push('<g class="mh" style="display:none"><line class="mhv" y1="' + g.padT + '" y2="' + (g.padT + g.pH) + '" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>' +
+      '<line class="mhh" x1="' + g.padL + '" x2="' + (g.padL + g.pW) + '" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/></g>');
+    out.push('</svg>');
+    box.innerHTML = out.join('');
+    var svg = box.querySelector('svg'), gh = box.querySelector('.mh');
+    svg.addEventListener('mousemove', function (e) {
+      var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+      if (x < g.padL || x > g.padL + g.pW) { gh.style.display = 'none'; hideTip(); return; }
+      var idx = Math.floor((x - g.padL) / g.step) + g.from;
+      idx = Math.max(g.from, Math.min(g.n - 1, idx));
+      var cx = xIndex(g, idx), cy = yOf(d.close[idx]);
+      gh.style.display = '';
+      var vl = gh.querySelector('.mhv'); vl.setAttribute('x1', cx); vl.setAttribute('x2', cx);
+      var hl = gh.querySelector('.mhh'); hl.setAttribute('y1', cy); hl.setAttribute('y2', cy);
+      var chg = idx > 0 ? (d.close[idx] / d.close[idx - 1] - 1) * 100 : null;
+      var html = '<b>' + esc(d.dates[idx]) + '</b>　' + pct(chg) + '<br>' +
+        '开 ' + fmt(d.open[idx]) + '　高 ' + fmt(d.high[idx]) + '<br>' +
+        '低 ' + fmt(d.low[idx]) + '　收 <b>' + fmt(d.close[idx]) + '</b><br>' +
+        '量 ' + fmtVol(d.vol[idx]) + '<br>';
+      maKeys.forEach(function (k) {
+        if (d[k][idx] != null) html += '<span class="m">' + k.toUpperCase() + '</span> ' + fmt(d[k][idx]) + '　';
+      });
+      showTip(html, e.clientX, e.clientY);
+    });
+    svg.addEventListener('mouseleave', function () { gh.style.display = 'none'; hideTip(); });
+  }
+
+  // ------------------------------------------------------------------ 成交量
+  function drawVol() {
+    var box = document.getElementById('cV');
+    var W = Math.max(360, box.clientWidth || 1000), H = 150;
+    var g = kGeom(W, H), d = g.d, i;
+    var maxV = 0;
+    for (i = g.from; i < g.n; i++) maxV = Math.max(maxV, d.vol[i]);
+    if (maxV <= 0) maxV = 1;
+    function yOf(v) { return g.padT + g.pH - (v / maxV) * g.pH; }
+    var out = ['<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">'];
+    [0, 0.5, 1].forEach(function (f) {
+      var v = maxV * f, y = yOf(v);
+      out.push('<line x1="' + g.padL + '" y1="' + y + '" x2="' + (g.padL + g.pW) + '" y2="' + y + '" stroke="#eef2f7" stroke-width="1"/>');
+      out.push('<text x="' + (g.padL + g.pW + 6) + '" y="' + (y + 3.5) + '" class="ax">' + fmtVol(v) + '</text>');
+    });
+    var bodyW = Math.max(1.5, Math.min(10, g.step * 0.66));
+    for (i = g.from; i < g.n; i++) {
+      var up = d.close[i] >= d.open[i], cx = xIndex(g, i);
+      var y = yOf(d.vol[i]), h = Math.max(1, g.padT + g.pH - y);
+      out.push('<rect x="' + (cx - bodyW / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bodyW.toFixed(1) + '" height="' + h.toFixed(1) + '" fill="' + (up ? UP : DN) + '" fill-opacity="0.82"/>');
+    }
+    out.push('<g class="mh" style="display:none"><line class="mhv" y1="' + g.padT + '" y2="' + (g.padT + g.pH) + '" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/></g>');
+    out.push('</svg>');
+    box.innerHTML = out.join('');
+    var svg = box.querySelector('svg'), gh = box.querySelector('.mh');
+    svg.addEventListener('mousemove', function (e) {
+      var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+      if (x < g.padL || x > g.padL + g.pW) { gh.style.display = 'none'; hideTip(); return; }
+      var idx = Math.floor((x - g.padL) / g.step) + g.from;
+      idx = Math.max(g.from, Math.min(g.n - 1, idx));
+      var cx = xIndex(g, idx);
+      gh.style.display = '';
+      var vl = gh.querySelector('.mhv'); vl.setAttribute('x1', cx); vl.setAttribute('x2', cx);
+      var ratio = idx > 0 && d.vol[idx - 1] ? (d.vol[idx] / d.vol[idx - 1] - 1) * 100 : null;
+      showTip('<b>' + esc(d.dates[idx]) + '</b><br>成交量 <b>' + fmtVol(d.vol[idx]) + '</b><br>' +
+        (ratio == null ? '' : '<span class="m">较前日</span> ' + pct(ratio, 1)), e.clientX, e.clientY);
+    });
+    svg.addEventListener('mouseleave', function () { gh.style.display = 'none'; hideTip(); });
+  }
+
+  // ------------------------------------------------------------------ 布林威廉
+  function drawBoll() {
+    var box = document.getElementById('cB');
+    var W = Math.max(360, box.clientWidth || 1000), H = 330;
+    var g = kGeom(W, H), d = g.d, i;
+    var keys = ['bollb', 'width', 'wr', 'wrma'];
+    var hi = -Infinity, lo = Infinity;
+    for (i = g.from; i < g.n; i++) {
+      keys.forEach(function (k) { var v = d[k][i]; if (v != null) { hi = Math.max(hi, v); lo = Math.min(lo, v); } });
+    }
+    if (!isFinite(hi)) { hi = 1; lo = 0; }
+    var yMax = Math.max(1.08, hi + 0.05), yMin = Math.min(0, lo - 0.05);
+    function yOf(v) { return g.padT + (yMax - v) / (yMax - yMin) * g.pH; }
+    var out = ['<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">'];
+    // 0 / 0.5 / 1 参考线（COLORGRAY DOTLINE）+ 右端标签（ISLASTBAR）
+    [0, 0.5, 1].forEach(function (lv) {
+      var y = yOf(lv);
+      out.push('<line x1="' + g.padL + '" y1="' + y + '" x2="' + (g.padL + g.pW) + '" y2="' + y + '" stroke="#b9c2cf" stroke-width="1" stroke-dasharray="2 4"/>');
+      out.push('<text x="' + (g.padL + g.pW + 4) + '" y="' + (y + 3.5) + '" class="ax" fill="#94a3b8"> ' + lv + '</text>');
+    });
+    // 月份竖线
+    for (i = g.from; i < g.n; i++) {
+      var ym = d.dates[i].slice(0, 7);
+      if (i === g.from || ym !== d.dates[i - 1].slice(0, 7)) {
+        var x = Math.max(g.padL, xIndex(g, i) - g.step * 0.5);
+        out.push('<line x1="' + x + '" y1="' + g.padT + '" x2="' + x + '" y2="' + (g.padT + g.pH) + '" stroke="#f1f5f9" stroke-width="1"/>');
+      }
+    }
+    var col = { bollb: '#e53935', width: '#d81b9a', wr: '#64748b', wrma: '#16a34a' };
+    var wid = { bollb: 2, width: 1.15, wr: 0.9, wrma: 1.25 };
+    keys.forEach(function (k) {
+      var p = seriesPath(d[k], g.from, function (ii) { return xIndex(g, ii); }, yOf);
+      if (p) out.push('<path d="' + p + '" fill="none" stroke="' + col[k] + '" stroke-width="' + wid[k] + '" stroke-linejoin="round"/>');
+    });
+    // B / S / 破 标记（DRAWTEXT）
+    for (i = g.from; i < g.n; i++) {
+      var bb = d.bollb[i];
+      if (bb == null) continue;
+      var cx = xIndex(g, i).toFixed(1);
+      function mark(txt, yv, c) {
+        return '<text x="' + cx + '" y="' + (yOf(yv) + 3.5).toFixed(1) + '" text-anchor="middle" font-size="11" font-weight="700" fill="' + c + '" stroke="#ffffff" stroke-width="3" paint-order="stroke">' + txt + '</text>';
+      }
+      if (d.B[i]) out.push(mark('B', bb * 0.95, UP));
+      if (d.S[i]) out.push(mark('S', bb * 1.05, DN));
+      if (d.po[i]) out.push(mark('破', bb * 0.85, UP));
+    }
+    out.push('<g class="mh" style="display:none"><line class="mhv" y1="' + g.padT + '" y2="' + (g.padT + g.pH) + '" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/></g>');
+    out.push('</svg>');
+    box.innerHTML = out.join('');
+    var svg = box.querySelector('svg'), gh = box.querySelector('.mh');
+    svg.addEventListener('mousemove', function (e) {
+      var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+      if (x < g.padL || x > g.padL + g.pW) { gh.style.display = 'none'; hideTip(); return; }
+      var idx = Math.floor((x - g.padL) / g.step) + g.from;
+      idx = Math.max(g.from, Math.min(g.n - 1, idx));
+      var cx = xIndex(g, idx);
+      gh.style.display = '';
+      var vl = gh.querySelector('.mhv'); vl.setAttribute('x1', cx); vl.setAttribute('x2', cx);
+      var sig = [];
+      if (d.B[idx]) sig.push('<b style="color:#ff8787">B</b>');
+      if (d.S[idx]) sig.push('<b style="color:#69db7c">S</b>');
+      if (d.po[idx]) sig.push('<b style="color:#ff8787">破</b>');
+      var html = '<b>' + esc(d.dates[idx]) + '</b>　收盘 ' + fmt(d.close[idx]) +
+        (sig.length ? '　信号 ' + sig.join(' ') : '') + '<br>' +
+        '<span class="m">BOLLB</span> ' + (d.bollb[idx] == null ? '—' : d.bollb[idx].toFixed(4)) +
+        '　<span class="m">WIDTH</span> ' + (d.width[idx] == null ? '—' : d.width[idx].toFixed(4)) + '<br>' +
+        '<span class="m">WR</span> ' + (d.wr[idx] == null ? '—' : d.wr[idx].toFixed(4)) +
+        '　<span class="m">WRMA</span> ' + (d.wrma[idx] == null ? '—' : d.wrma[idx].toFixed(4)) + '<br>' +
+        '<span class="m">BIAS</span> ' + (d.bias[idx] == null ? '—' : d.bias[idx].toFixed(2) + '%') +
+        '　<span class="m">MID</span> ' + (d.mid[idx] == null ? '—' : fmt(d.mid[idx], 3));
+      showTip(html, e.clientX, e.clientY);
+    });
+    svg.addEventListener('mouseleave', function () { gh.style.display = 'none'; hideTip(); });
+  }
+
+  // ------------------------------------------------------------------ 页面渲染
+  function renderAll() {
+    var d = state.data;
+    PD = d.kind === 'etf' ? 3 : 2;
+    var q = d.quote || {}, s = d.summary || {}, m = d.minute;
+    document.title = d.name + '(' + d.code + ') · 指标详情';
+    document.getElementById('title').innerHTML = esc(d.name) + '<span class="code">' + esc(d.code) + '</span>';
+    document.getElementById('srcChip').textContent = SRC_NAME[d.src || SRC] || '';
+    document.getElementById('btnBack').onclick = function (e) {
+      e.preventDefault();
+      if (history.length > 1) history.back(); else location.href = BACK;
+    };
+    var chg = q.chg;
+    var ccls = chg > 0 ? 'up' : (chg < 0 ? 'dn' : '');
+    var chgAbs = (q.price != null && q.prev_close != null) ? (q.price - q.prev_close) : null;
+    document.getElementById('quoteBar').innerHTML =
+      '<span class="big ' + ccls + '">' + fmt(q.price) + '</span>' +
+      '<span class="chg ' + ccls + '">' + (chgAbs == null ? '' : (chgAbs >= 0 ? '+' : '') + fmt(chgAbs)) + '　' + pct(chg) + '</span>' +
+      '<span class="kv">今开 <b>' + fmt(q.open) + '</b></span>' +
+      '<span class="kv">最高 <b>' + fmt(q.high) + '</b></span>' +
+      '<span class="kv">最低 <b>' + fmt(q.low) + '</b></span>' +
+      '<span class="kv">昨收 <b>' + fmt(q.prev_close) + '</b></span>' +
+      '<span class="kv">成交量 <b>' + fmtVol(q.volume) + '</b></span>' +
+      '<span class="kv">成交额 <b>' + (q.amount_wan == null ? '—' : (q.amount_wan / 1e4).toFixed(2) + '亿') + '</b></span>' +
+      '<span class="kv">换手 <b>' + (q.turnover == null ? '—' : q.turnover.toFixed(2) + '%') + '</b></span>';
+    document.getElementById('metaBar').innerHTML =
+      '<span>数据更新：' + esc(d.updated) + '</span>' +
+      '<span>行情时间：' + esc(q.time || '—') + '</span>' +
+      '<span>分时：' + esc(m.date || '—') + ' 至 ' + esc(m.last_time || '—') + '（' + m.n + ' 分钟）</span>' +
+      '<span>日线：' + esc(d.daily.dates[0]) + ' ~ ' + esc(d.daily.dates[d.daily.count - 1]) + '（显示近半年 ' + (d.daily.count - d.daily.disp_from) + ' 根）</span>' +
+      '<span>数据源：' + esc(SRC_NAME[d.src || SRC]) + '</span>';
+
+    // 图例
+    var lastP = m.p.length ? m.p[m.p.length - 1] : q.price;
+    var lastA = m.avg.length ? m.avg[m.avg.length - 1] : null;
+    document.getElementById('lgMin').innerHTML =
+      '<span class="k"><i style="background:#2563eb"></i>价格 ' + fmt(lastP) + '</span>' +
+      '<span class="k"><i style="background:#f59e0b"></i>分时均价 ' + fmt(lastA) + '</span>' +
+      '<span class="k">昨收 ' + fmt(q.prev_close) + '</span>' +
+      '<span class="k">日线收盘 ' + fmt(s.price) + '</span>';
+    var maCol = { ma5: '#f59e0b', ma10: '#2563eb', ma20: '#9333ea', ma60: '#0891b2', ma250: '#db2777' };
+    var lgK = document.getElementById('lgK');
+    lgK.innerHTML = '';
+    ['ma5', 'ma10', 'ma20', 'ma60', 'ma250'].forEach(function (k) {
+      lgK.innerHTML += '<span class="k"><i style="background:' + maCol[k] + '"></i>' + k.toUpperCase() + ' ' + fmt(d.daily[k][d.daily.count - 1]) + '</span>';
+    });
+    document.getElementById('lgV').innerHTML = '<span class="k">今日量 ' + fmtVol(q.volume) + '</span><span class="k">日线最新 ' + fmtVol(d.daily.vol[d.daily.count - 1]) + '</span>';
+    document.getElementById('lgB').innerHTML =
+      '<span class="k"><i style="background:#e53935"></i>BOLLB ' + (s.bollb == null ? '—' : s.bollb.toFixed(4)) + '</span>' +
+      '<span class="k"><i style="background:#d81b9a"></i>WIDTH ' + (s.width == null ? '—' : s.width.toFixed(4)) + '</span>' +
+      '<span class="k"><i style="background:#64748b"></i>WR ' + (s.wr == null ? '—' : s.wr.toFixed(4)) + '</span>' +
+      '<span class="k"><i style="background:#16a34a"></i>WRMA ' + (s.wrma == null ? '—' : s.wrma.toFixed(4)) + '</span>' +
+      '<span class="k">BIAS ' + (s.bias == null ? '—' : (s.bias >= 0 ? '+' : '') + s.bias.toFixed(2) + '%') + '</span>' +
+      '<span class="k">近信号 B ' + (s.last_B || '无') + ' · S ' + (s.last_S || '无') + ' · 破 ' + (s.last_po || '无') + '</span>';
+    // 重置图例（重绘会重复 append）
+    drawMinute(); drawK(); drawVol(); drawBoll();
+  }
+
+  // ------------------------------------------------------------------ 刷新调度
+  function updateNextInfo() {
+    var d = state.data, el = document.getElementById('nextInfo');
+    if (!d) { el.textContent = ''; return; }
+    var mins = Math.round((d.interval || (SRC === 'daily' ? 900 : 1800)) / 60);
+    var extra = (d.src === 'daily' ? '跟随日内追踪刷新 · 每' : '跟随波段追踪刷新 · 每') + mins + ' 分钟';
+    if (state.nextAt) {
+      var dt = new Date(state.nextAt);
+      el.textContent = extra + ' · 下次自动刷新 ' + pad2(dt.getHours()) + ':' + pad2(dt.getMinutes()) + ':' + pad2(dt.getSeconds());
+    } else {
+      el.textContent = extra + ' · 收盘后不自动刷新';
+    }
+  }
+  function schedule(ts) {
+    state.nextAt = ts || null;
+    updateNextInfo();
+    if (state.timer) clearTimeout(state.timer);
+    if (!state.nextAt) return;
+    var tick = function () {
+      if (!state.nextAt) return;
+      var left = state.nextAt - Date.now();
+      if (left <= 0) { fetchDetail(false); return; }
+      state.timer = setTimeout(tick, Math.min(left, 20000));
+    };
+    state.timer = setTimeout(tick, Math.min(Math.max(0, state.nextAt - Date.now()), 20000));
+  }
+  function fetchDetail(force) {
+    if (state.loading) return;
+    state.loading = true;
+    var btn = document.getElementById('btnRefresh');
+    btn.disabled = true; btn.textContent = force ? '刷新中…' : '加载中…';
+    var url = API + '/detail?code=' + encodeURIComponent(CODE) + (force ? '&force=1' : '') + '&_=' + Date.now();
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); })
+      .then(function (res) {
+        state.loading = false; btn.disabled = false; btn.textContent = '⟳ 刷新数据';
+        if (!res.ok || !res.j || !res.j.ok) throw new Error((res.j && res.j.err) || ('HTTP ' + res.status));
+        state.data = res.j;
+        hideErr();
+        renderAll();
+        schedule(res.j.next_refresh_ts);
+      })
+      .catch(function (e) {
+        state.loading = false; btn.disabled = false; btn.textContent = '⟳ 刷新数据';
+        showErr('读取详情数据失败：' + (e && e.message ? e.message : e) +
+          '　请确认 point-track（127.0.0.1:8775）服务正在运行。');
+        schedule(Date.now() + 30000);
+      });
+  }
+  document.getElementById('btnRefresh').addEventListener('click', function () { fetchDetail(true); });
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && state.nextAt && Date.now() >= state.nextAt) fetchDetail(false);
+  });
+  var rsTimer = null;
+  window.addEventListener('resize', function () {
+    if (!state.data) return;
+    clearTimeout(rsTimer);
+    rsTimer = setTimeout(function () { renderAll(); }, 150);
+  });
+
+  if (!CODE) {
+    showErr('缺少标的代码：请从追踪首页点击标的名称进入。');
+  } else {
+    document.getElementById('btnBack').href = BACK;
+    fetchDetail(false);
+  }
+})();
+</script>
+</body>
+</html>

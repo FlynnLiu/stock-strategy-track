@@ -1,0 +1,11 @@
+{
+  "initial_capital": 100000.0,
+  "base_date": "2026-09-30",
+  "fee_bps_main": 0.0,
+  "fee_bps_sensitivity": 15.0,
+  "execution": {
+    "lag": 1,
+    "price": "open"
+  },
+  "note": "主账本为项目标准口径（0bp 毛收益），equity_c15 为 15bp 单边敏感性"
+}

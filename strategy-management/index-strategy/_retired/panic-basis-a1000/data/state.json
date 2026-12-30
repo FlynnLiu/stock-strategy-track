@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-11-20",
+  "data_last_date": "2026-11-20",
+  "date": "2026-11-20",
+  "target_position": 0.0,
+  "target_position_label": "空仓观望",
+  "position": 0.0,
+  "nav": 1.6585949617373863,
+  "nav_bench": 0.8554327656472992,
+  "last_event": {
+    "date": "2026-11-19",
+    "action": "SELL",
+    "reason": "卖出信号（基差分位 0.244 < 0.3）"
+  },
+  "index_close": 5648.627,
+  "ivr_pct": 0.011111111111111112,
+  "ivr_raw": 1.0151423375332254,
+  "ivr_purified": -0.2937914976117777,
+  "basis_pct": 0.011111111111111112,
+  "basis_raw": -0.1419416836463813,
+  "basis_plain": -0.0466001738121495,
+  "basis_ann": -0.1429333062305426,
+  "div_pts": 1.826179249922557,
+  "days_to_expiry": 119.0,
+  "im02_code": "IM2703",
+  "start": "2023-04-26"
+}

@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "note": "标的底池（2026-12-26 新增 盛达资源(000603)/盛和资源(600392)/江西铜业(600362)，36 → 39 只；同日早先已移除三安光电、新增复旦微电/德赛西威/海目星/先导智能/百润股份）。同一批既用于回测也用于实时轮询/模拟仓；回测全集 116 只（底池 39 + 回测扩展 77）。",
+  "updated": "2026-12-26",
+  "unit_shares_note": "单只额度 100 万元（底仓半仓 50 万 + 补仓 50 万），39 只合计 3900 万",
+  "n_pool": 39,
+  "n_backtest_total": 116,
+  "source": "data/pool_opt_abs.json::pool30（2026-12-20 优化名单：12项绝对/卡玛/夏普百分位 + 主题cap3）"
+ },
+ "stocks": [
+  {
+   "code": "300394",
+   "name": "天孚通信",
+   "kind": "stock"
+  },
+  {
+   "code": "603662",
+   "name": "柯力传感",
+   "kind": "stock"
+  },
+  {
+   "code": "603119",
+   "name": "浙江荣泰",
+   "kind": "stock"
+  },
+  {
+   "code": "688313",
+   "name": "仕佳光子",
+   "kind": "stock"
+  },
+  {
+   "code": "300570",
+   "name": "太辰光",
+   "kind": "stock"
+  },
+  {
+   "code": "001270",
+   "name": "铖昌科技",
+   "kind": "stock"
+  },
+  {
+   "code": "603893",
+   "name": "瑞芯微",
+   "kind": "stock"
+  },
+  {
+   "code": "300418",
+   "name": "昆仑万维",
+   "kind": "stock"
+  },
+  {
+   "code": "000657",
+   "name": "中钨高新",
+   "kind": "stock"
+  },
+  {
+   "code": "300476",
+   "name": "胜宏科技",
+   "kind": "stock"
+  },
+  {
+   "code": "603728",
+   "name": "鸣志电器",
+   "kind": "stock"
+  },
+  {
+   "code": "603228",
+   "name": "景旺电子",
+   "kind": "stock"
+  },
+  {
+   "code": "300613",
+   "name": "富瀚微",
+   "kind": "stock"
+  },
+  {
+   "code": "000636",
+   "name": "风华高科",
+   "kind": "stock"
+  },
+  {
+   "code": "600183",
+   "name": "生益科技",
+   "kind": "stock"
+  },
+  {
+   "code": "301230",
+   "name": "泓博医药",
+   "kind": "stock"
+  },
+  {
+   "code": "688017",
+   "name": "绿的谐波",
+   "kind": "stock"
+  },
+  {
+   "code": "688019",
+   "name": "安集科技",
+   "kind": "stock"
+  },
+  {
+   "code": "603598",
+   "name": "引力传媒",
+   "kind": "stock"
+  },
+  {
+   "code": "603236",
+   "name": "移远通信",
+   "kind": "stock"
+  },
+  {
+   "code": "688018",
+   "name": "乐鑫科技",
+   "kind": "stock"
+  },
+  {
+   "code": "600176",
+   "name": "中国巨石",
+   "kind": "stock"
+  },
+  {
+   "code": "605488",
+   "name": "福莱新材",
+   "kind": "stock"
+  },
+  {
+   "code": "688073",
+   "name": "毕得医药",
+   "kind": "stock"
+  },
+  {
+   "code": "688222",
+   "name": "成都先导",
+   "kind": "stock"
+  },
+  {
+   "code": "603179",
+   "name": "新泉股份",
+   "kind": "stock"
+  },
+  {
+   "code": "600206",
+   "name": "有研新材",
+   "kind": "stock"
+  },
+  {
+   "code": "603596",
+   "name": "伯特利",
+   "kind": "stock"
+  },
+  {
+   "code": "603283",
+   "name": "赛腾股份",
+   "kind": "stock"
+  },
+  {
+   "code": "301080",
+   "name": "百普赛斯",
+   "kind": "stock"
+  },
+  {
+   "code": "002472",
+   "name": "双环传动",
+   "kind": "stock"
+  },
+  {
+   "code": "688385",
+   "name": "复旦微电",
+   "kind": "stock"
+  },
+  {
+   "code": "002920",
+   "name": "德赛西威",
+   "kind": "stock"
+  },
+  {
+   "code": "688559",
+   "name": "海目星",
+   "kind": "stock"
+  },
+  {
+   "code": "300450",
+   "name": "先导智能",
+   "kind": "stock"
+  },
+  {
+   "code": "002568",
+   "name": "百润股份",
+   "kind": "stock"
+  },
+  {
+   "code": "000603",
+   "name": "盛达资源",
+   "kind": "stock"
+  },
+  {
+   "code": "600392",
+   "name": "盛和资源",
+   "kind": "stock"
+  },
+  {
+   "code": "600362",
+   "name": "江西铜业",
+   "kind": "stock"
+  }
+ ]
+}

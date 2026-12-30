@@ -1,0 +1,197 @@
+{
+  "strategy_id": "panic-volume-csi500",
+  "name": "中证500 · 量能 × 基差 双确认 择时策略",
+  "version": "2.0.0",
+  "universe": {
+    "symbol": "sh000905",
+    "name": "中证500",
+    "index_code": "000905"
+  },
+  "data": {
+    "panel": "../../get-data/data/panel_csi500.csv"
+  },
+  "factors": [
+    {
+      "name": "vol_ma20",
+      "label": "20日均量",
+      "kind": "rolling_mean",
+      "source": "index_volume",
+      "params": { "window": 20 }
+    },
+    {
+      "name": "vol_ratio",
+      "label": "成交量/20日均量",
+      "kind": "ratio",
+      "source": "index_volume",
+      "params": { "on": "vol_ma20" }
+    },
+    {
+      "name": "vol_ratio_p45",
+      "label": "成交量分位",
+      "kind": "rolling_pct",
+      "source": "vol_ratio",
+      "params": { "window": 45 }
+    },
+    {
+      "name": "basis",
+      "label": "年化分红调整基差率",
+      "kind": "raw",
+      "source": "basis_adj_ann"
+    },
+    {
+      "name": "basis_p45",
+      "label": "基差分位",
+      "kind": "rolling_pct",
+      "source": "basis",
+      "params": { "window": 45 }
+    }
+  ],
+
+  "signals": {
+    "rules": [
+      {
+        "key": "buy",
+        "label": "买入",
+        "logic": "and",
+        "target_position": 1.0,
+        "priority": 10,
+        "conditions": [
+          { "factor": "vol_ratio_p45", "op": ">", "threshold": 0.65 },
+          { "factor": "basis_p45", "op": ">", "threshold": 0.5 }
+        ]
+      },
+      {
+        "key": "sell",
+        "label": "卖出",
+        "logic": "or",
+        "target_position": 0.0,
+        "priority": 5,
+        "conditions": [
+          { "factor": "vol_ratio_p45", "op": "<", "threshold": 0.5 },
+          { "factor": "basis_p45", "op": "<", "threshold": 0.5 }
+        ]
+      }
+    ],
+    "conflict": {
+      "mode": "flat",
+      "flat_position": 0.0
+    },
+    "max_hold": {
+      "days": null,
+      "rearm": "signal_reset"
+    }
+  },
+
+  "execution": {
+    "lag": 1,
+    "price": "open",
+    "open_col": "index_open",
+    "close_col": "index_close",
+    "ret_col": "index_ret",
+    "cost_bps": 0
+  },
+
+  "backtest": {
+    "start": "2023-04-26",
+    "end": null,
+    "initial_capital": 1.0,
+    "annual_trading_days": 252,
+    "start_flat": true,
+    "benchmark": "buy_hold"
+  },
+
+  "report": {
+    "subtitle": "标的：中证500 指数（000905）　·　执行：T 日收盘出信号、T+1 开盘成交",
+    "notes_file": "notes.html",
+    "cards": [
+      { "label": "策略净值", "from": "state.nav", "fmt": "num4", "note": "起点 1.0000" },
+      { "label": "累计收益", "from": "metrics.累计收益", "fmt": "pct2", "tone": "sign", "note": "基准 {bench.累计收益:pct2}" },
+      { "label": "年化收益", "from": "metrics.年化收益", "fmt": "pct2", "tone": "sign", "note": "年化波动 {metrics.年化波动:pct2}" },
+      { "label": "最大回撤", "from": "metrics.最大回撤", "fmt": "pct2", "tone": "neg", "note": "基准 {bench.最大回撤:pct2}" },
+      { "label": "夏普比率", "from": "metrics.夏普比率", "fmt": "num2", "note": "卡玛 {metrics.卡玛比率:num2}" },
+      { "label": "成交量分位", "from": "state.vol_ratio_p45", "fmt": "num3", "note": "买入需 &gt; 0.65　卖出 &lt; 0.50" },
+      { "label": "基差分位", "from": "state.basis_p45", "fmt": "num3", "note": "买入需 &gt; 0.50　卖出 &lt; 0.50" },
+      { "label": "持仓天数占比", "from": "metrics.持仓天数占比", "fmt": "pct1", "note": "换手 {metrics.换手次数:int} 次" }
+    ],
+    "charts": [
+      {
+        "id": "c1",
+        "title": "净值走势",
+        "height": 310,
+        "bands": "position",
+        "pctFromStart": true,
+        "desc": "红色底色区间 = 策略处于满仓做多状态；灰色区间 = 空仓。　鼠标悬停可查看该日净值、<b>累计收益</b>（相对回测起点，与「累计收益」卡同口径）与<b>波段收益</b>（自最近一次买入起算）。　下方日期轴支持滚轮缩放、拖拽平移，双击重置。",
+        "series": [
+          { "col": "nav", "label": "策略净值", "color": "#d64541", "w": 2.2, "dp": 4, "seg": true },
+          { "col": "nav_bench", "label": "基准（买入持有中证500）", "color": "#8b95a3", "w": 1.5, "dp": 4 }
+        ],
+        "tooltip_extra": [
+          { "col": "index_close", "label": "中证500", "dp": 2 }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "信号分位",
+        "height": 260,
+        "yMin": 0,
+        "yMax": 1,
+        "desc": "成交量分位 &gt; 0.65 <b>且</b> 基差分位 &gt; 0.50 → 买入（放量 + 期货升贴水双确认）；两条腿<b>任一</b>跌破 0.50 → 卖出（OR 双卖腿，防御性更快离场）。",
+        "hlines": [
+          { "v": 0.65, "color": "#d64541", "label": "量能买入 0.65" },
+          { "v": 0.5, "color": "#00a06b", "label": "基差买入 0.50" },
+          { "v": 0.5, "color": "#3b7dd8", "label": "任一跌破 0.50 → 卖出" }
+        ],
+        "series": [
+          { "col": "vol_ratio_p45", "label": "成交量分位（45日·放量）", "color": "#d64541", "w": 1.9, "dp": 3 },
+          { "col": "basis_p45", "label": "基差分位（45日·IC 升贴水）", "color": "#00a06b", "w": 1.6, "dp": 3 }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "原始指标",
+        "height": 240,
+        "desc": "成交量比＝中证500 指数日成交量 / 其 20 日均量（放量的直接体现）；年化分红调整基差率＝IC 当季合约相对现货的基差（已年化并按全收益指数还原分红），负值＝期货贴水。",
+        "series": [
+          { "col": "vol_ratio", "label": "成交量/20日均量", "color": "#d64541", "w": 1.7, "dp": 4 },
+          { "col": "basis", "label": "年化分红调整基差率（IC）", "color": "#00a06b", "w": 1.5, "dp": 4 }
+        ]
+      }
+    ]
+  },
+
+  "tracking": {
+    "title": "panic-volume-csi500 · 信号追踪日志",
+    "state_factors": [
+      { "key": "index_close", "factor": "index_close", "label": "标的价格" },
+      { "key": "vol_ratio_p45", "factor": "vol_ratio_p45", "label": "成交量分位" },
+      { "key": "vol_ratio", "factor": "vol_ratio", "label": "成交量/20日均量" },
+      { "key": "basis_p45", "factor": "basis_p45", "label": "基差分位" },
+      { "key": "basis", "factor": "basis", "label": "年化分红调整基差率" }
+    ],
+    "checks": [
+      { "key": "vol_ratio_p45", "label": "成交量分位 > 0.65", "op": ">", "threshold": 0.65, "rule": "buy" },
+      { "key": "basis_p45", "label": "基差分位 > 0.50", "op": ">", "threshold": 0.5, "rule": "buy" },
+      { "key": "vol_ratio_p45", "label": "成交量分位 < 0.50", "op": "<", "threshold": 0.5, "rule": "sell" },
+      { "key": "basis_p45", "label": "基差分位 < 0.50", "op": "<", "threshold": 0.5, "rule": "sell" }
+    ],
+    "header_lines": [
+      "策略：中证500 · 量能 × 基差 双确认 择时（放量 + IC 升贴水）　【v2.0.0 · 2026-10-16 探针重做后换腿】",
+      "口径：成交量/20日均量 45 日滚动分位 > 0.65 且 年化分红调整基差率 45 日滚动分位 > 0.50 → 买入；两条腿任一跌破 0.50 → 卖出（OR 双卖腿）",
+      "适用标的：中证500（跨市场检验呈市值梯度：中证1000 / 中证500 有效，沪深300 / 上证50 基本无效）",
+      "长期检验：2015-06-18 ~ 2023-04-25（1911 天，含 2015-2016 股灾与 2018/2021-22 熊市）作为独立区间外，超额 +17.71%",
+      "本文件由 run.py 自动追加，亦可由自然语言指令触发更新。"
+    ],
+    "rule_table": [
+      ["标的", "中证500 指数（000905）"],
+      ["买入条件", "成交量分位 **严格大于 0.65** 且 基差分位 **严格大于 0.50**"],
+      ["卖出条件", "成交量分位 **严格小于 0.50** **或** 基差分位 **严格小于 0.50**（任一成立即离场）"],
+      ["冲突处理", "两条件同时成立 → 清仓转空仓"],
+      ["因子窗口", "45 个交易日滚动分位（约两个月）"],
+      ["仓位", "1 = 满仓做多 / 0 = 空仓"],
+      ["执行", "T 日收盘出信号，**T+1 开盘价**成交"],
+      ["适用标的", "中证500（**仅中小盘**：大盘端失效；不要套用到上证50）"],
+      ["已知局限", "① 换手 104 次、对成本更敏感 ② 2025 大牛市超额为负（防御型策略固有） ③ 基差腿依赖 IC 期货数据"],
+      ["回测区间", "2023-04-26 至今"]
+    ]
+  }
+}
