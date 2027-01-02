@@ -1,0 +1,441 @@
+{
+ "meta": {
+  "name": "题材追踪 · 模拟仓",
+  "version": 2,
+  "mode": "multi_theme_sleeves",
+  "init_cash": 100000000.0,
+  "created_at": "2026-12-31 18:43:55",
+  "lot": 100,
+  "cost_side": 0.00075,
+  "sleeve_alloc": {
+   "重仓入场": 60000000.0,
+   "轻仓试错": 25000000.0,
+   "提前埋伏": 15000000.0
+  },
+  "cost_note": "单边 7.5bp（双边 15bp），买入含费摊入成本、卖出扣费；整手 100 股向下取整",
+  "migrated_at": "2026-12-31 21:41:04",
+  "migration_note": "旧单账户结构 → 重仓入场/轻仓试错/提前埋伏三分仓（旧持仓按 src_action 归入对应分仓）"
+ },
+ "sleeves": {
+  "重仓入场": {
+   "action": "重仓入场",
+   "label": "重仓入场分仓",
+   "init_cash": 60000000.0,
+   "cash": 54005303.35,
+   "positions": {
+    "600602": {
+     "code": "600602",
+     "name": "云赛智联",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "core",
+     "qty": 65600,
+     "lots": [
+      {
+       "qty": 65600,
+       "buy_date": "2026-12-31",
+       "cost_px": 15.23141493902439,
+       "theme_id": "data_ai",
+       "layer": "core",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 999180.82,
+     "cost_px": 15.2314,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 15.22,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    },
+    "300229": {
+     "code": "300229",
+     "name": "拓尔思",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "core",
+     "qty": 67800,
+     "lots": [
+      {
+       "qty": 67800,
+       "buy_date": "2026-12-31",
+       "cost_px": 14.731039970501476,
+       "theme_id": "data_ai",
+       "layer": "core",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 998764.51,
+     "cost_px": 14.731,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 14.72,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    },
+    "002230": {
+     "code": "002230",
+     "name": "科大讯飞",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "mid",
+     "qty": 27000,
+     "lots": [
+      {
+       "qty": 27000,
+       "buy_date": "2026-12-31",
+       "cost_px": 37.0177425925926,
+       "theme_id": "data_ai",
+       "layer": "mid",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 999479.05,
+     "cost_px": 37.0177,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 36.99,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    },
+    "600570": {
+     "code": "600570",
+     "name": "恒生电子",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "mid",
+     "qty": 37900,
+     "lots": [
+      {
+       "qty": 37900,
+       "buy_date": "2026-12-31",
+       "cost_px": 26.35975488126649,
+       "theme_id": "data_ai",
+       "layer": "mid",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 999034.71,
+     "cost_px": 26.3598,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 26.34,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    },
+    "603888": {
+     "code": "603888",
+     "name": "新华网",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "follow",
+     "qty": 59900,
+     "lots": [
+      {
+       "qty": 59900,
+       "buy_date": "2026-12-31",
+       "cost_px": 16.69251001669449,
+       "theme_id": "data_ai",
+       "layer": "follow",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 999881.35,
+     "cost_px": 16.6925,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 16.68,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    },
+    "603000": {
+     "code": "603000",
+     "name": "人民网",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "follow",
+     "qty": 59100,
+     "lots": [
+      {
+       "qty": 59100,
+       "buy_date": "2026-12-31",
+       "cost_px": 16.892660067681895,
+       "theme_id": "data_ai",
+       "layer": "follow",
+       "sleeve": "重仓入场"
+      }
+     ],
+     "cost_amt": 998356.21,
+     "cost_px": 16.8927,
+     "first_buy_ts": "2026-12-31 15:00:00",
+     "last": 16.88,
+     "src_action": "重仓入场",
+     "sleeve": "重仓入场"
+    }
+   },
+   "trades": [
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "600602",
+     "name": "云赛智联",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "core",
+     "price": 15.22,
+     "qty": 65600,
+     "amount": 998432.0,
+     "fee": 748.82,
+     "net_cash": -999180.82,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    },
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "300229",
+     "name": "拓尔思",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "core",
+     "price": 14.72,
+     "qty": 67800,
+     "amount": 998016.0,
+     "fee": 748.51,
+     "net_cash": -998764.51,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    },
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "002230",
+     "name": "科大讯飞",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "mid",
+     "price": 36.99,
+     "qty": 27000,
+     "amount": 998730.0,
+     "fee": 749.05,
+     "net_cash": -999479.05,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    },
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "600570",
+     "name": "恒生电子",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "mid",
+     "price": 26.34,
+     "qty": 37900,
+     "amount": 998286.0,
+     "fee": 748.71,
+     "net_cash": -999034.71,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    },
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "603888",
+     "name": "新华网",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "follow",
+     "price": 16.68,
+     "qty": 59900,
+     "amount": 999132.0,
+     "fee": 749.35,
+     "net_cash": -999881.35,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    },
+    {
+     "ts": "2026-12-31 15:00:00",
+     "side": "买",
+     "code": "603000",
+     "name": "人民网",
+     "theme_id": "data_ai",
+     "theme_name": "数据要素 / 词元",
+     "layer": "follow",
+     "price": 16.88,
+     "qty": 59100,
+     "amount": 997608.0,
+     "fee": 748.21,
+     "net_cash": -998356.21,
+     "action_label": "重仓入场",
+     "slot": "15:00收盘",
+     "signal_id": "2026-12-31_close",
+     "reason": "重仓入场买入目标 100 万",
+     "sleeve": "重仓入场",
+     "strategy": "重仓入场"
+    }
+   ],
+   "equity": [
+    {
+     "ts": "2026-12-31 15:00:00",
+     "date": "2026-12-31",
+     "equity": 59995507.35,
+     "cash": 54005303.35,
+     "mv": 5990204.0,
+     "pnl": -4492.65
+    }
+   ],
+   "realized_pnl": 0.0,
+   "pending_exits": []
+  },
+  "轻仓试错": {
+   "action": "轻仓试错",
+   "label": "轻仓试错分仓",
+   "init_cash": 25000000.0,
+   "cash": 25000000.0,
+   "positions": {},
+   "trades": [],
+   "equity": [
+    {
+     "ts": "2026-12-31 15:00:00",
+     "date": "2026-12-31",
+     "equity": 25000000.0,
+     "cash": 25000000.0,
+     "mv": 0,
+     "pnl": 0.0
+    }
+   ],
+   "realized_pnl": 0.0,
+   "pending_exits": []
+  },
+  "提前埋伏": {
+   "action": "提前埋伏",
+   "label": "提前埋伏分仓",
+   "init_cash": 15000000.0,
+   "cash": 15000000.0,
+   "positions": {},
+   "trades": [],
+   "equity": [
+    {
+     "ts": "2026-12-31 15:00:00",
+     "date": "2026-12-31",
+     "equity": 15000000.0,
+     "cash": 15000000.0,
+     "mv": 0,
+     "pnl": 0.0
+    }
+   ],
+   "realized_pnl": 0.0,
+   "pending_exits": []
+  }
+ },
+ "theme_state": {
+  "data_ai": {
+   "upgraded_trend": true
+  }
+ },
+ "pending_exits": [],
+ "pending_exit": false,
+ "applied_signal_ids": [
+  "2026-12-31_close"
+ ],
+ "last_exec": {
+  "ts": "2026-12-31 15:00:00",
+  "slot": "15:00收盘",
+  "action": "重仓入场",
+  "summary": "重仓入场：成交买入 6 笔 / 5,990,204 元",
+  "fills": [
+   {
+    "side": "买",
+    "code": "600602",
+    "name": "云赛智联",
+    "ok": true,
+    "qty": 65600,
+    "price": 15.22,
+    "amount": 998432.0,
+    "fee": 748.82,
+    "reason": "重仓入场买入目标 100 万"
+   },
+   {
+    "side": "买",
+    "code": "300229",
+    "name": "拓尔思",
+    "ok": true,
+    "qty": 67800,
+    "price": 14.72,
+    "amount": 998016.0,
+    "fee": 748.51,
+    "reason": "重仓入场买入目标 100 万"
+   },
+   {
+    "side": "买",
+    "code": "002230",
+    "name": "科大讯飞",
+    "ok": true,
+    "qty": 27000,
+    "price": 36.99,
+    "amount": 998730.0,
+    "fee": 749.05,
+    "reason": "重仓入场买入目标 100 万"
+   },
+   {
+    "side": "买",
+    "code": "600570",
+    "name": "恒生电子",
+    "ok": true,
+    "qty": 37900,
+    "price": 26.34,
+    "amount": 998286.0,
+    "fee": 748.71,
+    "reason": "重仓入场买入目标 100 万"
+   },
+   {
+    "side": "买",
+    "code": "603888",
+    "name": "新华网",
+    "ok": true,
+    "qty": 59900,
+    "price": 16.68,
+    "amount": 999132.0,
+    "fee": 749.35,
+    "reason": "重仓入场买入目标 100 万"
+   },
+   {
+    "side": "买",
+    "code": "603000",
+    "name": "人民网",
+    "ok": true,
+    "qty": 59100,
+    "price": 16.88,
+    "amount": 997608.0,
+    "fee": 748.21,
+    "reason": "重仓入场买入目标 100 万"
+   }
+  ]
+ },
+ "equity": [
+  {
+   "ts": "2026-12-31 15:00:00",
+   "date": "2026-12-31",
+   "equity": 99995507.35,
+   "cash": 94005303.35,
+   "mv": 5990204.0,
+   "pnl": -4492.65
+  }
+ ]
+}

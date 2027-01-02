@@ -1,6 +1,6 @@
 # stock-strategy-track 文档索引
 
-本仓库只包含 **波段追踪（point-track）** 与 **策略追踪（strategy-management）** 两个模块。
+本仓库包含 **波段追踪（point-track）**、**策略追踪（strategy-management）**、**资金追踪（fund-track）** 与 **题材追踪（theme-track）** 四个模块。
 
 ## 总览与运维
 
@@ -8,7 +8,7 @@
 |---|---|
 | [`../README.md`](../README.md) | 项目总览、目录结构、Windows 快速开始、日常命令 |
 | [`SETUP.md`](SETUP.md) | 详细安装/启动/验收/故障排查（Windows 优先，兼顾 macOS） |
-| [`CONVENTIONS.md`](CONVENTIONS.md) | 双模块的页面生成、端口、数据快照与边界约定 |
+| [`CONVENTIONS.md`](CONVENTIONS.md) | 四模块的页面生成、端口、数据快照与边界约定 |
 | [`../AGENT_PROMPT_WINDOWS.md`](../AGENT_PROMPT_WINDOWS.md) | 给 Windows 新 Agent 的下载/安装/启动提示词 |
 
 ## 波段追踪（point-track）
@@ -41,4 +41,20 @@
 | [`../strategy-management/index-strategy/README.md`](../strategy-management/index-strategy/README.md) | 6 个指数策略目录说明 |
 | [`../strategy-management/paper/README.md`](../strategy-management/paper/README.md) | 模拟盘与底池账本口径 |
 
-> 原始仓库中与波段/策略无关的日内、盘中、资金、操作、资产文档未复制；研究性质的 `strategy-management/probe/`、`point-track/experiments/` 与旧归档目录也未打包（不影响两个模块运行与更新）。
+## 资金追踪（fund-track）
+
+| 文档 | 内容 |
+|---|---|
+| [`../fund-track/README.md`](../fund-track/README.md) | 资金追踪总说明：5 个子 Tab、口令与命令、数据文件 |
+| [`../fund-track/PROJECT.md`](../fund-track/PROJECT.md) | 项目结构、模块注册表、更新顺序与巡检口径 |
+| [`../fund-track/home/README.md`](../fund-track/home/README.md) | 首页：六支柱中线模型（辅助）+ 短线顶底节奏模型（`rhythm_model.py`）与防过拟合说明 |
+| [`../fund-track/sim-portfolio/README.md`](../fund-track/sim-portfolio/README.md) | 模拟仓：逐日预判台账（`journal` / `rhythm_journal` 不可篡改约定）、命中与择时体检 |
+
+## 题材追踪（theme-track）
+
+| 文档 | 内容 |
+|---|---|
+| [`../theme-track/README.md`](../theme-track/README.md) | 题材追踪总说明：实时追踪首页、模拟仓、埋伏雷达、定时调度与手动更新分工 |
+| [`../theme-track/PROJECT.md`](../theme-track/PROJECT.md) | 题材追踪完整规则：三轴评分、硬闸门、生命周期、真人复核流程、隔离铁律 |
+
+> 原始仓库中与这四个模块无关的盘中追踪、日内追踪、操作追踪、资产追踪文档未复制；研究性质的 `strategy-management/probe/`、`point-track/experiments/` 与旧归档目录也未打包（不影响四个模块运行与更新）。

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "updated": "2026-12-31",
+  "rules": [
+   "种子案例包含用户给出的5个原始例子（网安拆为12/21当前波段与11/27首轮PQC两例，共6个案例）+ 光模块11/24作为科技硬件催化有限的实证。",
+   "所有价格曲线、开盘/收盘收益、MAE、超额与模型历史打分均由真实日线K线计算；历史时点打分严格只使用 <= 当日15:00 的K线、publish_time <= 当日15:00 的催化，以及 known_from <= 当日15:00 的日历节点。",
+   "可交易入场价严格区分开盘/收盘：盘中或收盘后消息以次日（下一交易日）开盘价为可执行入场；收盘近似成交仅作为参考口径明确标注。",
+   "成分股口径说明：MVP阶段用当前审核的纯度高股票池回看历史（PQC第一波额外指定7只纯PQC股并单列extra_stock_meta），存在一定成分事后选择偏差；价格收益与当日信号判断本身无未来函数。第一阶段不做成分漂移宣称，后续随每日快照积累消除该偏差。",
+   "模拟回放规则（point-in-time）：每日收盘检查信号——空仓时若 stage 为 L0预埋观察（非“只观察不下手”）或 L1启动确认 且无硬闸门，则次日开盘等权买入；持仓时若 stage 变为 日历兑现回避 / 追高回避 / 证伪退潮 或 高位拥挤观望 且 B<28，次日开盘卖出；若 theme 存在日历落地事件，在落地交易日前最后一个交易日以收盘近似价（14:50后模拟）止盈了结；最长持有15个交易日到期次日开盘了结。双边综合交易成本按15bp（0.15%）扣减，基准为沪深300同起止时点收益。"
+  ]
+ },
+ "cases": [
+  {
+   "id": "case_elnino",
+   "title": "厄尔尼诺 + 农业（长周期供给证据链）",
+   "user_ref": "用户正例：“今年下半年的厄尔尼诺+农业”",
+   "group": "positive",
+   "theme_id": "agri",
+   "wave_start_date": "2026-08-04",
+   "d0_date": "2026-08-04",
+   "event_date": null,
+   "landing_risk": false,
+   "event_known_from": null,
+   "eval_start_date": "2026-08-04",
+   "primary_entry": {"label": "次日开盘确认买（8/4盘中定调→8/5开盘可成交）", "date": "2026-08-05", "field": "open"},
+   "alt_entries": [
+    {"label": "D0收盘近似参考（11:44发布会消息，收盘近似成交，非严格开盘可成交价）", "date": "2026-08-04", "field": "close"}
+   ],
+   "timeline_note": "8月4日11:44气象局正式定调 → 8月18日海温升至2.64℃ → 9月3日WMO确认持续至2027年2月 → 10月USDA/商品涨价共振 → 12月22日WMO“接近峰值”二次催化。",
+   "why_it_mattered": "它不是一次性消息，而是“气象海温高频数据 + 月度公报 + 农产品现货/期货价格”持续给出新证据，且能不断用新数据验证预期；同时内部受益方向（种植/种业/橡胶/糖）与受损方向（饲料成本）明确分化。",
+   "sources": [
+    "http://www.china.com.cn/zhibo/content_118630722.htm",
+    "https://e.weather.com.cn/news/2026/08/4765291.shtml",
+    "http://m.microbell.com/wap_detail.aspx?id=d7f53328f36ec210cecc699c13c077a2"
+   ]
+  },
+  {
+   "id": "case_ascend",
+   "title": "华为昇腾（11/27首波启动与密集催化接力）",
+   "user_ref": "用户正例：“上个月的华为昇腾”（11月下旬启动、延续至12月中旬）",
+   "group": "positive",
+   "theme_id": "ascend",
+   "wave_start_date": "2026-11-27",
+   "d0_date": "2026-11-27",
+   "event_date": null,
+   "landing_risk": false,
+   "event_known_from": null,
+   "eval_start_date": "2026-11-23",
+   "primary_entry": {"label": "首波确认次日开盘买（11/27涨停潮→11/30周一开盘可成交）", "date": "2026-11-30", "field": "open"},
+   "alt_entries": [
+    {"label": "11/27首日收盘近似参考", "date": "2026-11-27", "field": "close"}
+   ],
+   "timeline_note": "11/19 BIS远程算力规则生效 → 11/27涨停潮 → 11/28中国电信万卡昇腾训练开源 → 11/30昇腾950海外商用 → 12/1 DeepSeek开源DeepInfer → 12/12徐直军百万发货讲话。",
+   "why_it_mattered": "产业逻辑从“外部限制”升级为“真实负载+推理经济性数据（每卡每小时收入）+出货百万台”，每隔2~5个交易日就有产业增量接力；股票池足够宽，涵盖连接器、整机、温控、软件适配。",
+   "sources": [
+    "https://finance.eastmoney.com/news/11822,202612033945889737.html",
+    "http://news.qq.com/rain/a/20261219A02N9C00"
+   ]
+  },
+  {
+   "id": "case_cyber",
+   "title": "网络安全（12/21第二轮：事件+政策+巨头模型共振）",
+   "user_ref": "用户正例：“最近的网络安全”（此处复盘12/20周末消息引发的12/21波段）",
+   "group": "positive",
+   "theme_id": "cyber_pqc",
+   "wave_start_date": "2026-12-21",
+   "d0_date": "2026-12-21",
+   "event_date": null,
+   "landing_risk": false,
+   "event_known_from": null,
+   "eval_start_date": "2026-12-21",
+   "primary_entry": {"label": "T+1分歧确认后开盘买（12/21大涨→12/22开盘）", "date": "2026-12-22", "field": "open"},
+   "alt_entries": [
+    {"label": "周末消息发酵后首日竞价追（12/21开盘买）", "date": "2026-12-21", "field": "open"}
+   ],
+   "timeline_note": "12/20国安部供应链攻击披露+数据局密码表述+纳德拉长文 → 12/21板块大涨并扩散 → 12/21~25海外安全模型与云厂PQC规划 → 12/28奇安信预算追加信号 → 12/31大爆发。",
+   "why_it_mattered": "与前两轮不同，12月下旬出现了“金融政企应急安全请求激增、企业紧急追加预算”的需求端线索，同时大市值中军（深信服/奇安信/三六零）在12月31日同步涨停或涨15%+；但多家公司收入极小的风险提示同样密集，属于高弹性高波动题材。",
+   "sources": [
+    "https://m.cnfin.com/gs-lb/zixun/20261221/4511886_1.html",
+    "https://wap.cj.sina.cn/pc/7x24/5313144"
+   ]
+  },
+  {
+   "id": "case_pqc_wave1",
+   "title": "抗量子密码首轮（11/27~12月中旬：翻倍后剧烈分化）",
+   "user_ref": "补充对照：同一个网络安全/PQC大方向内部的第一波纯概念炒作，避免只挑好看的样本",
+   "group": "mixed",
+   "theme_id": "cyber_pqc",
+   "stock_codes": ["688489", "002268", "603232", "003029", "600198", "688262", "688027"],
+   "extra_stock_meta": {
+    "600198": {"code": "600198", "name": "大唐电信", "layer": "core", "purity": 80, "reason": "抗量子芯片预研风险提示当事方，首轮连板情绪标"},
+    "688262": {"code": "688262", "name": "国芯科技", "layer": "core", "purity": 78, "reason": "安全芯片/PQC芯片方向，央广PQC统计样本股"}
+   },
+   "wave_start_date": "2026-11-27",
+   "d0_date": "2026-11-27",
+   "event_date": null,
+   "landing_risk": false,
+   "event_known_from": null,
+   "eval_start_date": "2026-11-27",
+   "primary_entry": {"label": "首轮异动次日开盘买（11/27异动→11/30周一开盘）", "date": "2026-11-30", "field": "open"},
+   "alt_entries": [
+    {"label": "11/27首日开盘买（事后参照）", "date": "2026-11-27", "field": "open"}
+   ],
+   "timeline_note": "11/27板块初动 → 12/2 NSA/八巨头声明强化 → 12/3~4连续涨停并密集风险提示 → 12/11开始分化（16只中12只跌）→ 12/12~14量子大会落地，12/14指数-2.72%、跟风股跌近10%。",
+   "why_it_mattered": "展示了“趋势持续”不等于直线上涨：龙头三未信安、电科网安区间翻倍，但中段12/11与12/14多次剧烈分歧，跟风股提前淘汰。若只看“还在涨”不看宽度塌缩与中军分化，很容易在退潮期接棒。",
+   "sources": [
+    "https://stcn.com/article/detail/4368215.html",
+    "https://view.inews.qq.com/k/20261211A0FA5E00?no-redirect=1",
+    "http://m.toutiao.com/group/7719107125783380531/"
+   ]
+  },
+  {
+   "id": "case_airshow",
+   "title": "珠海航展对军工催化有限（已知日历，买预期卖事实）",
+   "user_ref": "用户反例：“珠海航展对航空军工催化就有限”",
+   "group": "negative",
+   "theme_id": "airshow",
+   "wave_start_date": "2026-11-30",
+   "d0_date": "2026-12-07",
+   "event_date": "2026-12-07",
+   "landing_risk": true,
+   "event_known_from": "2026-10-17 07:40",
+   "eval_start_date": "2026-11-25",
+   "primary_entry": {"label": "错误示范：开幕日看到新闻开盘追入（12/7开盘买）", "date": "2026-12-07", "field": "open", "stance": "negative_demo"},
+   "alt_entries": [
+    {"label": "日历规则对照：展前埋伏（11/30开盘）→ 展前最后交易日了结（12/4收盘近似）", "date": "2026-11-30", "field": "open", "exit_date": "2026-12-04", "exit_field": "close", "stance": "calendar_preposition"}
+   ],
+   "timeline_note": "10/17官方确认展期12/7~13 → 11/30~12/4展前预期升温（军工指数+2.41%）→ 12/7开幕 → 12/7~12/11板块-2.17%、缩量20.2%、行业倒数第二。",
+   "why_it_mattered": "日期提前数月已知（10月17日官方即确认12/7开幕），展前资金已完成预期布局；开幕消息再密集，也缺少“超出预期的确定性新增利润”。中航证券统计7届航展周军工指数全部下跌，历史规律在本届再次重演。",
+   "sources": [
+    "http://news.cnr.cn/native/gd/20261017/t20261017_527844426.shtml",
+    "http://m.microbell.cn/wap_detail.aspx?id=fe1183f99d4503cc851a9f8e63710112"
+   ]
+  },
+  {
+   "id": "case_optical",
+   "title": "科技硬件消息催化有限实证：黄仁勋复职+回购，光模块高开低走",
+   "user_ref": "用户反例：“一些科技硬件的消息面催化也有限”（选2026-11-24高关注真实事件实证）",
+   "group": "negative",
+   "theme_id": "optical",
+   "wave_start_date": "2026-11-24",
+   "d0_date": "2026-11-24",
+   "event_date": null,
+   "landing_risk": false,
+   "event_known_from": null,
+   "eval_start_date": "2026-11-20",
+   "primary_entry": {"label": "典型追高路径：隔夜海外映射利好后开盘买（11/24开盘）", "date": "2026-11-24", "field": "open", "stance": "negative_demo"},
+   "alt_entries": [
+    {"label": "等次日承接确认再买（11/25开盘，若确认过滤触发可避免追高）", "date": "2026-11-25", "field": "open"}
+   ],
+   "timeline_note": "11/23晚黄仁勋复职+中际旭创20~40亿回购 → 11/24 CPO早盘一度+7%、中际旭创一度+12%冲469元 → 午后跳水光通信仅收+0.95%、中际旭创收-0.05% → 11/25继续下挫（高点追入约亏13%）。",
+   "why_it_mattered": "第一条防线在催化传导（transmission）：人事变动并不改变AI服务器机柜交付与云厂资本开支；第二条防线在开盘透支（B3/硬闸门）：利好在隔夜美股与集合竞价里一次性定价，开盘追高即买在全天最高点附近。",
+   "sources": [
+    "https://finance.sina.com.cn/roll/2026-11-24/doc-inizvzif4713317.shtml",
+    "https://36kr.com/p/4086270388377481"
+   ]
+  }
+ ]
+}

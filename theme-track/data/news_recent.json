@@ -1,0 +1,4069 @@
+{
+ "meta": {
+  "updated": "2027-01-02 22:02:57",
+  "archive_count": 726,
+  "fetched_this_run": 200,
+  "new_this_run": 200,
+  "earliest_in_archive": "2026-12-31 12:51:13",
+  "latest_in_archive": "2027-01-02 22:02:52",
+  "theme_short_names": {
+   "cyber_pqc": "网安 / 抗量子",
+   "copper": "铜 / 关税抢运",
+   "newenergy": "锂电 / 两新补贴",
+   "data_ai": "数据要素 / 词元",
+   "agri": "农业 / 厄尔尼诺",
+   "ascend": "华为昇腾",
+   "cro_bd": "医药BD / AI4S",
+   "optical": "光模块 / CPO",
+   "airshow": "军工 / 航展日历"
+  },
+  "note": "新浪7x24自动落盘+关键词粗筛；仅作消息流线索，不直接计入A轴催化分。first_seen_at 为该 id 首次被本模块抓到的本地时刻。"
+ },
+ "items": [
+  {
+   "id": "5316213",
+   "publish_time": "2027-01-02 22:02:52",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "特斯拉公司：第四季度Model 3/Y产量为495,976辆，交付量为503,307辆。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpcc0402449.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316212",
+   "publish_time": "2027-01-02 22:02:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "特斯拉：第四季度交付量511037辆，预估481925辆；2026年全年交付量184万辆，预估180万辆。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316211",
+   "publish_time": "2027-01-02 22:01:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "特斯拉第四季度汽车产量506455辆，预估439405辆。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpce6027822.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316210",
+   "publish_time": "2027-01-02 22:01:22",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "特斯拉：2026全年汽车产量183万辆，预估170万.",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpce6027679.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316209",
+   "publish_time": "2027-01-02 22:00:07",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "印度航空：所有改道航班已从改道机场起飞，目前大多数航班正在前往原定目的地的途中。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpaz4553878.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316208",
+   "publish_time": "2027-01-02 22:00:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列防长：在此次行动的初期阶段，以色列和美国已经取得了重大的战略成果；随着时间推移，这些成果的全貌将愈发清晰。目前仍有许多工作要做。待任务完成后，我们将进行全面评估。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316207",
+   "publish_time": "2027-01-02 21:57:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【土耳其否认美以使用土领空打击伊朗】土耳其2日否认美国和以色列使用土耳其领空对伊朗发动袭击的消息。土耳其总统府新闻局打击虚假信息中心当天在社交媒体上称，部分媒体关于美国和以色列飞机使用土耳其领空的图片报道与事实不符，土耳其始终坚定奉行维护地区稳定与安全的“原则性、透明化政策”。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpcc0400061.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316206",
+   "publish_time": "2027-01-02 21:57:27",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔谴责伊朗袭击阿乌萨杰学院。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpax9497833.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316205",
+   "publish_time": "2027-01-02 21:54:22",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以色列总理：以美旨在打击伊朗核能力 行动才刚开始】当地时间1月2日，以色列总理埃森科特在当天举行的内阁会议开幕式上表示，以色列与美国联合开展的军事行动经过长期筹备，并于周四晚间获得以色列安全内阁批准。埃森科特表示，目前只是行动的开始，未来仍将面临诸多挑战。埃森科特表示，此次以美联合军事行动的核心目标是打击伊朗的核能力，阻止伊朗获得核武器，同时削弱伊朗近年来发展的其他非传统军事能力。他强调，此次军事行动的目标明确、范围有限，但局势仍有可能进一步发展。以色列将努力在尽可能短的时间内取得最大成果，但目前行动才刚刚开始，未来仍可能出现诸多变化。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpce6025061.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316204",
+   "publish_time": "2027-01-02 21:53:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【提醒：特朗普今晚22时将举行新闻发布会】特朗普将于北京时间今晚22时在海湖庄园举行新闻发布会，美参谋长联席会议主席丹·凯恩将军、国防部长皮特·赫格塞思、中央情报局局长约翰·拉特克利夫，以及国家情报总监杰伊·克莱顿将出席发布会，介绍并记录此次针对伊朗伊斯兰共和国的军事行动迄今取得的巨大成功。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpce6024593.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316203",
+   "publish_time": "2027-01-02 21:51:42",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国驻耶路撒冷大使馆：由于敌对行动升级，所有美国大使馆人员已被指示就地避难。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpcc0398004.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316202",
+   "publish_time": "2027-01-02 21:51:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国驻塞浦路斯大使馆警告工作人员就地避险。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpax9495731.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316201",
+   "publish_time": "2027-01-02 21:49:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗副总统要求为持久冲突做准备】伊朗第一副总统穆罕默德·礼萨·阿雷夫指示各部长及高级官员，在美以恢复打击后，为持久冲突做好准备。 阿雷夫命令各政府机构确保基本公共服务不中断，并指示各部长每日提交工作报告。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpcc0396867.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316200",
+   "publish_time": "2027-01-02 21:47:51",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "两枚飞行物在塞浦路斯英军基地上空被拦截。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhpcc0396257.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316199",
+   "publish_time": "2027-01-02 21:47:17",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国驻阿联酋大使馆：指示所有人员留在家中。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6152914.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316198",
+   "publish_time": "2027-01-02 21:45:23",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列总理艾森科特：我想对地区各国和全世界说，如果伊朗获得核能力，这将是一个全球性问题、地区性问题，当然也是以色列国的问题。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9623892.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316197",
+   "publish_time": "2027-01-02 21:44:57",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伯克希尔2026年以四年来最大优势跑赢标普500】在格雷格·阿贝尔接任CEO的首个完整年度（2026年），伯克希尔哈撒韦A类股跑赢标普500指数（含股息）9.1个百分点，创四年来最大优势。受AI板块回调影响，伯克希尔B类股第四季度大涨17.9%，全年表现优于“七姐妹”中多数科技股。此外，美国政府推出的“特朗普账户”（Trump Accounts）被指灵感源自巴菲特的“雪球”复利理念；伯克希尔旗下喜诗糖果（See’s Candies）则于平安夜关闭了加州三家门店。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0525806.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316196",
+   "publish_time": "2027-01-02 21:44:06",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴林发布潜在威胁警报。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316195",
+   "publish_time": "2027-01-02 21:43:53",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔航空：从多哈出发的旅客，目前在哈马德国际机场的值机暂停，至少要到当地时间（多哈）1月2日星期六晚上9点才恢复。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9623168.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316194",
+   "publish_time": "2027-01-02 21:43:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔航空：1月2日剩余时间内，所有飞往多哈的航班均已取消，从伦敦希思罗机场、曼谷、卡萨布兰卡、开罗、伊斯坦布尔和巴黎出发的航班除外。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0525234.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316193",
+   "publish_time": "2027-01-02 21:43:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【阿拉格齐谈及外交努力：此前的所有的选项都已不再适用】伊朗外交部长阿拉格齐在接受采访时谈及美伊此前的外交努力，表示：“此前所有的选项都已不再适用。”他指出，美国在此次袭击发生前希望与伊朗举行直接谈判，而伊朗则希望通过间接谈判的方式进行沟通，最终促成了谅解备忘录（MOU）的达成。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0525183.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316192",
+   "publish_time": "2027-01-02 21:41:33",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列总理艾森科特： 我们发动这场行动时，已经认识到由美国及其他各方主导的外交途径已经失败。 因此，要防止局势出现极其严重的发展，并遏制对以色列国日益增长的威胁，唯一的办法就是使用武力。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0524017.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316191",
+   "publish_time": "2027-01-02 21:41:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗外长向土耳其外长表示，伊朗正在打击美国用于对伊朗实施侵略的基地、资产和军事设施。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6149877.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316190",
+   "publish_time": "2027-01-02 21:39:46",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列总理艾森科特谈打击伊朗： 这是一项经过长期筹备的联合行动。内阁已于周四晚间批准了该行动。 这是以色列和美国的联合行动。以色列国防军和美国中央司令部一直在为这项计划做准备。前12至14个小时在防守和进攻两方面都非常成功。这仅仅是个开始，仍然面临许多挑战。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6149124.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316189",
+   "publish_time": "2027-01-02 21:38:24",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗打击沙特阿联酋石化设施】伊朗伊斯兰革命卫队发表声明称，“敌人无力在军事上与伊朗武装部队抗衡，转而袭击伊朗石油设施、多家石化厂，由此开启了战争的新篇章，而敌人必将无力承受由此产生的后果。作为对这一恶行的初步回应，不久前，伊朗革命卫队航空航天部队对沙特朱拜勒石化设施、阿联酋鲁韦斯炼油厂以及沙特塔努拉角炼油厂发动报复性打击，重创上述设施。如果敌人再次袭击伊朗工业和石油基础设施，伊朗的回击力度将是敌方袭击力度的数倍。”（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4675256.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316188",
+   "publish_time": "2027-01-02 21:37:57",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗外长称相信最高领袖“安然无恙”】伊朗外交部长阿拉格齐2日接受美国有线电视新闻网电视连线采访时表示，相信伊朗最高领袖穆杰塔巴·哈梅内伊“安然无恙”。 “我本人还没有联系过最高领袖，但我相信他安然无恙，你们很快就会看到结果。”阿拉格齐说。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9619998.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316187",
+   "publish_time": "2027-01-02 21:35:49",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "科威特表示，目前正在应对来自伊朗的袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4673788.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316186",
+   "publish_time": "2027-01-02 21:35:12",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【美中央司令部：美军舰向伊朗军事目标发射“战斧”巡航导弹】美国中央司令部1月2日凌晨在社交平台X发布内容显示，部署在中东的一艘美国海军驱逐舰向伊朗军事目标发射“战斧”巡航导弹。中央司令部称，美军已恢复代号为“史诗怒火”的军事行动，正在打击伊朗伊斯兰革命卫队构成的威胁。中央司令部未透露具体打击地点、导弹数量或伤亡情况。（央视）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9618374.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316185",
+   "publish_time": "2027-01-02 21:34:33",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国国务院：美国驻耶路撒冷大使馆将于1月4日（周一）关闭，包括耶路撒冷和特拉维夫的领事部门。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9618048.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316184",
+   "publish_time": "2027-01-02 21:34:25",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以军60架战机轰炸伊朗核设施】据以色列第12频道电视台报道，一名以色列军方官员表示，以色列空军今天（1月2日）对伊朗纳坦兹铀浓缩设施发动的空袭，其规模和打击力度“均超过此前针对该设施的袭击”。这名官员称，约有60架战机参与了对纳坦兹核设施的大规模空袭，“行动旨在造成难以修复的严重破坏，使伊朗需要耗费很长时间才能恢复设施运行，甚至可能被迫从头开始重建”。以色列军方评估认为，伊朗估计拥有的约400公斤丰度为60%的浓缩铀，其中一部分储存在纳坦兹核设施的地下区域。这名官员表示，此次袭击旨在摧毁并掩埋这些地下区域，至少在一段时间内阻止伊朗获取这些浓缩铀。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0520050.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316183",
+   "publish_time": "2027-01-02 21:32:13",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "英国首相伯纳姆表示，英国不支持对伊朗发动打击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0518731.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316182",
+   "publish_time": "2027-01-02 21:31:45",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊拉克石油部消息人士称，该国南部港口石油出口因地区局势恶化全面停止。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4671298.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316181",
+   "publish_time": "2027-01-02 21:29:23",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【被要求明确表态“是否支持美国行动”，高市又答非所问：敦促美以伊尊重国际法】针对美国和以色列对伊朗的最新一次军事打击，高市早苗1月2日在社交媒体上发布了两条帖文。不过，《朝日新闻》称，在帖文中高市避免对美方行动做出直接评价。 2日晚些时候，高市早苗接受记者采访时被要求就此事明确表态。记者向高市表示：“针对美国和以色列去年对伊朗的袭击，日本政府没有就‘此举是否符合国际法’明确表态。日本政府一再宣扬基于‘法治’的国际秩序，对于美方的最新行动，日本政府是支持还是谴责，请明确表达日本政府的立场。” 根据现场视频，当记者说到“日本政府是支持还是谴责”时，高市的表情有明显变化。 《读卖新闻》、日本电视台等日媒称，在回答上述提问时，高市再次避开对美方行动做出明确评价。她声称：“（日方）敦促包括美国、以色列、伊朗在内的所有当事国尊重国际法。”（环球网）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9614747.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316180",
+   "publish_time": "2027-01-02 21:26:07",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "土耳其外交部：深感担忧，美国和以色列对伊朗的打击以及伊朗的报复可能导致规模更大、破坏性更强的战争。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4667824.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316179",
+   "publish_time": "2027-01-02 21:25:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗革命卫队（IRGC）：如果敌人胆敢进一步侵犯伊朗的工业和石油基础设施，我们的回应将是数倍于此的打击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0514931.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316178",
+   "publish_time": "2027-01-02 21:25:45",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【专家谈特朗普再袭伊朗：有为美国新国会“埋雷”的考虑】西北大学国际战略研究中心主任、以色列研究中心主任王晋向记者表示，特朗普从自身考虑再袭伊朗，有为美国新国会“埋雷”的考虑，使得在混乱中继续由自己主导对外政策。同时以色列予以配合，削弱伊朗的国家能力，但并非以更迭伊朗政权为目标。（第一财经）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9612719.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316177",
+   "publish_time": "2027-01-02 21:25:05",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "罗马尼亚国防部表示，罗马尼亚使用法国“西北风”系统击落了一架侵入国家领空的无人机。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4667394.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316176",
+   "publish_time": "2027-01-02 21:24:58",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国驻巴林和科威特大使馆遭到空袭。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0514531.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316175",
+   "publish_time": "2027-01-02 21:24:00",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队称，袭击沙特阿拉伯的拉斯坦努拉、朱拜勒以及阿联酋的鲁韦斯。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6140092.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316174",
+   "publish_time": "2027-01-02 21:23:14",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队表示，已对阿联酋和沙特阿拉伯的石化基础设施发动袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9611465.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316173",
+   "publish_time": "2027-01-02 21:21:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗外长阿拉格齐：伊朗最高领袖并未遇难。霍尔木兹海峡现已关闭。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6138571.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316171",
+   "publish_time": "2027-01-02 21:20:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗外长阿拉格齐：伊朗多位中层官员遇害。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9609762.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316169",
+   "publish_time": "2027-01-02 21:17:32",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "消息人士表示，由于安全形势恶化，伊拉克南部所有码头的石油出口均已暂停。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9608422.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316168",
+   "publish_time": "2027-01-02 21:17:18",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗前国防部代理部长伊本·礼萨准将和妻子在美国和以色列发动的袭击中遇难。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4663332.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316167",
+   "publish_time": "2027-01-02 21:15:24",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿曼暂停MINA AL FAHAL港的石油装载作业。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4662539.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316166",
+   "publish_time": "2027-01-02 21:14:34",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗当局称，美国和以色列的袭击击中伊朗一家汽车工厂，造成27人死亡。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9607324.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316165",
+   "publish_time": "2027-01-02 21:11:50",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿曼暂停苏哈尔港和马斯喀特港的船对船石油运输作业。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0508048.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316164",
+   "publish_time": "2027-01-02 21:11:41",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿曼暂停米纳法哈尔港的石油装载作业。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4660812.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316163",
+   "publish_time": "2027-01-02 21:09:48",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗晒出红布遮面的神秘大杀器 并配文“导弹之父” “很快再见”】面对美以新一轮大规模打击，伊朗迅速启动代号“明确胜利”的反击行动，导弹直指以色列本土与中东美军多处据点。战火重燃之际，伊朗伊斯兰革命卫队航空航天部队2日在社交媒体发布了一张意味深长的图片：红色幕布掩盖着一款神秘导弹，并配文“导弹之父”“很快再见”。随着伊朗密集发射导弹，大批以色列民众紧急进入避难设施。（央视网）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6133025.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316162",
+   "publish_time": "2027-01-02 21:07:24",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯就Al Udayd可能存在的危险发布警报。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0506106.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316161",
+   "publish_time": "2027-01-02 21:07:14",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯就拉斯坦努拉可能存在的危险发布警报。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9603885.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316160",
+   "publish_time": "2027-01-02 21:06:25",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【黎真主党谴责美以对伊朗发动军事打击】当地时间1月2日，黎巴嫩真主党发表声明，强烈谴责美国和以色列对伊朗发动军事打击，称这一行为公然违反国际法及《联合国宪章》，严重威胁地区乃至全球的安全与稳定。声明称，这是美以第三次对伊朗发动军事打击。真主党表示，美国和以色列针对伊朗的军事行动，是其针对伊拉克、加沙、黎巴嫩、叙利亚和也门实施攻击政策的延续，将造成更多人员伤亡和破坏，并给地区乃至全球安全、稳定及经济带来沉重代价。声明最后表达了对伊朗及其领导层和人民的支持，声援伊朗捍卫国家主权和领土完整的权利。声明未涉及黎真主党是否将参战。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4658559.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316159",
+   "publish_time": "2027-01-02 21:05:03",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯发布达曼市潜在危险警报。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6131185.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316158",
+   "publish_time": "2027-01-02 21:04:23",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "马斯克：本周，Grok 还将迎来重大改进。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9602662.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316157",
+   "publish_time": "2027-01-02 21:02:58",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗革命卫队海军指挥部：所有油轮必须在一小时内驶离波斯湾和阿曼湾的码头，并保持至少20海里（约37公里）的安全距离。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0503903.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316156",
+   "publish_time": "2027-01-02 21:02:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【不明药酒喝不得 发现非法制售可举报】国家食品安全风险评估中心1月2日提示，严禁单位和个人制售以钩吻、乌头等有毒植物为原料的药酒、药膳及其他食品。广大群众要提高防范意识，不购买、不饮用来路不明的药酒、散装泡酒，不轻信“祖传秘方”“祛风除湿”等虚假宣传；确有食疗调理需求，应前往正规医疗机构，在专业人员指导下选用来源合法、质量可控的药材，不自行采挖、配伍炮制。一旦饮用或食用后出现口唇麻木、头昏、视物模糊、恶心呕吐、呼吸困难等症状，应立即停止饮用或食用；意识清醒者可先采取催吐等措施，并尽快拨打120就医；同时留存剩余酒液、药材及包装，配合疾控、市场监管部门调查。如发现非法制售有毒药酒、药膳等违法线索，可向当地市场监管、公安等部门举报，也可以拨打12345热线反映。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6129796.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316155",
+   "publish_time": "2027-01-02 21:01:11",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "塞浦路斯利马索尔上空听到两次爆炸声，可能是在拦截伊朗导弹。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6129153.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316154",
+   "publish_time": "2027-01-02 21:00:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗革命卫队称，该国西部遭美以袭击，造成其6名成员死亡；此前西北部的一次袭击已造成3人死亡。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316153",
+   "publish_time": "2027-01-02 20:58:53",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【美驻伊拉克使馆遭7轮无人机袭击】当地时间1月2日15时49分（北京时间20时49分），美国驻伊拉克使馆遭遇今天第7轮无人机袭击，两架无人机先后被“绿区”内防空系统拦截。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9600348.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316152",
+   "publish_time": "2027-01-02 20:56:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列政府发言人： 以色列总理加迪·艾森科特与美国总统唐纳德·特朗普在海湖庄园会晤期间，就联合行动达成了一致。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9599717.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316151",
+   "publish_time": "2027-01-02 20:54:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【国际原子能机构：扎波罗热核电站今年首次失去外部供电】国际原子能机构2日表示，扎波罗热核电站当天失去了外部供电。据通报，向该核电站供电的输电线路于当天断开，具体原因尚不清楚。核电站4台备用应急柴油发电机均成功启动，为维持必要的核安全与核安保功能提供电力。国际原子能机构总干事格罗西表示，俄乌冲突升级以来扎波罗热核电站已超30次失去外部供电，这是今年首次，凸显了该核电站的脆弱性。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4653796.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316150",
+   "publish_time": "2027-01-02 20:53:46",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【俄外交部谴责美以袭击伊朗 呼吁政治外交解决危机】1月2日，俄罗斯外交部发表声明，强烈谴责美国和以色列对伊朗发动大规模武装袭击。声明指出，所谓伊朗构成大规模杀伤性武器威胁的说法纯属捏造；对伊朗核能基础设施的打击极为危险，违反国际法和联合国安理会要求，安理会已明确认定此类行为不可接受。围绕虚假威胁的炒作正在动摇国际机制、破坏全球不扩散制度；在防扩散领域再次轻率使用军事武力适得其反，注定失败。国际原子能机构应对美以不负责任行为作出毫不妥协的评估，并对伊朗局势保持特别关注。声明指出，当前军事升级导致中东和近东局势急剧恶化。以色列埃森科特政府延续内塔尼亚胡内阁的好战路线，只会加大以色列自身安全威胁；美以联手对地区国家安全所受后果漠不关心。声明说，俄方强烈呼吁各方停止袭击纯民用目标，停止军事行动，防止冲突地理范围扩大；政治外交解决所有问题是地区持久稳定和平的唯一可靠保障。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9598598.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316149",
+   "publish_time": "2027-01-02 20:52:57",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "科威特教育部：科威特决定实施远程学习，并将考试推迟至1月6日。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9598212.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316148",
+   "publish_time": "2027-01-02 20:52:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗方面称纳坦兹核设施周边地区的辐射水平没有上升。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6125937.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316147",
+   "publish_time": "2027-01-02 20:50:50",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗与伊拉克的沙拉姆切商业边境口岸遭袭。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6125349.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316146",
+   "publish_time": "2027-01-02 20:48:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列发言人哈加里表示，战争旨在应对伊朗的化学武器研发。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9596198.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316145",
+   "publish_time": "2027-01-02 20:47:41",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列政府发言人2日在记者会上说，目前无法确定伊朗最高领袖穆杰塔巴·哈梅内伊的生死。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6124294.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316144",
+   "publish_time": "2027-01-02 20:46:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国家发言人哈加里表示，战争旨在应对伊朗的核开发。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0497782.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316143",
+   "publish_time": "2027-01-02 20:45:55",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国家发言人哈加里表示，以色列与美国在战争目标和任务上保持一致。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9595159.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316142",
+   "publish_time": "2027-01-02 20:44:29",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【美国驻巴林大使馆所在区域传出爆炸声】当地时间2日下午，美国驻巴林大使馆所在区域传出爆炸声。有消息称美国使馆遇袭，巴林官方暂未对消息做出澄清。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0496686.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316141",
+   "publish_time": "2027-01-02 20:41:33",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国家发言人哈加里表示，现在就断言对穆杰塔巴·哈梅内伊的打击结果还为时过早。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9592737.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316140",
+   "publish_time": "2027-01-02 20:39:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "三名伊朗高级消息人士称，若穆杰塔巴·哈梅内伊去世，伊朗的实际权力很可能掌握在最高国家安全委员会的资深成员手中。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0493825.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316139",
+   "publish_time": "2027-01-02 20:38:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊拉姆省阿米尔·穆米宁军团公共关系部宣布，该省六名巴斯基成员在美以袭击中遇难。此外，另有两名巴斯基成员在袭击中受伤，已被送往医疗中心。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6119473.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316138",
+   "publish_time": "2027-01-02 20:36:42",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列民用空域暂时关闭。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0492401.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316137",
+   "publish_time": "2027-01-02 20:36:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列全国范围内暂停线下教学，转为远程教学。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0492228.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316136",
+   "publish_time": "2027-01-02 20:27:29",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯发布东部省份潜在危险警报。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4639804.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316135",
+   "publish_time": "2027-01-02 20:26:47",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以色列据悉暂停向埃及供应天然气】据了解相关情况的埃及官员透露，在美国和以色列对伊朗发动袭击后，以色列已暂停向埃及出口天然气。这些官员称，暂停供应的天然气总量约为每日12亿立方英尺，来自以色列在东地中海的塔玛尔（Tamar）和利维坦（Leviathan）海上气田。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4639466.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316134",
+   "publish_time": "2027-01-02 20:26:18",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗革命卫队总司令回应最高领袖遇害说法】就伊朗最高领袖穆杰塔巴·哈梅内伊与伊朗伊斯兰革命卫队总司令瓦希迪在美以袭击中死亡的说法，瓦希迪2日经由伊朗官方媒体回应说，敌人的这一做法是为了给那些企图制造混乱、破坏伊朗国内局势的人带来希望。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0486326.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316133",
+   "publish_time": "2027-01-02 20:24:12",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "黎巴嫩真主党发表声明，谴责美国和以色列对伊朗的袭击，但未说明是否会参战。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9583085.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316132",
+   "publish_time": "2027-01-02 20:23:39",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊斯兰革命卫队司令辟谣被杀传闻】当地时间2号，伊朗伊斯兰革命卫队司令瓦希迪接受伊朗国家电视台电话采访，针对其被暗杀传闻，瓦希迪表示:“敌人经常散布此类言论，但如你们所见，我安然无恙，此刻正与你们交谈。”（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4637823.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316131",
+   "publish_time": "2027-01-02 20:22:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以官员称伊朗纳坦兹和福尔多核设施遭到“重大破坏”】当地时间1月2日，据以色列安全部门一名官员表示，首轮对伊朗打击取得了“巨大成果”，纳坦兹和福尔多核设施遭到了“重大破坏”。（央视）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4637085.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316130",
+   "publish_time": "2027-01-02 20:21:43",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗革命卫队最高指挥官瓦希迪通过电话向国家电视台表示：敌人正在攻击部分基础设施，迫使伊朗采取对等行动。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0483798.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316129",
+   "publish_time": "2027-01-02 20:20:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "英国海上贸易行动办公室：一艘油轮的船长报告称，该船被两枚不明抛射物击中，导致住宿区冒烟。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0483375.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316128",
+   "publish_time": "2027-01-02 20:20:11",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "英国海上贸易行动办公室（UKMTO）收到报告称，阿曼米纳阿尔法哈尔西北44海里处发生一起事件。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9580821.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316127",
+   "publish_time": "2027-01-02 20:18:41",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队总司令艾哈迈德·瓦希迪： 我正在接受你们的采访，这本身就说明了敌人的谎言有多么离谱。敌人经常发表诸如此类毫无根据的言论，应该不予理会。 这是敌人试图给那些企图煽动动乱、破坏国家稳定的人带来希望。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9580133.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316126",
+   "publish_time": "2027-01-02 20:17:42",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【海事风险机构上调海湾商船威胁等级至“极危”】据英国《劳氏日报》2日报道，美以再次对伊朗发动大规模军事打击后，国际海事风险机构海事风险管理服务公司将海湾、霍尔木兹海峡和阿曼湾海域商船的安全威胁等级上调至“极危”，称未来24至48小时内上述海域海上安全事件极有可能大幅增加。该机构警告，航行中、锚泊或靠泊的船舶均可能遇袭，港口、石油码头和海上设施也可能成为袭击目标。报道说，其他潜在风险包括船舶遭扣押、船舶航行受到严重干扰，以及货物装卸和船舶燃料加注作业暂停等。油轮和液化天然气运输船、与美国和以色列或海湾国家有关联的船舶，以及被伊朗波斯湾海峡管理局认定为违规的船舶面临更高风险。海湾地区已有港口采取应对措施。综合各方消息，卡塔尔拉斯拉凡港、阿曼苏哈尔港等已通知船舶离港。本次打击前，海湾地区商业航运安全形势已显著恶化。据英国海上贸易行动办公室公布的数据，去年12月，霍尔木兹海峡、海湾和阿曼湾海域共报告约50起海上安全事件，创去年2月底本轮中东冲突爆发以来单月新高。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9579707.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316125",
+   "publish_time": "2027-01-02 20:17:17",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "两名消息人士称，阿曼的希纳斯港务局已指示所有船只停止船对船转运作业，直至另行通知。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6107668.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316124",
+   "publish_time": "2027-01-02 20:17:00",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队总司令：敌方袭击基础设施犯了错误。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0481468.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316123",
+   "publish_time": "2027-01-02 20:16:49",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【马斯克Grok 5重建曼哈顿，玩家可在浏览器中驾驶地铁】1月2日，马斯克表示，Grok 5测试版正从1000名用户扩大至1万人，本周还将改进游戏画面及音效， 目前，SpaceX旗下AI团队已公开一款由Grok 5制作的3D曼哈顿演示，用户无需获得模型内测资格，Grok 5利用照片、激光雷达和城市数据，重建了超过4.5万栋建筑，在单次会话中运行2.9万个智能体，生成450万行代码， 第三方试玩显示，玩家可以在城市中步行、驾驶汽车、操控直升机，甚至进入地铁驾驶室，控制列车运行。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4634233.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316122",
+   "publish_time": "2027-01-02 20:14:29",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "塔斯尼姆通讯社：伊朗伊斯兰革命卫队总司令瓦希迪目前正在伊朗新闻电视台（IRINN）进行电视直播访谈。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6106438.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316121",
+   "publish_time": "2027-01-02 20:13:03",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【1月2日《新闻联播》主要内容】今天《新闻联播》主要内容有：1.习近平同乌兹别克斯坦总统就中乌建交35周年互致贺电； 2.勇担历史重任 创造新的辉煌——习近平主席新年贺词引发广大干部群众热烈反响； 3.各地推出特色活动 丰富假日生活； 4.交通等部门细化服务 确保假期出行平稳有序； 5.节日坚守岗位 重大工程加速推进； 6.多领域新法新规1月1日起实施； 7.【美丽中国行】为海南长臂猿搭建雨林“鹊桥”； 8.国内联播快讯： （1）2027年全国公共就业招聘专项活动部署开展； （2）2026年全国新登记成立社会组织1.78万家； （3）多家银行优化今年财政贴息办理流程； （4）今年粤港澳大湾区首趟中欧班列发出； （5）中核三门核电三期工程建设启动； （6）北京推出“两司两员”住院收入损失普惠保险； （7）国图中餐知识库对公众免费开放； （8）中央广播电视总台技术创新成果发布； 9.同行大道 共赴未来——国际人士高度评价习近平主席新年贺词； 10.美以对伊朗发动新一轮军事行动 伊朗展开报复行动； 11.国际联播快讯： （1）古巴向媒体公开遭美空袭军企现场； （2）新年停火结束 俄乌互指对方数千次违规； （3）冬季风暴致美加州遭遇洪水龙卷风等灾害； （4）风暴影响法国英国 引发断电交通受阻； 12.神州万象。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0479722.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316120",
+   "publish_time": "2027-01-02 20:10:49",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗多家石化厂遭袭】伊朗国家石化公司当地时间1月2日下午通报，在美国和以色列发动的袭击中，伊朗的阿巴丹石化厂以及位于马赫沙赫尔的卡伦、班达尔伊玛目和拉齐三家石化厂遭到袭击，部分设施被击中。目前，消防人员正在控制火势。此前，伊朗官方通讯社报道称，伊朗中部的沙赞德石化厂也遭到袭击。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316119",
+   "publish_time": "2027-01-02 20:09:32",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗武装部队总参谋长阿卜多拉希表示，在最高领袖穆杰塔巴·哈梅内伊的领导下，伊朗的进攻和防御能力得到了提升。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4630696.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316118",
+   "publish_time": "2027-01-02 20:07:21",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特民防部门称，利雅得拦截导弹的碎片造成12人死亡，13人受伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6102787.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316117",
+   "publish_time": "2027-01-02 20:07:11",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗导弹接连射向以色列】几分钟前，以色列国防军再次宣布监测到伊朗向以色列发射导弹，并表示以军防空系统正在运行，拦截来袭威胁。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0476654.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316116",
+   "publish_time": "2027-01-02 20:06:03",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【广州租房新规正式施行】据广州发布，从2027年1月1日起，《广州市租赁房屋居民生活用水用电费用代收管理规定》正式施行，明确按价按量收取。《规定》明确，加收或者变相加收水电费用的，由市场监督管理部门给予警告，责令返还违法加收或者变相加收的费用，可以并处违法加收费用5倍以下的罚款。有租客表示电费有所下降。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4628974.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316115",
+   "publish_time": "2027-01-02 20:03:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国防军表示，识别到从伊朗向以色列发射的又一轮导弹。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6101391.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316114",
+   "publish_time": "2027-01-02 20:03:30",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "古巴外长罗德里格斯：我们珍视各方呼吁维护和平、结束对古巴的封锁和能源围困，并谴责美国近期对我国发动军事袭击的立场。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9573022.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316113",
+   "publish_time": "2027-01-02 20:01:46",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "俄罗斯外交部表示，对伊朗的新一轮打击已使国际社会寻求和平解决的努力付诸东流。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9572112.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316112",
+   "publish_time": "2027-01-02 20:00:15",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔民航局表示，空中交通仍在运行，但航班时刻表受到影响。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0473600.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316111",
+   "publish_time": "2027-01-02 20:00:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "本周大盘主力资金累计净流入89.32亿元，软件开发、IT服务Ⅱ板块净流入居前，个股紫光股份、宁德时代净流入最多。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6099564.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "newenergy": [
+     "宁德时代"
+    ]
+   }
+  },
+  {
+   "id": "5316110",
+   "publish_time": "2027-01-02 19:58:55",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊拉克总司令办公室：位于巴格达绿区的美国大使馆遭两架无人机袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0473127.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316109",
+   "publish_time": "2027-01-02 19:58:07",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【法国总统马克龙：美国和以色列对伊朗军事行动加剧中东不稳定局势 】法国总统马克龙表示，美国和以色列目前对伊朗的军事行动加剧了中东的不稳定局势。这些行动必须尽快停止。为此，我呼吁伊朗不要进一步扩大战争。伊朗必须立即同意进行谈判，以消除其核计划和危险活动在该地区及国际伙伴中引发的威胁。法国将与中东的朋友和盟友站在一起，保护我们的公民和利益。我正在与我们的合作伙伴保持联系。我会时刻确保在这个困难时期，法国和法国人的利益得到充分考虑，无论是我们的安全、能源供应，还是中东紧张局势带来的经济影响。我将在明天召开一次国防和国家安全委员会会议，专门讨论这一局势。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0472865.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316108",
+   "publish_time": "2027-01-02 19:56:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "俄罗斯外交部表示，美国和以色列蓄意打击伊朗核能基础设施，并称这些打击“尤其危险”。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4625407.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316107",
+   "publish_time": "2027-01-02 19:55:47",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊拉克总司令办公室：周六伊拉克各地袭击事件的死亡人数升至42人，另有165人受伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6098289.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316106",
+   "publish_time": "2027-01-02 19:53:59",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗将就石油设施遭袭进行反击】1月2日消息，伊朗伊斯兰革命卫队表示，“美国已开启针对炼油和石化基础设施发动袭击的先例，伊朗反击行动即将到来。” （CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6097688.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316105",
+   "publish_time": "2027-01-02 19:53:34",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "俄罗斯外交部表示，美以两国为袭击伊朗所做的辩解是牵强的。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4624272.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316104",
+   "publish_time": "2027-01-02 19:50:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国土防卫司令部：以色列境内约440个地点响起防空警报，包括特拉维夫、阿什杜德、拉姆拉和耶路撒冷。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6096336.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316103",
+   "publish_time": "2027-01-02 19:50:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【纽约原油暗盘涨超11%】国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11%。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0470225.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316102",
+   "publish_time": "2027-01-02 19:49:23",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队：美国通过袭击伊朗多座石化设施和炼油厂，开启了针对石油炼化及石化基础设施的攻击。伊朗即将作出回应。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0469889.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316101",
+   "publish_time": "2027-01-02 19:47:22",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【抖音发布跨年消费数据：拼豆订单同比增长385%】抖音生活服务发布跨年消费数据。2026年12月30日至2027年1月1日，平台线下体验消费整体升温，拼豆、演出、亲子活动订单量同比分别增长385%、272%和165%。同期，通过豆包下单的吃喝玩乐团购订单量环比增长143%。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9567100.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316100",
+   "publish_time": "2027-01-02 19:47:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗称美以再次暴露野蛮本性】伊朗武装部队总参谋长、哈塔姆·安比亚中央司令部司令阿卜杜拉希表示，美国和以色列“再次向全世界暴露了其野蛮本性，对伊朗发动了残暴且罪恶的袭击”。在敌人发动侵略后的最初几分钟内，伊朗就对广阔地域内的敌方目标发动了大规模、高强度的导弹和无人机打击。伊朗将对美国和以色列政权的所有目标和利益发动猛烈而致命的打击，并将以前所未有的决心和力量捍卫国家。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9567041.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316099",
+   "publish_time": "2027-01-02 19:46:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316098",
+   "publish_time": "2027-01-02 19:45:21",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "据伊朗媒体2日报道，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0468593.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316097",
+   "publish_time": "2027-01-02 19:45:13",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "土耳其外长与伊朗外长通话。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0468531.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316096",
+   "publish_time": "2027-01-02 19:44:59",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗总参谋长阿卜杜拉希表示，伊朗军队在最高领袖穆杰塔巴·哈梅内伊的领导下正在攻击敌人。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9566246.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316095",
+   "publish_time": "2027-01-02 19:42:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔航空：哈马德国际机场的值机柜台目前关闭，直至当地时间下午6点。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0467040.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316094",
+   "publish_time": "2027-01-02 19:41:51",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗最高领袖穆杰塔巴·哈梅内伊的社交媒体账号2日再次更新动态，发布一条帖文。帖文内容是:“亲爱的同胞们，继续保持警惕，积极投身于维护伊朗利益的行动中。”（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0466744.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316093",
+   "publish_time": "2027-01-02 19:41:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以色列国防军宣布稍早前监测到伊朗向以境内发射导弹】以色列国防军宣布稍早前监测到伊朗向以色列境内发射导弹。以色列国土防卫司令部已向相关地区民众的手机直接发送预警通知。以色列国防军呼吁公众保持警惕，负责任地采取行动，并严格遵守相关指示。以色列防空系统正在运行，拦截来袭威胁。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9564478.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316092",
+   "publish_time": "2027-01-02 19:39:04",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【美以袭击致伊朗97死389伤】伊朗卫生部公共关系与信息中心负责人在社交媒体发文称，截至当地时间12时45分（北京时间17时15分），美以敌对势力对伊朗发动袭击所造成的人员伤亡情况为：死亡97人，受伤389人，目前215人接受住院治疗。在伤者中，女性91人，18岁以下25人。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9563219.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316091",
+   "publish_time": "2027-01-02 19:37:19",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯国防部表示，两架无人机袭击了美国驻利雅得大使馆，发生小范围火灾，无人员伤亡报告。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9562383.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316090",
+   "publish_time": "2027-01-02 19:34:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "雷军：除了澎程N70 Pro，小米车型都可以吃满1.3万新购车补贴 。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4615914.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316089",
+   "publish_time": "2027-01-02 19:32:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗6名儿童死于美以袭击】伊朗外交部发言人巴加埃表示，美国和以色列在过去一年半时间内第三次对伊朗发动军事侵略。美以本次袭击已造成至少6名伊朗儿童遇害。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6088359.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316088",
+   "publish_time": "2027-01-02 19:31:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗向以色列发射新一波导弹。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0592321.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316086",
+   "publish_time": "2027-01-02 19:30:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列防长：行动已进行12个小时，以色列国防军——尤其是空军和情报局——他们与美国伙伴共同取得了重大战略成果，未来几小时和几天内还会有更多消息。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9689792.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316085",
+   "publish_time": "2027-01-02 19:28:51",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316084",
+   "publish_time": "2027-01-02 19:26:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔内政部2日说，美国驻卡塔尔大使馆遭无人机袭击，造成财产损失，未造成人员受伤。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6216468.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316083",
+   "publish_time": "2027-01-02 19:25:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗外交部发言人巴加埃：将让敌人为犯下这一罪行而付出代价】伊朗外交部发言人巴加埃表示，伊朗国防力量将吸取以往经验教训，让敌人为再次发动侵略付出代价。巴加埃表示，在真主的庇佑和伊朗人民的支持下，伊朗国防力量将借鉴以往经验，让敌人为犯下这一罪行而付出代价。他还表示，美国有关伊朗构成核威胁、拥有化学武器的说法毫无根据，纯属捏造。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0589594.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316082",
+   "publish_time": "2027-01-02 19:21:58",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗胡齐斯坦省副省长（安全与治安事务）表示，伊朗阿巴丹和马赫沙赫尔的石化设施遭到以色列和美国袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9685862.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316081",
+   "publish_time": "2027-01-02 19:20:29",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【外交部领事司提醒中国公民暂勿前往伊朗】据“领事直通车”消息，当地时间1月2日，伊朗遭受军事打击。鉴于当前严峻安全形势，外交部领事司提醒中国公民暂勿前往伊朗，在当地中国公民加强自身安全防范，尽快转移至安全地区。如遇受困、遭袭、伤亡等突发情况，请联系驻伊朗使馆或驻阿巴斯总领馆寻求指导和协助。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4740286.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316080",
+   "publish_time": "2027-01-02 19:19:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以军大规模袭击伊朗纳坦兹核设施】以军发言人称，以军正在对位于伊朗纳坦兹地区的该国最大铀浓缩设施发动大规模袭击。以军称该设施在美以去年袭击中已遭到严重破坏，伊朗一直在秘密开展重建工作，试图恢复该设施的铀浓缩能力。据伊朗国家通讯社报道，伊朗原子能组织发表声明称，位于纳坦兹的铀浓缩设施遭到袭击——这一袭击行为违反了国际法和国际义务，包括《不扩散核武器条约》以及其他有关核安全与核安保的规定和要求。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6213197.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316079",
+   "publish_time": "2027-01-02 19:18:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗最高领袖和伊朗革命卫队总司令社交媒体相继更新，据报遇袭时两人在一起。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9684451.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316078",
+   "publish_time": "2027-01-02 19:17:10",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "德国政府发言人：德国总理默茨就伊朗局势召开了时长45分钟的安全内阁会议。安全内阁就行动和外交措施达成一致，并讨论了保护该地区德国公民的问题。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4739021.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316077",
+   "publish_time": "2027-01-02 19:14:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特阿拉伯发布吉赞地区潜在危险警报。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0585062.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316076",
+   "publish_time": "2027-01-02 19:14:17",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗原子能机构：美以袭击纳坦兹设施违反了其承诺。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9682782.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316075",
+   "publish_time": "2027-01-02 19:13:39",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "意大利总理梅洛尼呼吁召开欧盟领导人特别会议，讨论伊朗和古巴问题。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4737475.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316074",
+   "publish_time": "2027-01-02 19:12:39",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗伊斯兰革命卫队当天再次击落一架以色列“赫尔墨斯-450”无人机。此外，伊朗胡齐斯坦省港口城市阿巴丹的一座炼油厂遭到袭击。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0584134.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316073",
+   "publish_time": "2027-01-02 19:11:18",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以军称，自上次行动期间伊朗纳坦兹设施遭袭以来，伊朗一直在秘密恢复其浓缩能力。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4736049.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316072",
+   "publish_time": "2027-01-02 19:09:46",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "国际原子能机构：据伊朗称，“尚未报告场外辐射水平有所增加”。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4735382.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316071",
+   "publish_time": "2027-01-02 19:09:25",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "国际原子能机构：已另行收到伊朗通知，称伊斯法罕核设施在当地时间今日凌晨也“遭到了空袭和导弹袭击”。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6208459.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316070",
+   "publish_time": "2027-01-02 19:09:03",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗班达尔伊玛目和卡伦石化工厂遭袭。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0582246.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316069",
+   "publish_time": "2027-01-02 19:08:50",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗方面当地时间2日消息称，纳坦兹再次遭到袭击。（央视）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6208202.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316068",
+   "publish_time": "2027-01-02 19:07:13",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列国防军：对伊朗纳坦兹铀浓缩设施发动大规模袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4734484.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316067",
+   "publish_time": "2027-01-02 19:06:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗卫生部：空袭造成的最新伤亡数据（截至当地时间12:45）：受伤：389人； 死亡：97人；手术：12例；目前住院：215人 ；已出院：163人，现场接受治疗：11人。伤者构成：女性：91人；18岁以下：25人；遇难者中年龄最小者：1.5岁，来自霍尔木兹甘省。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316066",
+   "publish_time": "2027-01-02 19:03:24",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗卫生部官员：福尔多和纳坦兹设施未发生辐射污染】当地时间2日，伊朗卫生部副部长莱希表示，对福尔多和纳坦兹两处设施进行的初步剂量评估显示，辐射水平未见异常，卫生部的专业团队目前正持续开展进一步的监测工作。他指出，福尔多和纳坦兹设施的运作主要涉及离心机，与核电站不同，这些设施内并不进行核裂变过程。鉴于这些地下设施埋藏极深，即便其中的设备或材料受损，也不会对城市居民或周边居住区构成威胁。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6206513.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316065",
+   "publish_time": "2027-01-02 19:03:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "科威特国防部2日说，伊朗对科威特境内重要设施、民用设施及居民区发动的袭击，造成3名埃及人死亡、另有3人受伤。 （新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9678152.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316064",
+   "publish_time": "2027-01-02 19:02:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔方面称，美国驻多哈大使馆遇袭事件中无人伤亡。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0579955.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316063",
+   "publish_time": "2027-01-02 19:01:43",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国驻多哈大使馆大楼遭无人机袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4732674.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316062",
+   "publish_time": "2027-01-02 19:01:27",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔称美国驻多哈大使馆大楼遭到袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9096894.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316061",
+   "publish_time": "2027-01-02 19:01:08",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【欧洲多家航空公司暂停部分中东航班】受美国和以色列对伊朗再次发动军事打击影响，欧洲多家航空公司2日宣布暂停部分往返中东地区的航班。德国汉莎航空集团当天发布公告说，即日起暂停飞往以色列特拉维夫、黎巴嫩贝鲁特、阿联酋迪拜、约旦安曼、伊拉克巴格达和埃尔比勒的航班，停航暂定持续至4日。据英国媒体报道，英国航空公司已取消伦敦希思罗机场与特拉维夫、迪拜、安曼和卡塔尔多哈之间的部分航班。该公司表示，正密切关注地区局势，并联系受影响旅客，为其提供其他出行方案。另据报道，法国航空公司已暂停往返多个中东国家的航班。巴黎与迪拜、特拉维夫、贝鲁特之间的航班将暂停至4日，往返利雅得的航班将继续停飞至2月28日。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9096745.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316060",
+   "publish_time": "2027-01-02 18:59:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "欧洲航空安全局向航空公司发布通告，建议其不要在中东空域运营。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4732009.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316059",
+   "publish_time": "2027-01-02 18:58:25",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊拉克方面称，全国多地袭击造成28人死亡、120人受伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4731671.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316058",
+   "publish_time": "2027-01-02 18:57:20",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "当地时间1月2日，以色列第12频道电视台援引消息人士的话报道称，伊朗伊斯兰革命卫队总司令瓦希迪也很可能已在袭击中身亡。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9676407.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316057",
+   "publish_time": "2027-01-02 18:56:46",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗阿巴丹炼油厂成为美国和以色列袭击的目标。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316056",
+   "publish_time": "2027-01-02 18:56:33",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊外长：地区国家应避免在对伊朗的侵略中提供协助】当地时间2日，伊朗外交部长阿拉格齐与阿曼外交大臣巴德尔通电话，就美国和以色列再次对伊朗进行军事行动后的地区局势变化进行了讨论。阿拉格齐表示，美国和以色列对伊朗的军事行动是对整个地区和平与稳定的公然侵犯，他强调所有国家都有责任强烈谴责这一公然违反和平与国际安全的罪行。阿拉格齐指出，美国和以色列对伊朗的基础设施、住宅区和非军事目标进行犯罪袭击，对伊朗官员和公民进行暗杀。他强调伊朗人民决心捍卫国家主权和领土完整，并表示，根据《联合国宪章》第51条规定的自卫权，伊朗武装部队将动用一切力量和资源应对敌人的威胁。阿拉格齐还提醒所有国家，特别是邻国和地区国家，应根据睦邻友好原则和国际法律义务，避免在对伊朗的侵略中提供任何形式的协助和合作。他强调，伊朗将采取防御措施，针对那些对伊朗构成威胁的目标，包括美国的基地、设施和利益等。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4731210.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316055",
+   "publish_time": "2027-01-02 18:53:39",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "意大利总理梅洛尼提前结束在伊斯坦布尔的假期回国，因伊朗局势。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0577567.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316054",
+   "publish_time": "2027-01-02 18:52:40",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴基斯坦外交部：敦促各方避免采取任何可能破坏其他国家安全和领土完整的进一步行动。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9674898.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316053",
+   "publish_time": "2027-01-02 18:52:22",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴基斯坦外交部：强烈谴责伊朗对巴林、沙特阿拉伯、科威特、约旦、卡塔尔和阿拉伯联合酋长国的袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4729816.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316052",
+   "publish_time": "2027-01-02 18:51:36",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴基斯坦外交部：巴基斯坦对中东地区敌对行动再度爆发深表遗憾。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9674622.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316051",
+   "publish_time": "2027-01-02 18:51:17",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列第12频道电视台援引消息人士的话报道称，伊朗最高领袖穆杰塔巴·哈梅内伊已遇袭身亡。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9093869.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316050",
+   "publish_time": "2027-01-02 18:49:52",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "中东媒体称伊朗最高领袖穆杰塔巴·哈梅内伊在袭击中身亡。 （新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9674205.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316049",
+   "publish_time": "2027-01-02 18:48:01",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿联酋教育部：阿联酋学生将从1月4日起开始远程学习。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9092875.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316048",
+   "publish_time": "2027-01-02 18:47:34",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "科威特表示，伊朗的袭击针对民用设施和居民区。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4728373.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316047",
+   "publish_time": "2027-01-02 18:46:31",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "科威特军方称，因坠落碎片导致三人死亡，三人受伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4727920.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316046",
+   "publish_time": "2027-01-02 18:45:47",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "俄罗斯暂停飞往伊朗、伊拉克和以色列的航班。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9092023.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316045",
+   "publish_time": "2027-01-02 18:45:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "以色列消息人士称伊朗最高领袖穆杰塔巴·哈梅内伊已身亡。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9091859.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316044",
+   "publish_time": "2027-01-02 18:42:00",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9090098.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316043",
+   "publish_time": "2027-01-02 18:38:37",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "美国说唱歌手坎耶·韦斯特在阿布扎比的演唱会无法按计划于周六举行。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9088397.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316042",
+   "publish_time": "2027-01-02 18:33:59",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "卡塔尔交通部呼吁暂停海上活动，直至另行通知。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9666410.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316041",
+   "publish_time": "2027-01-02 18:31:23",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "SURYODAY BANK在发生网络安全事件后 暂停线上银行业务。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9665093.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "cyber_pqc": [
+     "网络安全"
+    ]
+   }
+  },
+  {
+   "id": "5316040",
+   "publish_time": "2027-01-02 18:29:58",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗外长阿拉格齐在与阿曼外长的通话中警告称，伊朗将打击美国的基地、设施和利益，以回应美国和以色列对该国的袭击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9664420.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316039",
+   "publish_time": "2027-01-02 18:29:47",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗与伊拉克外长讨论边界问题和美国“阴谋”】伊朗外交部称，伊朗外长阿拉格齐和伊拉克外长福阿德·侯赛因通话，双方讨论了“继续合作以维护两国共同边界安全，并有效应对美国和以色列破坏两国边界稳定的阴谋的必要性”。 阿拉格奇周六还分别与阿曼和巴基斯坦的对口官员通了电话。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0566539.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316038",
+   "publish_time": "2027-01-02 18:28:41",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗最高国家安全委员会负责国际事务的副秘书阿里·巴盖里·卡尼在美以袭击中丧生。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0566118.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316037",
+   "publish_time": "2027-01-02 18:28:09",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗总统佩泽希齐扬在社交平台发文：制裁、暗杀、分裂我国人民的企图、军事侵略、经济封锁，甚至“炸弹之母”，都不会让你们离目标更近一步。任何针对伊朗的侵略都将遭到毁灭性的反击，我们的国家将始终坚不可摧。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0565926.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316036",
+   "publish_time": "2027-01-02 18:26:57",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "俄罗斯驻德黑兰大使馆称美国和以色列对伊朗的袭击是“又一次毫无理由且非法的侵略行为”。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9663090.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316035",
+   "publish_time": "2027-01-02 18:24:56",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗与伊拉克外长讨论边境安全。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0563653.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316033",
+   "publish_time": "2027-01-02 18:22:32",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "法国航空：因中东局势，暂停往返迪拜、特拉维夫和贝鲁特的航班。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0561109.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316032",
+   "publish_time": "2027-01-02 18:22:18",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿联酋防御系统探测到一枚针对该国的导弹威胁。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9658653.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316031",
+   "publish_time": "2027-01-02 18:21:28",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗高级官员：如果对伊朗的袭击继续下去，伊朗已决定扩大袭击范围。如果对伊朗的袭击继续，伊朗已决定将目标对准港口基础设施、石油码头、海底互联网基础设施和其他地区设施，并加强对船只的袭击。伊朗已就其决定警告一些邻国。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9077426.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316027",
+   "publish_time": "2027-01-02 18:20:32",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【国家知识产权局：新商标法施行首日 收到动态标志商标注册申请35件】从国家知识产权局了解到，新修订的《中华人民共和国商标法》正式施行首日（2027年1月1日），新升级的商标网上申请系统共收到商标注册申请2066件，其中包含动态标志商标申请35件。动态标志商标，是指在时间维度上以连续运动、位置变化、形态变换等方式呈现，能够识别和区分商品或者服务来源的标志。新商标法增加了动态标志作为可注册要素，直接回应数字经济、智能终端、文娱传媒等领域商标注册的现实需求。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4712506.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316026",
+   "publish_time": "2027-01-02 18:20:13",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗高级官员表示：伊朗在几小时前举行的一次会议上修改了军事目标清单",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9657250.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316025",
+   "publish_time": "2027-01-02 18:17:22",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗与阿曼外长通电话。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9655628.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316024",
+   "publish_time": "2027-01-02 18:17:06",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗军队出动无人机袭击美军驻科威特和沙特基地】伊朗军队当地时间2日发布声明称，在其发动的“黎明”行动第三阶段，利用“阿拉什-2”型自杀式无人机袭击了美军驻科威特阿里夫坚基地和沙特海尔季基地的雷达系统及“爱国者”防空系统。伊朗军队表示，霸权势力向该地区各国强加意志的时代已经结束，任何对伊朗的侵略和非法行为的代价都将超出敌人的承受能力，并会使其付出无法承受的代价。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9074810.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316023",
+   "publish_time": "2027-01-02 18:13:34",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊朗司法总监发声】伊朗司法总监埃杰伊今天（1月2日）在社交媒体接连发帖。其中一则帖文称，“伊朗的敌人应当知道，我们不会在侵略和罪行面前屈服，伊朗将给予侵略者彻底的回击。”在另一则帖文中，埃杰伊对伊朗伊斯兰革命领袖高级顾问赛义德·贾利利的遇害表示哀悼。此前曾有消息称，埃杰伊等伊朗高层领导人的住所是美以袭击目标。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9653505.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316022",
+   "publish_time": "2027-01-02 18:12:41",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴基斯坦国际航空：暂停飞往阿联酋、达曼和利雅得的航班，直至午夜（2027 年 1 月 3 日周日凌晨 12 点）。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4707932.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316021",
+   "publish_time": "2027-01-02 18:11:35",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "巴基斯坦国际航空公司：暂停飞往阿联酋、达曼和利雅得的航班。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9652062.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316020",
+   "publish_time": "2027-01-02 18:04:50",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【美众院情报委员会候任主席质疑对伊朗再动武“理由”】针对美国和以色列对伊朗再次发动大规模军事打击，美国特朗普政府罗列一系列所谓动武“理由”。但美国国会众议院情报委员会候任主席、民主党人吉姆·海姆斯表示，伊朗对美国并不构成“迫在眉睫”的威胁，美国再度动武将使自身在这场战事中越陷越深。海姆斯将在民主党人3日重新掌控国会两院后出任众议院情报委员会主席。他在声明中说：“总统特朗普多次发出前后矛盾的言论，但我还没有见到任何能够表明（伊朗构成）迫在眉睫的威胁、从而为这次行动提供正当理由的证据。”（新华社）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9648100.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316019",
+   "publish_time": "2027-01-02 18:03:53",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "英国航空公司取消部分飞往中东的航班。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9066822.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316018",
+   "publish_time": "2027-01-02 18:03:11",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "冯德莱恩：中东局势的急剧升级，对该地区乃至全世界的和平与稳定构成了威胁。我们呼吁各方保持最大限度的克制，打破暴力升级的恶性循环，并重返外交谈判，以解决伊朗的核计划与弹道导弹计划问题。伊朗绝不能拥有核武器。我们还高度重视伊朗针对海湾地区油轮所发出的威胁。航行自由与能源安全，直接关系到欧洲的产业发展与民众生活。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9066309.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316017",
+   "publish_time": "2027-01-02 18:02:03",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "德国表示，伊朗必须终止其军事核计划和导弹计划，伊朗不应开发或使用大规模杀伤性武器。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9065507.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316016",
+   "publish_time": "2027-01-02 18:01:17",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "法航暂停飞往多个中东国家的航班。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9645655.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316015",
+   "publish_time": "2027-01-02 18:00:52",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【以色列宣布天然气紧急状态】据《以色列时报》报道，以色列能源部长奥里特·法尔卡什-哈科亨今天（1月2日）宣布，天然气行业进入紧急状态，受与伊朗战事影响。 以色列能源部表示，暂停运营的决定依据安全部门评估作出，但未说明涉及哪些设施。以色列能源需求将通过替代能源及燃料满足，电力部门已做好使用相关燃料运行发电厂的准备。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9064832.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316014",
+   "publish_time": "2027-01-02 17:58:38",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "伊朗军方称，已对科威特和沙特境内军事基地的美军雷达及“爱国者”防空系统实施打击。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9644663.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316013",
+   "publish_time": "2027-01-02 17:57:45",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊拉克南部卡尔巴拉再遭空袭 一名记者死亡多人受伤】当地时间2日，伊拉克安全部门消息人士称，伊南部卡尔巴拉当天遭第二次空袭。事发时位于此前空袭现场的幼发拉底电视台摄影记者穆罕默德·马吉德身亡，伊拉克国家电视台3名工作人员重伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9063632.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316012",
+   "publish_time": "2027-01-02 17:54:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "两名石油消息人士称，伊拉克巴士拉石油港附近的一个石油平台上空发生两架无人机爆炸后，该平台的原油装载作业已暂停。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316011",
+   "publish_time": "2027-01-02 17:52:37",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "德国政府发言人表示，美国和伊朗应迅速恢复外交谈判；德国政府对中东地区危险的军事升级深感担忧，德国呼吁各方保持克制。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4696902.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316010",
+   "publish_time": "2027-01-02 17:51:11",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "阿联酋萨迈哈地区无人机被拦截后一人受伤。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9060480.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316009",
+   "publish_time": "2027-01-02 17:47:32",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "约旦国家危机管理中心表示，未来几分钟内，约旦东部和南部地区可能会受到坠落残骸或碎片的影响。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9058608.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316008",
+   "publish_time": "2027-01-02 17:47:27",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "沙特谴责伊朗对阿联酋、巴林、卡塔尔、科威特和约旦的袭击，称其公然侵犯主权。沙特表示与这些国家完全团结一致，并支持其为捍卫安全和利益所采取的措施。沙特呼吁立即停止伊朗的袭击，敦促尊重国际法和睦邻原则。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9639217.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5316007",
+   "publish_time": "2027-01-02 17:47:02",
+   "first_seen_at": "2027-01-02 22:02:57",
+   "text": "【伊外长：美以发动袭击时 伊朗正筹备与地区五国外长举行会议】伊朗外交部长阿拉格齐2日与巴基斯坦副总理兼外长达尔通电话。阿拉格齐表示，美以发动此次无端袭击之际，伊朗正筹备于3日在德黑兰举行会议，巴基斯坦、沙特阿拉伯、土耳其、埃及和卡塔尔五国外长拟出席。达尔呼吁保持克制，强调与海湾阿拉伯国家合作委员会（海合会）成员国保持沟通的重要性。达尔还强调，应立即缓和紧张局势，通过对话和外交途径维护地区和平与稳定。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4693983.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313653",
+   "publish_time": "2026-12-31 18:59:01",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【2027年1月1日起，一批国家标准将实施】2027年1月1日起，55项强制性国家标准和133项推荐性国家标准开始实施，包括智能网联汽车、汽车车门把手、儿童手表、建筑材料燃烧性能分级、产品能耗能效、农药中文名称、集装箱铁水联运、社区心理服务、出租汽车无障碍运营服务等重要国家标准。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8889218.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313652",
+   "publish_time": "2026-12-31 18:58:25",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "截至2026年12月31日，广东省新增17款生成式人工智能服务完成备案，累计已完成288款生成式人工智能服务备案；新增32款生成式人工智能服务完成登记，累计已完成151款生成式人工智能服务登记。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313651",
+   "publish_time": "2026-12-31 18:58:14",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "美国10年期国债收益率升至5.154%，创六周新高；美国30年期国债收益率升至5.558%，创近三个月新高。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313650",
+   "publish_time": "2026-12-31 18:58:11",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【博睿数据：股票交易异常波动，公司仍处于亏损状态且经营业绩规模较小】博睿数据公告，公司股票于2026年12月29日、2026年12月30日、2026年12月31日连续三个交易日内收盘价格涨幅偏离值累计超过30%，属于股票交易异常波动。经公司自查，公司目前生产经营活动正常，市场环境、行业政策及发展方向未发生重大调整。公司2026年前三季度实现营业收入8272.05万元，较去年同期下降18.10%；归属于上市公司股东的净利润亏损5860.54万元；归属于上市公司股东的扣除非经常性损益的净利润亏损5994.99万元，公司仍处于亏损状态且经营业绩规模较小。目前公司股票市盈率为负，所属行业最新滚动市盈率为53.19倍，公司市盈率水平明显偏离行业平均水平。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4735693.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313649",
+   "publish_time": "2026-12-31 18:57:52",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【2027年广东汽车以旧换新工作自1月1日起启动】广东省商务厅发布关于启动实施2027年广东省汽车以旧换新政策的公告。2027年广东省汽车以旧换新工作自2027年1月1日起启动实施，至12月31日结束。补贴资金按照年度专项资金总量控制，年度资金用完即止。政策支持内容和补贴标准：支持个人消费者报废个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的12%，每辆补助不超过2万元。支持个人消费者置换个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的8%，每辆补助不超过1.5万元。支持个人消费者新购新能源乘用车、新能源皮卡车，补助车价的6%，每辆补助不超过1.3万元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8888353.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "newenergy": [
+     "以旧换新"
+    ]
+   }
+  },
+  {
+   "id": "5313648",
+   "publish_time": "2026-12-31 18:57:43",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "伊朗总统：我们此前已三次与他们（美国）坐在谈判桌前，并且一直在进行对话。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0361515.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313647",
+   "publish_time": "2026-12-31 18:55:46",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST开元：获关联方无偿赠与现金资产合计2.2亿元】*ST开元公告，公司第五届董事会第十六次会议审议通过《关于公司及全资子公司受赠现金资产暨关联交易的议案》，深圳嘉道成功投资企业（有限合伙）拟向公司及子公司上海恒企专修学院有限公司分别无偿赠与现金资产6000万元、1.6亿元，本次赠与为无附义务的赠与。会议同时审议通过《关于签署暨关联交易的议案》，嘉道功程同意无偿豁免公司向其合计1亿元借款截至目前产生的利息、违约金，董事长赵君先生同意无偿豁免公司向其借款本金2000万元及截至2026年12月借款产生的利息。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4734219.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313646",
+   "publish_time": "2026-12-31 18:55:06",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "伊朗总统周四表示，伊朗已无法再出售每天175万桶石油，而政府此前一直依赖这笔收入来资助公共支出。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4733698.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313645",
+   "publish_time": "2026-12-31 18:54:02",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【招标股份：拟使用不超过5亿元自有资金及1.5亿元闲置募集资金进行现金管理】招标股份公告，公司第四届董事会第四次会议审议通过，同意公司及子公司在不影响正常运营资金需求、不影响募集资金使用并有效控制风险的前提下，使用总额度不超过5亿元自有资金和不超过1.5亿元（含超募资金）闲置募集资金进行现金管理，投资期限自股东会审议通过之日起十二个月，资金可循环滚动使用。该议案尚需提交2027年第一次临时股东会审议。会议同时审议通过2027年度日常关联交易预计议案及设立法务部议案，并同意于2027年1月18日召开2027年第一次临时股东会。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4732969.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313644",
+   "publish_time": "2026-12-31 18:54:00",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【商务部：公布《自动进口许可管理货物目录（2027年）》】依据《中华人民共和国对外贸易法》《中华人民共和国货物进出口管理条例》《货物自动进口许可管理办法》《机电产品自动进口许可实施办法》等法律、行政法规和规章，现公布《自动进口许可管理货物目录（2027年）》。以加工贸易方式进口化肥（目录序号第18和33项）报关时需提交自动进口许可证。目录自2027年1月1日起执行。商务部、海关总署公告2025年第90号同时废止。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4732951.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313643",
+   "publish_time": "2026-12-31 18:52:46",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【两只ETF举牌8家上市公司】今年三季度末，科创半导体ETF华夏持有沪硅产业2.63%的股份，科创50ETF华夏持有佰维存储2.69%的股份。不到一个季度，两只基金对这两家公司的持股比例先后达到5%，举牌时间仅相隔一天。Wind数据显示，截至12月29日，11月以来已有8家A股上市公司被ETF举牌，全部来自科创板，举牌方均为华夏基金旗下的上述两只产品。记者梳理8家公司的三季报发现，在这轮举牌之前，相关ETF均已进入被举牌公司的前十大股东名单，其中7家公司，举牌的ETF更是已位列前五大股东。（金融时报）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0938817.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313642",
+   "publish_time": "2026-12-31 18:52:06",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "根据碧桂园在港交所发布的公告，由于持续面临流动性挑战，该公司自2026年12月30日起暂停支付部分境外债务的本金、赎回款项或利息。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0938315.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313641",
+   "publish_time": "2026-12-31 18:51:35",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【亿田智能：子公司终止10亿元算力中心项目建设合同，2500万元预付款将退还】亿田智能公告，公司全资子公司甘肃亿算智能科技有限公司此前与Z公司签署《亿田算力中心项目建设合同》，合同总价款为10亿元。基于算力业务开展情况的客观变化，双方近日签订终止协议，原合同自协议生效之日起终止，尚未履行部分不再履行。乙方应于协议生效之日起5个工作日内，将甲方已支付的首期预付款2500万元无息退还至甲方指定账户，双方互不承担违约赔偿责任。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4731246.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313640",
+   "publish_time": "2026-12-31 18:51:19",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【美媒称特朗普考虑对伊朗发动新打击】据多家美国媒体12月30日报道，美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击，不过截至目前尚未作出最终决定。(CCTV国际时讯)",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0357040.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313639",
+   "publish_time": "2026-12-31 18:51:10",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【普门科技：取得心脏型脂肪酸结合蛋白测定试剂盒医疗器械注册证】普门科技公告，公司于近期收到1个广东省药品监督管理局颁发的《中华人民共和国医疗器械注册证（体外诊断试剂）》，产品为心脏型脂肪酸结合蛋白（H-FABP STAT）测定试剂盒（电化学发光法），注册分类为II类，注册证编号粤械注准20262401339，有效期至2031年12月28日，用于体外定量测定人血清或血浆中的心脏型脂肪酸结合蛋白（H-FABP）含量，临床上用于急性心肌梗死的辅助诊断。截至公告披露日，公司及控股子公司已取得119个电化学发光配套检测试剂注册证。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0356931.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313638",
+   "publish_time": "2026-12-31 18:51:07",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "上交所发布关于宁波中百股份有限公司筹划重大资产重组事项的问询函。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0937556.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313637",
+   "publish_time": "2026-12-31 18:50:39",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "Wipro旗下子公司并入Wipro Connected Services Inc。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0356635.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313636",
+   "publish_time": "2026-12-31 18:50:23",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【华锡有色：华锡矿业业绩承诺期满未发生减值】华锡有色公告称，公司重大资产重组标的广西华锡矿业有限公司2023-2025年业绩承诺期已满，经减值测试，截至2025年12月31日，华锡矿业100%股权评估值高于交易作价22.65亿元，采矿权资产组评估值亦高于其分项作价，二者均未发生减值，交易对方华锡集团无需另行补偿。业绩承诺期内，华锡矿业累计实现扣非归母净利润18.67亿元，累计完成率218.35%；采矿权资产组累计实现扣非归母净利润22.32亿元，累计完成率271.01%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0937103.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313635",
+   "publish_time": "2026-12-31 18:50:13",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【新加坡总理黄循财警告网络威胁日益严峻 明年经济增长恐放缓】新加坡总理黄循财警告称，网络攻击日益复杂、就业市场趋软，以及全球不确定性不断加剧，该国正为2027年经济增长放缓做准备。黄循财在周四发表的新年致辞中表示，该国12月发生的网络事件比此前四个月的总和还多，他强调了黑客构成的威胁日益上升。“迄今为止的许多攻击都涉及窃取个人数据，”黄循财说。“他们很可能发动更具破坏性的攻击，目的是扰乱基本服务。”他说，政府正在调动资源，加强关键基础设施的防御。当局还在与企业和机构合作，迅速找出并解决其系统中的薄弱环节。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8883141.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313634",
+   "publish_time": "2026-12-31 18:49:57",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【美硕科技：拟增加5亿元银行综合授信额度】美硕科技公告，公司第四届董事会第十次会议审议通过多项议案：同意公司及子公司在原有授信额度基础上向银行等金融机构申请增加5亿元授信额度，综合前次授信额度，合计不超过15亿元；审议通过2026年前三季度利润分配预案；同意变更部分募集资金用途，拟取得乐清经济开发区工业用地实施新募投项目，投资总额约4.27亿元，资金来源为原募投项目募集资金2.43亿元，不足部分以自有或自筹资金投入。上述议案尚需提交2027年第一次临时股东会审议。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8882975.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313633",
+   "publish_time": "2026-12-31 18:49:54",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【星辉环材：回购方案实施完成，累计回购349.02万股，成交总金额1.11亿元】星辉环材公告，公司此前审议通过第四期回购股份方案，拟使用自有资金以集中竞价交易方式回购公司股份，回购资金总额不低于人民币6000万元且不超过人民币1.2亿元，回购价格不超过人民币56元/股，用于维护公司价值及股东权益。截至2026年12月30日，公司累计回购公司股份349.02万股，占公司目前总股本的1.80%，最高成交价为35.9元/股，最低成交价为26.27元/股，成交总金额为1.11亿元（不含交易费用）。鉴于本次回购总金额已接近回购计划资金总额上限，公司已按披露的回购股份方案完成回购，实际回购股份时间区间为2026年11月2日至2026年12月30日。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0936830.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313632",
+   "publish_time": "2026-12-31 18:49:14",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【金卡智能：子公司解除智能燃气表合同】金卡智能(300349)12月31日公告，2026年8月，公司子公司金卡哈萨克与BTS Digital签署了620.75亿坚戈（含税，折合人民币约8.90亿元）销售智能燃气表的合同。2026年12月31日，金卡哈萨克与BTS Digital签署《合同解除协议》。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4729664.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313631",
+   "publish_time": "2026-12-31 18:48:49",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【油价迎来伊朗风险再度升温，市场预判2027年供应过剩】有报道称美国可能重启对伊朗打击，油价因此走高；新一年市场将同时面临动荡与供应过剩格局。供需模型显示，未来 12 个月油市将出现供应过剩，中东原油流量接近战前水平，其他竞争产油国被迫降价。尽管预期供应过剩，不少专家认为市场波动仍将持续。阿姆丽塔・森称，市场没有缓冲空间，一旦袭击升级，就会出现空头回补带来的上涨行情。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0355402.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313630",
+   "publish_time": "2026-12-31 18:47:43",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST瑞茂：股票连续20个交易日收盘价低于1元被终止上市，2027年1月8日摘牌】*ST瑞茂公告，公司于2026年12月31日收到上交所出具的《关于瑞茂通供应链管理股份有限公司股票终止上市的决定》，截至2026年12月14日，公司股票已连续20个交易日每日股票收盘价均低于1元，属于股票终止上市情形。上交所决定终止公司股票上市，公司股票不进入退市整理期交易，终止上市暨摘牌日为2027年1月8日。公司股票终止上市后，将转入全国中小企业股份转让系统两网公司及退市公司板块挂牌转让，主办券商为华龙证券股份有限公司。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0354536.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313629",
+   "publish_time": "2026-12-31 18:47:03",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "国家主席习近平即将发表二〇二七年新年贺词。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8880814.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313628",
+   "publish_time": "2026-12-31 18:46:26",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【ST福能：2027年度日常关联交易预计金额不超过3500万元】ST福能公告，公司第六届董事会第三十七次会议审议通过《关于2027年度日常关联交易预计的议案》，公司（含全资、控股子公司）预计2027年度将与佛山市投资控股集团有限公司下属公司佛山综合能源（公控）有限公司等关联方发生日常关联交易金额不超过3500万元，额度自2027年1月1日起一年内有效。会议同时审议通过修订《董事津贴管理制度》《反舞弊与举报制度》《内部审计管理制度》等议案，其中修订《董事津贴管理制度》尚需提交公司股东会审议。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0934215.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313627",
+   "publish_time": "2026-12-31 18:46:13",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【寒武纪：2023年激励计划首次授予部分第二个归属期可归属270.94万股】寒武纪公告，公司第三届董事会第十二次会议审议通过2023年限制性股票激励计划首次授予部分第二个归属期符合归属条件的议案，本期可归属数量为270.94万股，同意为符合条件的640名激励对象办理归属相关事宜。同时审议通过作废部分限制性股票议案，因11名激励对象离职及部分激励对象个人绩效考核未完全达标，合计作废失效限制性股票92642股，首次授予激励对象由651人调整为640人。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0934030.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313626",
+   "publish_time": "2026-12-31 18:46:01",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST东珠：公司股票将于2027年1月8日终止上市暨摘牌】*ST东珠公告称，因截至2026年12月14日公司股票已连续20个交易日每日收盘总市值均低于5亿元，上交所于2026年12月31日决定终止公司股票上市，公司股票不进入退市整理期，将于2027年1月8日终止上市暨摘牌。公司已聘请江海证券为主办券商，股票终止上市后将转入全国中小企业股份转让系统退市板块挂牌转让，投资者需关注后续股份确权公告并办理相关手续。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0933842.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313625",
+   "publish_time": "2026-12-31 18:45:46",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【ST信安：股票交易异常波动，抗量子密码迁移项目尚未形成规模化收入】ST信安公告，公司股票交易连续3个交易日内（2026年12月29日、12月30日、12月31日）收盘价格涨幅偏离值累计超过30%，属于股票交易异常波动。经自查并问询控股股东、实际控制人，公司无应披露而未披露的重大事项，近期市场环境或行业政策未发生重大调整，公司经营正常有序开展。公司注意到近期抗量子密码相关媒体报道引发大量关注和讨论，公司在抗量子密码迁移项目方面尚未形成规模化收入，占2026年前三季度营业收入的比例不足1%，短期内对公司营业收入和利润贡献有限。截至2026年12月31日，公司收盘价为12.29元/股，市盈率为187.38倍，明显高于所属行业最新滚动市盈率61.12倍。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0933642.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "cyber_pqc": [
+     "抗量子",
+     "密码"
+    ]
+   }
+  },
+  {
+   "id": "5313624",
+   "publish_time": "2026-12-31 18:45:31",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【佳禾食品：股票交易异常波动 无应披露未披露重大事项】佳禾食品公告称，公司股票于2026年12月30日、12月31日连续2个交易日内日收盘价格跌幅偏离值累计达到20%，属于股票交易异常波动情形。经自查并向控股股东、实控人函证核实，截至公告披露日，不存在应披露而未披露的重大事项，公司生产经营活动正常，董监高、控股股东及实控人在异常波动期间不存在买卖公司股票的情况。公司控股股东前期筹划的重大事项已终止，不会对生产经营造成不利影响，敬请投资者注意交易风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0933431.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313623",
+   "publish_time": "2026-12-31 18:45:19",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【华润微：拟公开挂牌转让润新微33.25%股权，挂牌价不低于3.47亿元】华润微公告，公司子公司华润微电子控股有限公司拟在上海联交所公开挂牌转让所持润新微电子（大连）有限公司33.25%股权（对应注册资本4526.7149万元），挂牌价格不低于经评估备案的润新微股东全部权益价值对应的股权价值，即3.47亿元。润新微股东全部权益评估值为10.43亿元，评估增值率1271.59%。本次交易完成后润新微不再纳入公司合并报表范围，一致行动协议自交易完成日终止。交易对方尚未确定，能否成交及最终成交价格尚存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8879367.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313622",
+   "publish_time": "2026-12-31 18:45:15",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "印度气象局表示，2026年是印度自1901年以来最热的一年。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0933177.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313621",
+   "publish_time": "2026-12-31 18:44:49",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【合盛硅业：控股股东及其一致行动人办理部分股份补充质押】合盛硅业公告称，公司控股股东合盛集团及一致行动人罗燚办理部分股份补充质押，其中罗燚质押180万股，占其所持股份0.94%、占总股本0.15%，用途为补充流动资金；合盛集团质押100万股，占其所持股份0.24%、占总股本0.08%，用途为生产经营。本次质押后，合盛集团及其一致行动人合计质押股份5.04亿股，占其合计持股的62.98%，占公司总股本的42.63%。本次质押风险可控，不会导致公司实际控制权变更。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4726108.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313620",
+   "publish_time": "2026-12-31 18:43:53",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【2027元旦档新片票房破2亿】据灯塔专业版，截至12月31日18时38分，2027年元旦档新片总票房（含点映及预售）突破2亿，影片《无名之辈：意义非凡》领跑元旦档新片票房榜。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0931851.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313619",
+   "publish_time": "2026-12-31 18:43:12",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "上期所同意北方矿业有限责任公司下属科米卡矿业简易股份有限公司生产的“COMIKA”牌A级铜（湿法）在我所注册，注册产能5.5万吨，执行标准价。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4724379.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313617",
+   "publish_time": "2026-12-31 18:42:41",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【国家电投集团与广东省揭阳市政府签署战略合作协议】12月30日，国家电投集团与广东省揭阳市政府在揭阳签署战略合作协议。双方将围绕“十五五”发展规划，进一步深化央地协同，在海上风电等清洁能源开发、“百千万工程”、海洋科创等领域务实合作，共同推动能源产业高质量发展。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0930653.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313616",
+   "publish_time": "2026-12-31 18:42:19",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【南网数字：首次回购公司股份50700股，支付99.9万元】南网数字公告，公司此前审议通过回购股份方案，拟使用自有资金以集中竞价交易方式回购公司股份，回购资金总额不低于人民币5000万元（含）且不超过人民币1亿元（含），回购价格不超过人民币27.71元/股（含），回购股份用于维护公司价值及股东权益。2026年12月31日，公司首次通过回购专用证券账户以集中竞价交易方式回购公司股份50700股，占公司目前总股本的0.0016%，最高成交价为19.8元/股，最低成交价为19.53元/股，成交总金额为99.9万元（不含交易费用）。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0930278.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313615",
+   "publish_time": "2026-12-31 18:42:06",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "奈雪的茶在港交所公告，2026年12月31日于联交所购回普通股31万股，每股购回价介乎0.725至0.735港元，总价22.64925万港元。上述股份拟予注销，不会持作库存股份。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8876143.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313614",
+   "publish_time": "2026-12-31 18:41:18",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "香港金融管理局通过贴现窗口向银行提供45.8亿港元贷款。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0348539.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313613",
+   "publish_time": "2026-12-31 18:40:41",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【德龙汇能：股份协议转让价款已支付9.75亿元，剩余2500万元支付延期协商中】德龙汇能公告，公司控股股东顶信瑞通此前与诺信芯材签订《股份转让协议》，拟以9.41元/股转让公司1.06亿股股份（占总股本29.64%），交易价款合计10亿元。截至2026年12月31日，诺信芯材已合计支付股份转让价款10亿元，顶信瑞通指定收款账户已收到9.75亿元，共管账户尚余2500万元。因盛能燃气原股东自控制权变更后至2026年12月31日未支付股权回购款，按协议约定该2500万元未支付至顶信瑞通账户，双方正就价款支付延期事宜协商，尚未达成一致，亦未签署书面文件。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4721831.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313612",
+   "publish_time": "2026-12-31 18:40:37",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【工信部：1—11月份，规模以上电子信息制造业增加值同比增长16.8%】据工信部，2026年1—11月，我国电子信息制造业生产保持稳步增长，出口延续较快增长，利润持续翻倍增长，投资增速稳中有升，行业整体发展态势良好。\n\n一、生产保持稳步增长\n\n1—11月份，规模以上电子信息制造业增加值同比增长16.8%，增速较去年同期提高6.4个百分点。11月份，规模以上电子信息制造业增加值同比增长21.9%。主要产品中，集成电路产量5508亿块，同比增长22.2%；电子元件产量8.8万亿只，同比增长13.2%。\n\n二、出口延续较快增长\n\n1—11月份，规模以上电子信息制造业累计实现出口交货值同比增长10.2%，较1—10月份提高0.8个百分点。11月份，规模以上电子信息制造业实现出口交货值同比增长17.3%。据海关统计，1—11月份，我国出口锂离子蓄电池53.7亿个，同比增长26.4%；出口家用电器44.1亿台，同比增长8.2%。\n\n三、利润持续翻倍增长\n\n1—11月份，规模以上电子信息制造业实现营业收入18.8万亿元，同比增长21.8%；营业成本15.9万亿元，同比增长18.5%；实现利润总额12762亿元，同比增长1.03倍。11月份，规模以上电子信息制造业营业收入1.97万亿元，同比增长25.7%。\n\n四、投资增速稳中有升\n\n1—11月份，电子信息制造业固定资产投资同比增长10.3%，较1—10月份提高0.4个百分点，比去年同期增速提高13.5个百分点。\n\n五、中部地区营业收入增速较快\n\n1—11月份，规模以上电子信息制造业东部地区实现营业收入129183亿元，同比增长16.8%，较1—10月份提高0.7个百分点；中部地区实现营业收入38914亿元，同比增长47.2%，较1—10月份回落0.5个百分点；西部地区实现营业收入19260亿元，同比增长16%，较1—10月份回落0.1个百分点；东北地区实现营业收入790.8亿元，同比下降0.8%，较1—10月份回落1个百分点。\n\n\n\n11月份，东部地区实现营业收入13418亿元，同比增长22.7%；中部地区实现营业收入4304亿元，同比增长43.3%；西部地区实现营业收入1888亿元，同比增长14.5%；东北地区实现营业收入70.2亿元，同比下降10.6%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0347820.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313611",
+   "publish_time": "2026-12-31 18:40:20",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【奇安信：截至目前公司AI安全相关产品的收入占公司营业收入比例较小】奇安信科技集团股份有限公司(以下简称“公司”)股票于2026 年12 月29 日、2026 年12 月30 日和2026 年12 月31 日连续三个交易日内收盘价格涨 幅偏离值累计超过30%,根据《上海证券交易所交易规则》《上海证券交易 所科创板股票异常交易实时监控细则》的有关规定,属于股票交易异常波动 情形。今年以来,与AI 相关的网络安全问题受到全社会的广泛关注。公司亦关注 到近期银企直联等场景下因AI 自动化网络攻击而造成的安全事件频发,引发大 量关注和讨论。但截至目前,公司AI 安全相关产品的收入占公司营业收入比例 较小,未来新增订单规模尚存在不确定性,敬请广大投资者理性判断,审慎决策, 注意投资风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0347516.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "cyber_pqc": [
+     "网络安全",
+     "奇安信"
+    ]
+   }
+  },
+  {
+   "id": "5313610",
+   "publish_time": "2026-12-31 18:39:58",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【重庆建工：重庆高速集团拟无偿划转14.74%股份至重庆国创投资】重庆建工公告，公司持股5%以上股东重庆高速公路集团有限公司拟通过国有股权无偿划转方式，将其直接持有的公司2.8亿股股份（占公司总股本的14.74%）转让至重庆国创投资管理有限公司。2026年12月31日，双方已签署股份无偿划转协议，同日获重庆市国资委批复同意。划转完成后，重庆国创投资将直接持有公司2.8亿股股份（占公司总股本的14.74%），成为公司持股5%以上股东；重庆高速集团将不再持有公司股份；公司实际控制人仍为重庆市国资委。本次无偿划转尚需获得上海证券交易所合规性确认意见，并在中国证券登记结算有限责任公司上海分公司办理过户登记手续。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0927783.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313609",
+   "publish_time": "2026-12-31 18:39:53",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【海默科技：思坦仪器剩余6000万元股权转让款延期至2027年9月30日前支付】海默科技公告，公司此前以3.7亿元向精英光电转让所持思坦仪器99.33%股权，截至本公告披露日已收到股权转让款3.1亿元，尚未支付的股权转让款为6000万元。精英光电因资金安排等原因不能按期支付剩余股权转让款，经协商，公司与精英光电、吴彦林、编序解构于2026年12月31日签署《股份转让协议之补充协议》，约定精英光电在2027年9月30日之前履行付款义务，自2027年1月1日起至相应款项实际付清之日止，利率按年化3%的标准计算；并与吴彦林、编序解构分别签署了《股权质押合同》。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8873838.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313608",
+   "publish_time": "2026-12-31 18:39:50",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【宇通重工交付国内首台99吨级纯电动轮胎起重机】12月31日，宇通重工旗下宇通重型装备有限公司向连云港港口股份有限公司东方港务分公司交付纯电动轮胎起重机宇通YTQL99E。据介绍，该设备为国内首台最大吨位99吨级纯电动轮胎起重机，交付后将投入东方公司墟沟西作业区使用。连云港港口控股集团总工程师胡永涛表示，现有吊车最大吨位为70吨，大吨位吊装常需外借设备或双机抬吊，本次交付将有效解决大吨位吊装难题。（大河财立方）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4720980.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313607",
+   "publish_time": "2026-12-31 18:39:44",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中国铝业：控股股东及其一致行动人增持触及1%刻度，持股比例增至35.01%】中国铝业公告，公司控股股东中铝集团及其一致行动人此前披露增持计划，拟增持金额不低于人民币10亿元、不超过人民币20亿元。截至2026年12月31日收市，中铝集团及其一致行动人于增持计划期间已累计增持公司股份2.49亿股（其中增持A股股份67,800,602股，增持H股股份181,418,000股），约占公司总股本的1.45%，累计增持金额约人民币17.48亿元。合计持股比例由2026年12月1日的34.56%增加至35.01%，权益变动触及1%刻度。本次权益变动不会导致公司控股股东或实际控制人发生变动，不触及要约收购。截至公告披露日，增持计划尚未实施完毕。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0927582.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313606",
+   "publish_time": "2026-12-31 18:39:41",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【国务院国资委党委开展理论学习中心组集体学习 做好新时代新征程国资央企思想政治工作 更好引领保障国资央企高质量发展】12月31日，国务院国资委党委开展理论学习中心组集体学习，以习近平新时代中国特色社会主义思想为指导，深入学习贯彻习近平党建思想、习近平文化思想，进一步学懂弄通做实习近平总书记关于思想政治工作的重要论述，贯彻落实好《中国共产党思想政治工作条例》，研究部署国资央企思想政治工作，为国资央企高质量发展提供坚强思想保证和强大精神力量，以实际行动迎接党的二十一大胜利召开。国务院国资委党委书记、主任程福波主持并讲话，国务院国资委党委委员谈了学习体会。国务院国资委总会计师列席会议。与会同志表示，要以更大力度做好新时代新征程国资央企思想政治工作。突出政治引领、凝心铸魂，持续加强党的政治建设，把学习、领悟、运用党的创新理论作为加强党性修养的根本途径，筑牢党对国资央企全面领导的思想政治根基，扎实做好迎接和服务保障党的二十一大工作。突出精神激励、文化浸润，持续深化理想信念教育，大力弘扬中国共产党人精神谱系，深入挖掘企业历史资源、文化资源、红色资源，把思想政治工作成果转化为企业发展优势、竞争优势。突出与时俱进、守正创新，坚持问题导向，注重分众化、对象化、精准化，坚持走好新时代党的群众路线。突出正面宣传、激浊扬清，全面加强党对意识形态工作的领导，严格落实意识形态工作责任制，持续巩固壮大主流思想舆论，进一步坚定发展壮大国有经济的信心决心。（国资委）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8873672.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313605",
+   "publish_time": "2026-12-31 18:37:43",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【上期所：暂免收取交割手续费等相关费用】上海期货交易所12月31日发布通知：经研究决定，自2027年1月1日起，交易所暂免收取各期货品种交割手续费（含期货转现货和标准仓单转让等通过交易所结算并按交割标准收取手续费的业务），交易所认定的高频交易者除外。交易所可以根据市场情况进行调整。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4719348.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313604",
+   "publish_time": "2026-12-31 18:37:15",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【杉杉股份：拟暂缓绵阳偏光片项目并计提减值准备1.98亿元】杉杉股份公告，公司下属子公司杉金光电拟暂缓实施绵阳年产5000万平方米偏光片生产线项目，并对截至2026年12月31日绵阳项目整体计提减值准备1.98亿元，预计将减少公司2026年度利润总额1.92亿元。绵阳项目厂房已于2024年12月封顶，后受公司股东重整、市场环境变化等多重因素影响，整体项目推进不及预期。经审慎评估，偏光片行业面临结构性产能过剩与市场竞争压力，且西南地区上游产业链配套薄弱，绵阳项目建成后预计难以实现预期经济效益。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4718892.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313603",
+   "publish_time": "2026-12-31 18:37:04",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【曲江文旅：披露陕西证监局行政监管措施整改报告】曲江文旅公告称，针对陕西证监局指出的重大事件未按规定披露、内部控制存在缺陷两项问题，公司已完成整改：扩大关联方管控范围，实现关联交易审议披露全覆盖；聘请第三方会计师开展内控专项核查，建立审计闭环销号机制；新制定防范关联方资金占用专项制度，已于2026年12月23日经第四次临时股东会审议通过；建立诉讼案件每周动态更新机制，每季度末披露诉讼进展。后续公司将持续强化独立性建设，提升规范运作水平。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8871562.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313602",
+   "publish_time": "2026-12-31 18:36:55",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【南宁百货：挂牌转让南宁医药46.26%股权完成交割】南宁百货公告称，公司通过广西联交所公开挂牌转让所持南宁医药46.26%股权，第二次挂牌征集到意向受让方和平鸽物业，成交价格3752.63万元。和平鸽物业承接公司对南宁医药的应付借款债务本金2967.48万元，二者等额冲抵后，受让方已足额支付剩余股权转让价款785.14万元。三方已签署债务转移协议，公司已支付截至协议签署日的借款利息13.94万元。南宁医药已完成股东名册变更，尚未完成工商变更登记。本次交易不构成关联交易及重大资产重组。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0344690.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313601",
+   "publish_time": "2026-12-31 18:36:37",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【数据港：拟向特定对象发行A股股票 募资不超25.08亿元】数据港公告称，公司2027年第一次临时股东会审议2026年度向特定对象发行A股股票相关议案。本次发行对象为包括控股股东市北集团在内的不超过35名特定投资者，市北集团拟认购金额不高于3亿元且不超过实际募资额的30%；发行价格不低于定价基准日前20个交易日公司股票交易均价的80%，且不低于发行前最近一期末经审计的归属于普通股股东的每股净资产；发行数量不超过发行前总股本的30%；募集资金总额不超过25.08亿元，投向上海数据港中卫智算中心项目、国产智算集群建设及运营项目。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4718467.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313600",
+   "publish_time": "2026-12-31 18:36:13",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【天普股份：股票交易多次触及股票交易异常波动、严重异常波动情形】天普股份公告，公司股票交易多次触及股票交易异常波动、严重异常波动情形。2025年8月22日至2026年12月31日期间，公司股票交易21次触及股票交易异常波动，3次触及股票交易严重异常波动情形；公司已累积发布62次异常波动、严重异常波动、交易风险提示公告，提示股票交易风险。公司主营业务未发生重大变化。公司主要产品为汽车用高分子流体管路系统及密封系统零件及总成，主要应用于传统油车整车制造，目前公司主营业务未发生重大变化，股东中昊芯英无资产注入计划。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0344230.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313599",
+   "publish_time": "2026-12-31 18:35:54",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST亿晶：股票交易严重异常波动 退市风险较高】*ST亿晶公告称，公司股票2026年12月29日至31日连续3个交易日收盘价格跌幅偏离值累计超20%，属交易异常波动；2026年12月18日至31日连续10个交易日跌幅偏离值累计超50%，属严重异常波动。截至2026年12月31日，公司股价0.21元/股，已连续17个交易日低于1元，总市值2.49亿元，已连续7个交易日低于5亿元，均触及交易类强制退市相关情形，交易类强制退市股票不进入退市整理期。公司尚未收到法院受理重整申请的文件，重整存在重大不确定性；2025年末净资产为负已被实施退市风险警示，2026年末净资产大概率仍为负，退市风险较高。经核查，不存在应披露未披露重大事项。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0344036.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313598",
+   "publish_time": "2026-12-31 18:35:36",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【国家粮食和物资储备局：到2030年，粮食和物资储备领域科技力量全面增强、支撑能力显著提高】国家粮食和物资储备局发布关于进一步加强粮食和物资储备科技创新的指导意见。意见提出，到2030年，储粮品质保持与预测、储粮微生态与害虫防控等基础研究取得标志性成果，节粮减损保质、全谷物食品创制、质量安全检验监测、仓储数智管理等关键核心技术取得实质性突破，战略物资、应急物资、能源储备管理及安全技术实现稳步提升，自主可控的粮食检测仪器、高效环保的粮机装备及储备专用装备等实现长足发展；粮食和物资储备领域科技力量全面增强、支撑能力显著提高；原始创新、技术攻关和成果转移转化效能大幅提升，逐步建成高效协同、支撑有力的粮食和物资储备科技创新体系，以高水平科技创新夯实国家粮食和物资储备安全根基。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8870656.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313597",
+   "publish_time": "2026-12-31 18:35:31",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【美联新材：段文勇辞任董事、副总裁、董事会秘书】美联新材12月31日公告，董事会于近日收到公司董事、副总裁、董事会秘书段文勇提交的书面辞职报告。段文勇因个人原因，申请于2026年12月31日辞去公司董事、副总裁、董事会秘书及战略发展委员会委员职务，前述职务原定任期为2025年1月22日至2028年1月21日。其辞职报告自送达公司董事会时生效。本次离任后，段文勇仍在公司控股子公司营创三征（营口）精细化工有限公司担任董事并将在公司全资子公司美联新材料（四川）有限公司担任执行董事助理。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4717763.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313596",
+   "publish_time": "2026-12-31 18:35:23",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【瑞芯微：董事会审议通过2027年度“提质增效重回报”行动方案】瑞芯微公告，公司第四届董事会第十九次会议审议通过《关于制定的议案》，方案围绕经营发展、公司治理、信息披露、投资者回报、社会责任五大领域制定；会议同时审议通过《关于召开2027年第一次临时股东会的议案》，公司拟于2027年1月19日召开2027年第一次临时股东会。两项议案表决结果均为同意6票，反对0票，弃权0票。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4717639.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313595",
+   "publish_time": "2026-12-31 18:35:21",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【百大集团：确认拆迁相关政府补助合计3642.47万元】百大集团公告称，公司与拆迁人签署的拆迁安置补充协议于2026年12月31日经股东会审议通过并生效，当日安置房屋完成交付，不动产权证尚在办理中。根据协议约定，拆迁人应支付公司临时安置补助费3637.47万元、搬迁补助费5万元，合计3642.47万元，公司确认为与收益相关的政府补助。上述款项与公司应支付的安置房屋差价款、物业维修基金合计2386.98万元等额抵消后，剩余1255.49万元将按约支付，目前已收到627.74万元。该政府补助对公司2026年度利润将产生一定积极影响。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4717605.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313594",
+   "publish_time": "2026-12-31 18:35:09",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "印度4月至11月财政赤字达到全年目标的63.2%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8870265.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313593",
+   "publish_time": "2026-12-31 18:34:45",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "WTI原油突破81美元/桶，日内涨6.08%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0343284.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313592",
+   "publish_time": "2026-12-31 18:34:16",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【百大集团：陈夏鑫当选第十二届董事会董事长】百大集团公告，公司于2026年12月31日召开第十二届董事会第七次会议，审议通过《关于选举董事长的议案》，选举陈夏鑫先生为公司第十二届董事会董事长，任期自董事会审议通过之日起至第十二届董事会任期届满之日止。会议同时审议通过增补董事会专门委员会委员及召集人的议案，选举陈夏鑫担任战略决策委员会召集人，并担任薪酬与考核委员会委员。两项议案表决结果均为同意9票，反对0票，弃权0票。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0342891.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313591",
+   "publish_time": "2026-12-31 18:34:14",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【2026年A股成交总额超560万亿元】12月31日，2026年A股行情正式收官，盘面上超4700只个股飘红。2026年A股成交总额超560万亿元，相比2025年增幅达到34%以上，创历史最高水平；A股年内日均成交2.32万亿元，同比增长34%以上，同样创历史新高；年内日均换手率为1.77%，创近11年来新高。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0923507.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313590",
+   "publish_time": "2026-12-31 18:33:29",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【俄乌再次交换被俘人员】今天（12月31日），俄罗斯国防部通报，350名俄罗斯被俘军人已从基辅控制区返回，俄方相应移交350名乌军被俘人员。俄军人接受必要的心理和医疗救助后，将被送往俄罗斯，在俄国防部医疗机构接受进一步治疗和康复。通报称，2026年12月30日至31日，共有700名俄罗斯军人返回。阿联酋和美国在返回过程中提供了人道主义斡旋努力。 乌克兰总统泽连斯基当天在社交媒体上表示，大规模被俘人员交换的第四阶段已经完成，又有350名乌方人员返回乌克兰，他们将在家中迎接2027年新年。泽连斯基对美国为促成相关协议提供的协助表示感谢，并强调乌方将继续努力，争取让所有被关押人员返回乌克兰。（CCTV国际时讯）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0922936.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313589",
+   "publish_time": "2026-12-31 18:32:24",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【伊朗外长：若美国抱有诚意 结束冲突存在方案】当地时间31日，伊朗外长阿拉格齐表示，在其看来，如果美国政府抱有诚意，那么完全可以找到结束这场战争的方案。阿拉格齐表示，伊朗是认真的，但美方并未表现出同样的诚意。他称，伊朗的立场非常明确，也已提出了结束这场战争的条件，美方完全知晓这些条件，目前也有一项方案摆在桌面上。如果美方有意愿且态度认真，伊朗相信这场战争有办法结束，当前紧张局势也可终结。（央视）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8868049.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313588",
+   "publish_time": "2026-12-31 18:31:47",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【冬季风暴持续 美国加州跨年活动取消或延期】一场冬季风暴席卷美国加利福尼亚州，在多地引发洪水、泥石流等灾害，带来航班延误、居民断电等不便。鉴于恶劣天气还将持续，一些新年庆祝活动取消或延期。据美联社报道，加州12月30日几乎全境处于极端天气预警之下。加州南部预计有强降雨，尤其是12月31日夜间至2027年1月1日晚。洛杉矶市中心的传统跨年庆祝活动因此取消。活动组织者说，强降雨和闪电可能造成危险。（新华社）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0921449.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313587",
+   "publish_time": "2026-12-31 18:31:29",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【东莞出台实施细则完善商品住房销售制度】东莞市住房和城乡建设局会同市自然资源局、东莞金融监管分局联合印发《关于贯彻落实〈关于完善商品住房销售制度的通知〉的实施细则》。《实施细则》在全面加强商品住房预售管理方面，执行新预售政策的项目，购房人支付的首付款、个人住房贷款等购房资金，应全部存入东莞市住房事务中心开设的资金监管账户；商品住房项目完成联合竣工验收备案、水电气等配套设施具备交付条件后，方可解除资金监管。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4714449.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "cro_bd": [
+     "首付款"
+    ]
+   }
+  },
+  {
+   "id": "5313586",
+   "publish_time": "2026-12-31 18:31:20",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中广核国内新能源在运装机接近8000万千瓦】12月31日，随着中广核中环灵武市50万千瓦光伏复合项目带电，中广核国内新能源在运装机容量接近8000万千瓦，设备可利用率保持在99%以上，年度自主投运能力连续四年保持在千万千瓦级。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4714241.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "newenergy": [
+     "光伏"
+    ]
+   }
+  },
+  {
+   "id": "5313585",
+   "publish_time": "2026-12-31 18:31:01",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【十四届全国人大常委会举行第七十九次委员长会议 决定将金融法草案等交付常委会会议表决 赵乐际主持会议】十四届全国人大常委会第七十九次委员长会议31日下午在北京人民大会堂举行。赵乐际委员长主持会议。会议听取了全国人大宪法和法律委员会主任委员信春鹰作的关于国有资产法草案的议案代拟稿审议情况的汇报、关于刑事诉讼法修正草案的议案代拟稿审议情况的汇报、关于金融法草案修改稿审议情况的汇报、关于银行业监督管理法修订草案修改稿审议情况的汇报、关于修改中国人民银行法的决定草案修改稿审议情况的汇报、关于国家消防救援人员法草案修改稿审议情况的汇报，审议了有关草案表决稿等。会议听取了全国人大常委会秘书长刘奇作的关于全国人大民族委员会、宪法和法律委员会、教育科学文化卫生委员会、外事委员会、华侨委员会5个专门委员会的代表议案审议结果报告等拟提请表决事项审议情况的汇报。委员长会议决定，将上述草案等交付十四届全国人大常委会第二十六次会议闭幕会表决。（新华社）",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313584",
+   "publish_time": "2026-12-31 18:30:13",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "巴基斯坦KSE-100指数初步上涨0.7%，报168,223.20点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4713156.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313583",
+   "publish_time": "2026-12-31 18:29:56",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST亚士：获2192.09万元债务豁免 推进庭外重组】*ST亚士公告称，2026年12月30日、31日，公司控股子公司亚士节能、创能（乌鲁木齐）分别收到宁波溢岑、黄出具的《债权豁免函》，豁免债权合计2192.09万元，其中宁波溢岑豁免1192.09万元，黄豁免1000万元。本次豁免为自愿无偿、不附条件且不可撤销，相关共同债务人、担保人的对应清偿责任一并免除。该事项已经公司董事会审议通过，无需提交股东会审议，将减轻公司债务负担、增厚净资产。公司同时提示，存在净资产为负、营收不足3亿元被终止上市，及重整进程不确定等风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4712987.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313582",
+   "publish_time": "2026-12-31 18:29:52",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中贝通信：回购实施完毕，累计回购623.51万股支付9997.9万元】中贝通信公告，公司此前披露拟以5000万元~1亿元回购股份用于维护公司价值及股东权益，回购价格上限25.84元/股。截至2026年12月30日，公司累计回购623.51万股，占总股本比例1.1625%，成交最高价16.7元/股，最低价13.2元/股，回购均价16.03元/股，成交总金额9997.9万元（不含交易费用），本次回购计划已实施完毕。已回购股份拟在披露回购结果暨股份变动公告12个月后采用集中竞价交易方式出售，3年内未出售部分将依法注销。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0339010.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313581",
+   "publish_time": "2026-12-31 18:29:48",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【锐捷网络：股价异动系网络安全板块关注度提升，公司主营未发生变化】锐捷网络公告，公司股票于2026年12月29日、2026年12月30日、2026年12月31日连续三个交易日内日收盘价格涨幅偏离值累计超过30%，属于股票交易异常波动情形。经自查，公司近期经营情况和内外部经营环境未发生重大变化。公司关注到近期媒体报道称人工智能工具被用于网络攻击，引发市场对网络安全与数据安全风险的讨论，网络安全相关板块关注度随之提升。公司主营业务未发生变化，是AI算力网络设备及解决方案供应商，2026年前三季度网络设备收入占营业收入的比例约91.65%，网络安全产品收入占营业收入比例约2.6%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0919633.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "cyber_pqc": [
+     "网络安全",
+     "数据安全"
+    ]
+   }
+  },
+  {
+   "id": "5313580",
+   "publish_time": "2026-12-31 18:29:26",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【三菱日联：美元2027年增长动能或将逐步回落】三菱日联表示，除美伊冲突与美联储转向鹰派政策之外，美国的 AI 投资热潮是今年美元大幅走强的另一大核心推手。这股热潮带动第四季度美国经济数据超预期表现，创下自 2023 年第三季度以来最强的一波超预期行情；美国第三季度经济年化增速达到强劲的 4.3%。不过近几周，美国经济数据的超预期力度开始放缓，意味着随着近期金融条件收紧对经济活动形成压制，2027 年增长动能或将逐步回落。2026 年，AI 投资热潮吸引创纪录资金流入股票、企业债等高风险美国资产，这股热潮能否持续，将成为决定美元在 2027 年高估状态维持多久的关键变量。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0338691.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313579",
+   "publish_time": "2026-12-31 18:29:01",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【昊华科技：中化股份间接收购公司47.31%股份】昊华科技公告称，中化集团全资子公司中化股份通过非公开协议转让方式取得中国化工集团持有的中国昊华100%股权，从而间接收购中国昊华直接持有的昊华科技6.10亿股股份，占公司总股本的47.31%。本次收购前，中化集团直接持有公司8.08%股份，中化股份通过中化资产间接持有公司7.22%股份；收购完成后，收购人合计持股比例达62.61%。本次收购属同一实控人下股份转让，公司实控人未发生变化，符合免于要约增持股份情形。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0338422.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313577",
+   "publish_time": "2026-12-31 18:27:53",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【复宏汉霖：HLX105治疗晚期及转移性实体瘤完成Ⅰ期临床试验首例患者给药】12月31日，复宏汉霖（02696.HK）公告称，公司自主研发的注射用HLX105（PD-1抗体融合IL-2变体的抗体融合蛋白）用于治疗晚期及转移性实体瘤的Ⅰ期临床试验在国内完成首例患者给药，公司拟于条件具备后在澳大利亚开展相关临床试验。截至公告日，全球尚无同类靶向PD-1且融合IL-2变体的抗体融合蛋白产品获批上市。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0918219.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313576",
+   "publish_time": "2026-12-31 18:27:41",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【金隅集团：非执行董事赵新军因非本公司事项被罚150万元】金隅集团公告，公司近日收到股东中国建材转来的新疆证监局《行政处罚决定书》，公司非执行董事赵新军因天山股份2024年年度报告存在虚假记载（虚增利润总额150171721.79元，占2024年年度报告披露利润总额的148.26%）被给予警告并处以150万元罚款。赵新军自2025年11月至今担任公司非执行董事，目前能够正常履职，上述行政处罚事项与公司无关，不会对公司的日常经营活动产生影响。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4711362.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313575",
+   "publish_time": "2026-12-31 18:27:39",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST瑞和：重整计划执行完毕，申请撤销因重整触及的退市风险警示】*ST瑞和公告，公司重整计划已执行完毕，管理人出具监督报告，律师事务所出具法律意见书，公司因被法院裁定受理重整而触及的退市风险警示情形已消除，已向深交所申请撤销相应的退市风险警示，深交所将在收到申请后十五个交易日内作出决定。若该退市风险警示被撤销，公司股票仍因2025年末经审计的归属于上市公司股东的净资产为负值，2025年4月30日被实施其他风险警示的情形仍未消除，继续被实施退市风险警示并叠加实施其他风险警示，股票简称仍为“*ST瑞和”。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0337372.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313574",
+   "publish_time": "2026-12-31 18:26:48",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【博敏电子：获得政府补助1880万元】博敏电子公告称，公司于2026年12月30日收到政府补助1880万元，其中与收益相关的政府补助198万元，占公司最近一个会计年度经审计净利润的比例为29.95%；与资产相关的政府补助1682万元，占公司最近一期经审计净资产的比例为0.39%。上述补助预计对公司2026年度经营业绩产生一定积极影响，具体会计处理及对损益的影响须以年度审计确认结果为准。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0336710.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313573",
+   "publish_time": "2026-12-31 18:26:18",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【大唐电信：筹划转让大唐联诚不超44%股权 构成重大资产重组】大唐电信公告称，公司正在筹划向控股股东中国信科集团或其指定下属企业转让所持控股子公司大唐联诚不超过44%股权，交易对方以现金支付对价。本次交易前公司持有大唐联诚95.001%股权，交易完成后大唐联诚仍为公司控股子公司。经初步测算，本次交易预计构成重大资产重组，且构成关联交易，不涉及发行股份，不会导致公司控股股东及实控人变更，不构成重组上市。本次交易尚处于筹划阶段，尚未签署相关协议，核心要素仍需论证协商，尚需履行多项内外部决策审批程序，存在重大不确定性。公司股票不停牌，预计将于2027年第二季度召开董事会审议并披露交易草案。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4710128.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313572",
+   "publish_time": "2026-12-31 18:25:11",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【财政部、市场监管总局：2027年起新设会计师事务所实行先证后照】财政部办公厅、市场监管总局办公厅发布《关于做好会计师事务所“先证后照”政策衔接工作的通知》：2027年1月1日以后申请设立会计师事务所的，应先向省级财政部门申请执业许可，并自批准取得之日起60日内向登记机关申请办理经营主体登记；自2027年1月1日起，未取得执业许可的经营主体申请使用含有“会计师事务所”字样的名称，或在经营范围中使用“注册会计师业务”的，登记机关不予登记；截至2026年12月31日已办理登记且未提交执业许可申请的，应在2027年1月31日前向省级财政部门提交申请，或向登记机关申请办理名称、经营范围等变更登记。通知自2027年1月1日起实施。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4709137.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313571",
+   "publish_time": "2026-12-31 18:23:37",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST尔雅：控股股东被动减持6.70%股份】*ST尔雅公告称，控股股东湖北美尔雅集团有限公司因司法裁定划转，被动减持公司股份2413.08万股，占公司总股本的6.70%。本次权益变动前，美尔雅集团及其一致行动人郑继平合计持股21.65%；变动后合计持股比例降至14.95%，美尔雅集团仍为控股股东，郑继平仍为实控人。截至报告披露日，本次股份尚未完成过户登记，美尔雅集团所持公司股份已全部被司法冻结。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0333641.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313570",
+   "publish_time": "2026-12-31 18:21:23",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【上海国际能源交易中心发布关于暂免收取商品注册费的通知】上海国际能源交易中心发布关于暂免收取商品注册费的通知， 各有关单位：  经研究决定，自2027年1月1日起，能源中心暂免收取商品注册费。  能源中心可以根据市场情况进行调整。  特此通知。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0911851.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313569",
+   "publish_time": "2026-12-31 18:20:02",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【易成新能：董事长杜永红增持公司股份50000股】易成新能公告，公司董事长杜永红于2026年12月30日以自有资金通过深圳证券交易所交易系统以集中竞价方式增持公司股份50000股，占公司总股本的比例为0.0027%，增持均价为2.86元/股，增持总金额为14.3万元。本次增持前，杜永红持有公司股份70000股，占公司总股本的比例为0.0037%；本次增持后，其持有公司股份12万股，占公司总股本的比例为0.0064%。截至公告披露日，杜永红暂未提出后续增持计划。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4703877.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313568",
+   "publish_time": "2026-12-31 18:19:53",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【国芯科技：全资子公司拟与关联人共同增资紫山龙霖】国芯科技公告称，公司全资子公司广州领芯拟与关联自然人孙力生共同对参股公司紫山龙霖增资。其中广州领芯拟出资800万元认购新增注册资本350万元，占增资后注册资本的8.00%，增资后合计持股33.37%；孙力生拟出资400万元认购新增注册资本175万元，占增资后注册资本的4.00%。本次增资完成后，紫山龙霖注册资本将增至4375万元。本次交易构成关联交易，不构成重大资产重组，已经公司董事会审议通过，无需提交股东会审议。标的公司存在经营及业务进展不达预期等风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0910465.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313567",
+   "publish_time": "2026-12-31 18:19:44",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【宏昌科技：拟2000万元转让良质关节5%股权，不再谋求控股地位】宏昌科技公告，公司拟向浙江欧誉实业有限公司、自然人陈余冲转让控股子公司杭州良质关节科技有限公司合计5.00%股权，合计转让价款为2000万元。本次交易按标的公司整体估值4亿元定价，其中浙江欧誉实业有限公司受让2.50%股权、陈余冲受让2.50%股权，转让价款各为1000万元。交易完成后，公司持有良质关节46.00%股权，不再谋求控股股东地位，良质关节不再纳入公司合并报表范围。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0329726.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313566",
+   "publish_time": "2026-12-31 18:18:54",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "德国地球科学研究中心称，印度尼西亚爪哇岛以南发生6.07级地震。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0909613.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313565",
+   "publish_time": "2026-12-31 18:18:47",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "乌克兰总统泽连斯基：又有350名乌克兰被俘人员返回乌克兰，将在2027年新年到来之际回家。这是大规模换俘行动的第四阶段。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8855639.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313564",
+   "publish_time": "2026-12-31 18:17:26",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【数字政通：拟用不超10亿元闲置自有资金进行现金管理】数字政通公告称，公司董事会审议通过议案，同意公司及子公司在不影响正常经营、确保资金安全的前提下，使用不超过10.00亿元闲置自有资金进行现金管理，额度内资金可滚动使用，使用期限自董事会审议批准之日起12个月内有效，单个理财产品投资期限不超12个月。本次现金管理拟购买安全性高、流动性好的低风险产品，不涉及高风险投资，无需提交股东会审议，授权董事长行使投资决策权。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8854518.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313563",
+   "publish_time": "2026-12-31 18:15:12",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST正平：股票交易异常波动 提示多项风险】*ST正平公告称，公司股票于2026年12月29日、12月30日、12月31日连续三个交易日收盘价格跌幅偏离值累计超过20%，属于股票交易异常波动。经核查，公司及实控人不存在应披露未披露的重大事项，生产经营正常，董监高及实控人在异动期间未买卖公司股票。截至2026年9月30日，公司归母净资产为-2.33亿元，归母净亏损2.81亿元，扣非净亏损3.08亿元。公司撤销退市风险警示尚在补材阶段、预重整尚未进入正式程序、子公司采矿权存在处置风险、实控人之一金生光被留置，相关事项均存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8852408.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313562",
+   "publish_time": "2026-12-31 18:15:00",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【宁波中百：拟现金收购广东洋基控制权 预计构成重大资产重组】宁波中百公告，公司拟以支付现金方式受让广东洋基科技有限公司股东所持全部或部分股权，取得标的公司控制权，预计构成重大资产重组。标的公司主要从事精密结构件研发、生产和销售，核心产品为高效能动力电池极柱，主要客户覆盖比亚迪等直接厂商及长盈精密、科达利、中泽科技等头部电池结构件集成商，并通过上述集成商间接服务宁德时代、亿纬锂能、海辰储能等大型电池制造企业。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8852277.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "newenergy": [
+     "动力电池",
+     "储能",
+     "宁德时代"
+    ]
+   }
+  },
+  {
+   "id": "5313561",
+   "publish_time": "2026-12-31 18:14:49",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【美油布油双双大涨超6%】WTI原油日内涨6%，现报80.95美元/桶。布伦特原油日内涨6%，现报89.38美元/桶。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8852168.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313560",
+   "publish_time": "2026-12-31 18:14:45",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "布伦特原油日内涨6%，现报89.38美元/桶。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8852125.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313559",
+   "publish_time": "2026-12-31 18:14:26",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【东莞银行撤回IPO申请 原拟募资84亿元】12月31日，深交所官网显示，东莞银行股份有限公司IPO审核状态变更为“终止（撤回）”。该公司IPO申请于2023年3月2日获受理，原拟募资84亿元，保荐机构为招商证券。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8851733.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313558",
+   "publish_time": "2026-12-31 18:13:39",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【深圳楼市年末“翘尾”行情显现 改善型需求集中释放】深圳市住建局数据显示，2026年深圳一、二手商品房累计网签成交超1300万平方米，同比增长约2.4%。其中，新建商品房网签面积超640万平方米，同比增长2%；二手商品房网签面积超670万平方米，同比增长2.7%。12月以来，深圳各大房企加快推盘节奏，安缇雅苑、澐海元境府、大运悦府等多个核心区域项目去化率超过85%，部分项目单日销售额突破20亿元。全年发放公积金贷款516.1亿元，同比增长5.91%，笔均金额同比增加21.82%，显示刚性及改善型住房需求持续释放，市场呈现回暖向好态势。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0904904.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313557",
+   "publish_time": "2026-12-31 18:13:27",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【梦百合：控股股东拟协议转让5.96%公司股份】梦百合公告称，公司控股股东、实控人倪张根于2026年12月31日与拓牌私募基金（代表拓牌兴丰6号）签订股份转让协议，拟以4.56元/股的价格协议转让其持有的3400万股公司无限售流通股，占公司总股本的5.9588%，转让总价款1.55亿元。本次转让前倪张根直接持股33.9705%，转让后直接持股比例降至28.0117%，仍为公司控股股东、实控人；受让方将成为持股5%以上股东，承诺标的股份过户后12个月内不减持。本次事项尚需上交所合规确认及办理股份过户，实施存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0324021.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313556",
+   "publish_time": "2026-12-31 18:11:12",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【深科达：完成股份回购 累计回购金额5099.54万元】深科达公告称，公司股份回购方案实施完毕，累计回购股份1,169,879股，占公司总股本的1.2307%，回购价格区间为42.34元/股-44.97元/股，累计支付资金5099.54万元，已达回购金额下限。本次回购股份用于维护公司价值及股东权益，将在披露回购结果公告12个月后通过集中竞价方式出售，3年内完成出售，未出售部分将按规定注销。回购实施期间，公司董事周尔清增持公司股份5000股，该增持为其增持计划的正常实施。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0902564.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313555",
+   "publish_time": "2026-12-31 18:11:09",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【盈康生命：拟注销223.93万股回购股份并减少注册资本】盈康生命公告称，公司2024年回购股份方案剩余2,239,299股预计无法用于股权激励或员工持股计划，拟将该部分回购股份注销并相应减少注册资本，相关议案已经公司董事会及2026年第二次临时股东会审议通过。公司债权人自接到通知之日起30日内、未接到通知的自公告披露之日起45日内，有权凭有效债权证明文件要求公司清偿债务或提供相应担保。公司将向中国结算深圳分公司申请办理股份注销手续，实施完成后将及时披露。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4695815.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313554",
+   "publish_time": "2026-12-31 18:10:48",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST闻泰：与安世荷兰方谈判无实质进展，无法表示意见所涉事项尚未消除】*ST闻泰公告，公司2025年度财务会计报告及财务报告内部控制均被出具无法表示意见的审计报告，自2026年5月6日起被实施退市风险警示并叠加其他风险警示情形。截至本公告日，公司与安世荷兰方仍在接触，但双方仍存在分歧，谈判无实质进展，针对谈判内容并未达成任何安排，无法表示意见所涉事项尚未消除。公司2026年度财务报告及内部控制审计机构已进场开展相关审计工作。若2026年度财务报告被出具保留意见、无法表示意见或否定意见的审计报告，公司股票将被终止上市。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4695526.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313553",
+   "publish_time": "2026-12-31 18:10:36",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【绿地控股：股票连续10个交易日收盘价跌幅偏离值累计超50%，收盘价已连续10个交易日低于1元/股】绿地控股公告，公司股票于2026年12月18日至2026年12月31日连续10个交易日内收盘价格跌幅偏离值累计超过50%，属于股票交易严重异常波动情形。经公司自查并向第一大股东问询，公司当前生产经营正常，不存在应披露而未披露的重大信息。公司股票于2026年12月18日收盘价0.98元/股，为首次收盘价低于1元/股；2026年12月31日收盘价0.54元/股，已连续10个交易日低于1元/股。若连续20个交易日的每日股票收盘价均低于1元/股，将触及交易类强制退市情形，公司股票不进入退市整理期。2026年前三季度，公司实现营业总收入909.26亿元，同比下降28.96%；归属于上市公司股东的净利润亏损7.22亿元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0321400.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313552",
+   "publish_time": "2026-12-31 18:10:17",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【以防长：已为解除哈马斯武装划定期限】当地时间12月31日，以色列国防部长利伯曼就加沙地带局势表示，他愿给美国支持的加沙“和平委员会”一个机会，他并不反对由相关成员自行解除巴勒斯坦伊斯兰抵抗运动（哈马斯）的武装。利伯曼还表示，相关成员已经将2027年4月15日定为期限，此后以色列拥有“行动自由”。利伯曼强调，这并不意味着以色列会在4月16日就立即发动地面进攻等行动以解除哈马斯武装，但自4月15日之后，以色列“有权采取其认为合适的任何手段”。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0321147.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313551",
+   "publish_time": "2026-12-31 18:08:58",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【盘江股份：董事会同意以所持华创云信71573796股股份置换贵州清水江水电3.1%股权】盘江股份公告，公司第七届董事会第八次会议审议通过资产置换议案，同意以非公开协议转让方式将所持华创云信数字技术股份有限公司71573796股股份与贵州金融控股集团有限责任公司所持贵州清水江水电有限公司3.1%股权实施等值资产置换，并签署《资产置换协议》。置出标的华创云信71573796股股份价款为3.34亿元，置入标的贵州清水江水电3.1%股权价款为3.04亿元，差额部分3043.63万元由贵州金融控股集团有限责任公司向公司支付现金。会议同时同意公司2026年1-11月日常关联交易实际发生金额为32.49亿元，2027年度购销、服务类日常关联交易预计金额为52亿元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0900965.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313550",
+   "publish_time": "2026-12-31 18:08:55",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【*ST华幸：申请撤销因重整被实施的退市风险警示，继续被实施退市风险警示及其他风险警示】*ST华幸公告，公司于2026年12月31日收到廊坊中院送达的（2026）冀10破65号之三《民事裁定书》，裁定终结公司重整程序，公司股票因被法院裁定受理重整而触及的退市风险警示情形已消除，已向上交所申请撤销该退市风险警示。上交所将在收到申请后15个交易日内决定是否撤销，审核期间公司股票正常交易。因2025年末归属于上市公司股东的净资产为负值、近三年连续亏损且2025年度财务报告被出具包含与持续经营相关的重大不确定性段落的审计报告，公司股票继续被实施退市风险警示及其他风险警示。2026年前三季度归属于上市公司股东的净利润亏损75.05亿元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0900937.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313549",
+   "publish_time": "2026-12-31 18:07:33",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中研股份：调整投资项目及子公司对外投资等多项议案获董事会通过】中研股份公告称，公司第四届董事会第十七次临时会议审议通过多项议案：一是与张家港保税区管委会签署投资补充协议，将原年产1万吨PEEK高分子材料与2000吨PEEK原料一体化项目，变更为年产1万吨PEEK高分子材料及5000吨深加工产品项目，原2000吨PEEK原料产能调整至四平独立实施；二是同意全资子公司鼎研化工在四平投资建设精细化工产品项目并签署投资协议；三是拟使用4800.00万元超募资金永久补充流动资金，占超募资金总额13.93%。上述三项议案尚需提请股东会审议，公司拟于2027年1月20日召开2027年第一次临时股东会。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0899942.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313548",
+   "publish_time": "2026-12-31 18:07:23",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中研股份：全资子公司拟3.55亿元投建精细化工产品项目】中研股份公告称，为落实PEEK产业链一体化布局，实现上游关键原料自主可控，公司全资子公司吉林省鼎研化工有限公司拟在四平新型工业化经济开发区生态化工园区投资建设精细化工产品项目，并与当地管委会签署投资协议。项目计划总投资约3.55亿元，规划用地约14.39万平方米，建成后年产2000吨4,4’-二氟二苯甲酮（氟酮）等精细化工产品。本次投资已经公司董事会审议通过，尚需提交股东会审议，不涉及关联交易及重大资产重组。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0899812.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313547",
+   "publish_time": "2026-12-31 18:04:57",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【伊朗外长：已做好准备应对战争】伊朗外交部长阿拉格齐在此前遭美以袭击、有大量儿童遇害的米纳卜市小学前发表2027年新年讲话。他警告敌人不要发出威胁，称伊朗已做好准备应对战争。阿拉格齐说：“不要威胁我们，我们已做好比以往任何时候都更加充分的战争准备，并且意志坚定。”（新华社）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4691191.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313546",
+   "publish_time": "2026-12-31 18:03:54",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【西宁特钢：定增发行完成，天津建龙持股比例增至40.52%】西宁特钢公告，2025年度向特定对象发行A股股票已完成，发行对象为天津建龙钢铁实业有限公司，发行数量5.78亿股，新增股份于2026年12月30日办理完毕登记托管手续。本次发行前天津建龙持股比例29.96%，发行后增至40.52%，权益变动属于增持，触发要约收购义务，天津建龙已承诺所获股份3年内不转让，公司股东会非关联股东已批准其免于发出要约。青海省国有资产投资管理有限公司及其一致行动人持股比例由21.09%被动稀释至17.91%，青海西矿资产管理有限公司持股比例由12.55%被动稀释至10.66%。本次权益变动不会导致公司控股股东及实际控制人发生变化。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0896863.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313545",
+   "publish_time": "2026-12-31 18:03:38",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【ST科蓝：收到北京证监局行政处罚决定书】ST科蓝公告称，公司及王安京、周旭红、姜晓崑收到北京证监局《行政处罚决定书》。经查，公司2020年虚增营业收入1236.79万元、占当期营收1.19%，虚增利润总额1165.33万元、占当期利润总额20.08%，导致2020年年报及可转债募集说明书存在虚假记载；2022年虚减利润总额996.68万元、占当期利润总额73.67%，导致2022年年报存在虚假记载。北京证监局对公司责令改正、警告并处400万元罚款，对王安京、周旭红、姜晓崑分别警告并处200万元、150万元、120万元罚款。本次处罚不触及重大违法强制退市情形，公司经营正常。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4689901.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313544",
+   "publish_time": "2026-12-31 18:03:24",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【国家发展改革委：深化广州南沙与粤港澳全面合作】记者今天从国家发展改革委了解到，我国将高质量推进广州南沙建设发展，进一步深化广州南沙与粤港澳全面合作。要求到2030年，南沙与港澳科技合作更加深入，对外开放水平进一步提高，与港澳规则衔接、机制对接更加深入，要素跨境流动便捷高效，区域内港澳居民数量超1.3万人。到2035年，南沙在粤港澳大湾区建设中的改革创新和引领带动作用充分发挥，对全球资源要素的吸引力显著增强，成为粤港澳全面合作的重要平台。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0315684.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313543",
+   "publish_time": "2026-12-31 18:03:15",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【全国首单水务类机构间REITs扩募挂牌上市】12月30日，“富国资产-首创水务持有型不动产资产支持专项计划”扩募在上海证券交易所挂牌上市。作为全国首单水务类机构间REITs扩募项目，本次落地意味着首创环保水务资产证券化由单次盘活转入可持续运作，以扩募为纽带持续注入资产的机制正式建立。这既是落实国家盘活存量资产部署的具体行动，也为环保行业存量资产盘活提供了可借鉴样本。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8842343.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313542",
+   "publish_time": "2026-12-31 18:02:38",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【长江存储控股因发行上市申请文件中记载的财务资料已过有效期 需要补充提交】因财报更新，上交所长江存储控股股份有限公司首次公开发行股票并在科创板上市IPO审核状态变更为中止。长江存储控股股份有限公司因发行上市申请文件中记载的财务资料已过有效期，需要补充提交。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8841807.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313541",
+   "publish_time": "2026-12-31 18:02:10",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【东箭科技：董事长、总经理罗军辞职 推举马永涛代行董事长职责】东箭科技公告称，公司近日收到董事长、总经理罗军的书面辞职报告，罗军因个人职业安排调整申请辞去董事及董事长、总经理、战略与可持续发展委员会召集人、薪酬与考核委员会委员等职务，辞职后不再担任公司及子公司任何职务。罗军直接持有公司股份2201.65万股，占总股本比例约5.21%，将继续履行未完成的公开承诺。公司半数以上董事共同推举董事马永涛代行董事长职责，代行期限至新任董事长选举产生之日止，公司将尽快完成相关补选、聘任及变更登记工作。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0895164.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313540",
+   "publish_time": "2026-12-31 18:02:06",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【*ST仕净：延期披露差错更正财务信息 退市风险较高】*ST仕净公告称，公司原计划于前期会计差错更正公告披露后两个月内完成更正后财务报表及审计/鉴证意见披露，因正开展相关事项最终核查复核，预计不晚于2027年2月28日完成上述披露。截至2026年9月30日，公司归母净资产为-12.57亿元，营收1.24亿元，净亏损7.91亿元。公司预重整尚未招募到合格投资人，法院暂未受理重整申请，2026年年报披露后股票终止上市可能性较高。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8841213.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313539",
+   "publish_time": "2026-12-31 18:02:01",
+   "first_seen_at": "2026-12-31 19:00:38",
+   "text": "【中国石油集团天然气开发高级专家何骁接受审查调查】据中央纪委国家监委驻中国石油纪检监察组消息：中国石油集团天然气开发高级专家何骁涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国石油纪检监察组纪律审查和监察调查。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8841133.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313538",
+   "publish_time": "2026-12-31 18:01:21",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【民用无人驾驶航空器唯一产品识别码国家标准将实施】从国家标准委了解到，《民用无人驾驶航空器唯一产品识别码》强制性国家标准2027年1月1日起正式实施。该标准将民用无人驾驶航空器的唯一产品识别码设定为20位字符，并根据生产主体的不同，分两种情况规定了编码结构。对于制造商生产的无人机，识别码由4位制造商名称码、4位产品型号码和12位序列号三部分组成。对于个人组装或拼装的无人机，识别码由4位固定个人标识码“DY00”和16位由产品信息系统自动生成的序列号组成。同时，标准明确规定，在我国境内生产、销售、使用的民用无人驾驶航空器，均须在民用无人驾驶航空器产品信息系统上进行登记备案。标准从产品外包装和机体表面两个维度，对唯一产品识别码的标识提出了具体要求。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0313764.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313537",
+   "publish_time": "2026-12-31 18:01:13",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "印度Sensex指数初步收盘上涨0.7%，报82155.24点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8840399.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313536",
+   "publish_time": "2026-12-31 18:01:03",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "印度Nifty指数初步收盘上涨0.7%，报25,260.40点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0894127.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313535",
+   "publish_time": "2026-12-31 18:00:50",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "新加坡总理：就业市场出现走软迹象。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8840063.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313534",
+   "publish_time": "2026-12-31 18:00:36",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "新加坡总理，网络风险不应阻碍人工智能的应用。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0893693.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313533",
+   "publish_time": "2026-12-31 18:00:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "新加坡总理黄循财表示，新加坡正致力于加强关键基础设施的防御。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0893476.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313532",
+   "publish_time": "2026-12-31 17:59:51",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "希腊10月份零售额同比增长8.4%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4686490.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313531",
+   "publish_time": "2026-12-31 17:58:42",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【华创云信：贵州金控拟受让盘江股份所持3.28%股份】华创云信公告，公司股东贵州金控与其一致行动人盘江股份签署《资产置换协议》，盘江股份将其持有的公司全部无限售流通股71573796股（占公司总股本的3.28%）与贵州金控持有的清水江公司3.1%股权进行置换，差额以现金补足，转让总价款为3.34亿元。本次资产置换交易系股东及其一致行动人之间股份的内部转让，不涉及向市场减持，未触及要约收购，不会导致该股东及其一致行动人的合计持股数量和比例发生变化。交易尚需经国资监管部门批准或备案，并需经上海证券交易所合规性确认。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4685976.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313530",
+   "publish_time": "2026-12-31 17:58:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【广钢气体：累计回购股份比例达总股本1.04%】广钢气体公告称，公司回购股份方案实施期限为2026年11月10日至2027年11月9日，拟回购金额2.00亿元-4.00亿元，回购股份用于员工持股计划或股权激励。截至2026年12月31日，公司累计回购股份1376.33万股，占总股本比例1.04%，累计回购金额3.01亿元，实际回购价格区间为19.77元/股-24.64元/股。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4685790.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313529",
+   "publish_time": "2026-12-31 17:58:10",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【上海国际能源交易中心发布关于暂免收取交割手续费等相关费用的通知】上海国际能源交易中心：经研究决定，自2027年1月1日起，能源中心暂免收取各期货品种（除集运指数（欧线）期货外）交割手续费（含期货转现货和标准仓单转让等通过能源中心结算并按交割标准收取手续费的业务），能源中心认定的高频交易者除外。  能源中心可以根据市场情况进行调整。  特此通知。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0892404.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313528",
+   "publish_time": "2026-12-31 17:56:30",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【五矿发展：重大资产重组事项被上交所中止审核】五矿发展公告称，公司拟通过资产置换、发行股份及支付现金方式购买五矿矿业控股有限公司100%股权、鲁中矿业有限公司100%股权，并募集配套资金。因本次交易申请文件中记载的财务资料已过有效期，需补充提交相关资料，上交所对本次交易中止审核。本次中止审核不构成实质性影响，公司正推进加期审计、评估及申请文件更新工作，完成后将申请恢复审核。本次交易尚需上交所审核通过及证监会同意注册，能否实施存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4684630.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313527",
+   "publish_time": "2026-12-31 17:56:18",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【华晨宝马汽车有限公司、宝马（中国）汽车贸易有限公司召回部分国产及进口汽车】日前，华晨宝马汽车有限公司、宝马（中国）汽车贸易有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。一、召回编号S2026M0157V：自2027年6月30日起，召回2011年1月19日至2017年4月14日期间生产的部分国产3系、5系、X1汽车，共计499555辆。二、召回编号S2026M0158V：自2027年6月30日起，召回2011年8月17日至2019年5月15日期间生产的部分进口3系、4系、5系、X1、X3、X4、X5、X6、Z4汽车，共计188397辆。本次召回范围内的车辆，由于400W电动冷却液泵连接器的材质及设计问题，长期使用后，连接器壳体可能脆化开裂，导致密封性下降，造成水汽渗入电动冷却液泵内部，引发电气短路。极端情况下，无法排除局部过热的可能，增加车辆起火风险，存在安全隐患。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0891107.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313526",
+   "publish_time": "2026-12-31 17:55:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【天创股份：拟变更部分回购股份用途 推员工持股计划】天创股份公告称，公司第六届董事会第五次会议审议通过多项议案：一是将回购专用账户内302.31万股股份用途，由“用于维护公司价值及股东权益并按规定出售”变更为“用于实施员工持股计划”；二是审议通过2026年第三期员工持股计划草案、管理办法及提请股东会授权董事会办理相关事项的议案，关联董事李林回避表决，前述员工持股计划相关议案尚需提交股东会审议；三是同意于2027年1月18日召开2027年第一次临时股东会。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8836463.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313525",
+   "publish_time": "2026-12-31 17:54:51",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【深交所本周共 对5宗违规行为进行纪律处分 】  2026年12月25日至12月30日，深交所对5宗违规行为进行纪律处分，涉及信息披露及规范运作违规；对5宗违规行为发出监管函，涉及信息披露及规范运作违规。本周发出其他函件10份。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8836167.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313524",
+   "publish_time": "2026-12-31 17:53:56",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【申通集团年揽收量首超300亿件】12月31日，申通快递披露，申通集团年业务量（揽收口径）首次突破300亿件。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4682702.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313523",
+   "publish_time": "2026-12-31 17:53:50",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【深交所本周共对122起证券异常交易行为采取了自律监管措施】深交所本周共对122起证券异常交易行为采取了自律监管措施，涉及盘中拉抬打压、虚假申报等异常交易情形；共上报证监会1起涉嫌违法违规案件线索。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0308710.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313522",
+   "publish_time": "2026-12-31 17:53:47",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【三家商业航天公司IPO恢复问询】12月31日，据上海证券交易所官网，中科宇航、微纳星空、蓝箭航天的IPO状态发生变更，均显示为“已问询”，同时还更新了招股说明书。 此前，有媒体报道称，这三家商业航天公司IPO状态在9月30日变更为“中止（财报更新）”，原因是“发行上市申请文件中记载的财务资料已过有效期，需要补充提交”。（第一财经）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0889308.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313521",
+   "publish_time": "2026-12-31 17:53:26",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【路德科技：拟1.30亿元收购三家控股子公司少数股东股权】路德科技公告称，公司拟以1.30亿元收购控股子公司亳州路德、永乐路德、宿迁路德的少数股东聚力杭实所持有的三家子公司对应股权，分别为亳州路德24.14%股权、永乐路德38.14%股权、宿迁路德42.86%股权。本次收购完成后，公司将分别持有亳州路德79.31%、永乐路德78.97%、宿迁路德100%的股权，合并报表范围未发生变化。本次交易已经公司董事会审议通过，无需提交股东会审议，不构成关联交易及重大资产重组，交易尚未完成，最终能否实施存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0308406.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313520",
+   "publish_time": "2026-12-31 17:51:39",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【宇树科技：2026年第二次临时股东会审议通过多项议案】宇树科技公告称，公司2026年第二次临时股东会于2026年12月31日召开，出席会议股东所持表决权占公司表决权总数的67.7623%。会议审议通过修订《公司章程》、制定修订董事会议事规则等7项内部治理制度、续聘会计师事务所等全部议案，其中修订《公司章程》为特别决议事项，续聘会计师事务所事项已对中小投资者单独计票。本次会议由德恒上海律师事务所见证，决议合法有效。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4680861.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313519",
+   "publish_time": "2026-12-31 17:51:24",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【福特汽车（中国）有限公司、长安福特汽车有限公司召回部分进口和国产汽车】日前，福特汽车（中国）有限公司、长安福特汽车有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8833385.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313518",
+   "publish_time": "2026-12-31 17:50:49",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【梅赛德斯-奔驰（中国）汽车销售有限公司召回部分进口S级汽车】日前，梅赛德斯-奔驰（中国）汽车销售有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。召回编号S2026M0167V：自2027年2月24日起，召回生产日期在2022年3月24日至2024年11月28日期间的部分进口S级汽车，共计84331辆。本次召回范围内的部分车辆，左前轮或右前轮的制动软管可能不满足耐久性要求而产生裂纹，导致相应制动回路的制动液泄漏，影响制动性能，存在安全隐患。梅赛德斯-奔驰（中国）汽车销售有限公司将通过授权经销商为召回范围内的车辆免费更换改进后的前轮制动软管，以消除安全隐患。本次召回属于2025年3月28日发布的《梅赛德斯-奔驰（中国）汽车销售有限公司召回部分进口S级汽车》召回活动的扩大召回。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8832799.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313517",
+   "publish_time": "2026-12-31 17:50:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【斯巴鲁汽车（中国）有限公司召回部分进口混合动力汽车】日前，斯巴鲁汽车（中国）有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。召回编号S2026M0160V：自2027年1月26日起，召回2020年6月17日至2021年11月29日期间生产的部分进口森林人、XV混合动力汽车，共计463辆；召回2020年6月17日至2026年12月15日期间在售后维修时更换过发动机皮带张紧器的部分进口森林人、XV混合动力汽车，共计169辆。本次召回范围内的部分车辆，由于特定批次的混合动力汽车发动机皮带张紧器设计考虑不充分，造成张紧器强度不足。发动机启动时，张紧器可能无法承受发动机皮带施加的载荷而发生破损，如果继续使用车辆，可能造成皮带脱落，进而导致水泵停止工作。极端情况下，发动机可能熄火，增加车辆发生碰撞的风险，存在安全隐患。斯巴鲁汽车（中国）有限公司将为召回范围内的车辆免费更换改善后的发动机皮带张紧器，以消除安全隐患。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0886108.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313516",
+   "publish_time": "2026-12-31 17:50:02",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【确成股份：拟回购注销股份并减少注册资本】确成股份公告称，公司拟回购注销2025年限制性股票激励计划中1名离职激励对象已获授但尚未解除限售的8000股限制性股票；同时拟将回购专用账户中200万股回购股份用途由用于员工持股计划或股权激励变更为减少注册资本并注销。本次股份注销完成后，公司总股本将由41518.4405万股变更为41317.6405万股，注册资本将由41518.4405万元变更为41317.6405万元。公司债权人自接到通知之日起30日内、未接到通知者自公告披露之日起45日内，有权凭有效债权证明文件要求公司清偿债务或提供相应担保。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0885761.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313515",
+   "publish_time": "2026-12-31 17:49:45",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【深交所2027年四大重点工作出炉：全力维护市场平稳运行 提升服务科技创新能级】深交所发布2027新年致辞。2027年，深交所将坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党中央、国务院决策部署，在证监会党委坚强领导和驻证监会纪检监察组监督指导下，一体推进防风险、强监管、促高质量发展，以奋发有为的姿态迎接党的二十一大胜利召开。一是全力维护市场平稳运行。加强风险识别研判，强化逆周期调节。深入实施新一轮上市公司治理专项行动，引导上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具。健全完善吸引中长期资金入市的多元产品体系，壮大市场稳定力量。二是全面提升服务科技创新能级。构建更加适配科技创新规律的直接融资服务体系，用足用好深化创业板改革政策，全面落实再融资、并购重组改革举措。进一步发挥债券、REITs等多元融资工具作用，积极支持国家重大工程项目和“六张网”建设。三是依法从严加强全链条监管。严把市场准入关，强化分类施策与过程管理。推动上市公司规范治理，健全财务造假综合惩防机制。完善交易监管，严厉打击各类违规交易行为。积极推进科技监管建设，强化数智赋能。四是持续涵养风清气正政治生态。深入学习贯彻习近平党建思想和党的二十届五中全会精神，纵深推进全面从严治党，扎实推进中央巡视和审计整改常态化长效化，以正确政绩观引领干部员工干事创业、担当作为。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8831594.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313514",
+   "publish_time": "2026-12-31 17:48:37",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【中国外汇交易中心发布关于调整CFETS人民币汇率指数、BIS货币篮子人民币汇率指数货币篮子权重的公告】为进一步增强人民币汇率指数货币篮子代表性，中国外汇交易中心（以下简称交易中心）根据《CFETS人民币汇率指数货币篮子调整规则》（中汇交公告〔2016〕81号），调整CFETS人民币汇率指数及BIS货币篮子人民币汇率指数的货币篮子权重。新版指数自2027年1月1日起生效。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0303789.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313513",
+   "publish_time": "2026-12-31 17:47:50",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【翱捷科技：累计回购公司股份190.41万股，支付1.42亿元】翱捷科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币4亿元（含）且不超过人民币8亿元（含），回购价格不超过129.18元/股（含），回购股份用于员工持股计划或股权激励。截至2026年12月31日，公司累计通过上海证券交易所交易系统以集中竞价交易方式回购公司股份190.41万股，占公司总股本的比例为0.4552%，回购成交的最高价为82.07元/股，最低价为68元/股，累计已支付的总金额为人民币1.42亿元（不含印花税、交易佣金等交易费用）。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4677073.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313512",
+   "publish_time": "2026-12-31 17:47:36",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【傲农生物：控股股东一致行动人泉州国贸增持公司股份，合计持股比例增至16.20%】傲农生物公告，公司收到泉州国贸集团有限公司出具的《增持进展告知函》，泉州国贸于2026年12月30日和2026年12月31日通过上海证券交易所交易系统以集中竞价方式合计增持公司股份744.68万股，增持金额为人民币1589.96万元，增持资金来源为自有资金。上述增持系履行公司于2026年12月30日披露的增持计划。本次权益变动后，泉州国贸及其一致行动人合计持有公司股份由4.36亿股增加至4.43亿股，占公司总股本的比例由15.93%增加至16.20%，触及16%整数刻度。本次权益变动不会导致公司控股股东及无实际控制人状态发生变化。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0883598.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313511",
+   "publish_time": "2026-12-31 17:46:55",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【ST中路：股票被实施其他风险警示及可能被实施退市风险警示事项进展】ST中路公告，公司2025年度财务报告内部控制被审计机构中兴华所出具否定意见，股票自2026年4月29日起被实施其他风险警示；前期因资金占用问题，股票于2026年12月8日起被叠加实施其他风险警示。若公司下一个年度财务报告内部控制仍被出具无法表示意见或者否定意见的审计报告，公司股票将会被实施退市风险警示。进展方面，公司前期被控股股东、实际控制人及其关联方占用1473.92万元资金，已就其中798万元向上海市浦东新区人民法院提起诉讼，因法院已裁定受理控股股东的破产清算申请，该院于2026年11月10日裁定驳回公司起诉，公司应直接向破产管理人申报债权，公司就798万元已向管理人提交债权申报材料，但债权申报能否通过审核存在重大不确定性；公司子公司上海中路实业有限公司已委托律师事务所向上海市浦东新区人民法院提交起诉材料，请求判令被告陈荣以人民币2亿元回购其所持有的上海路路由信息技术有限公司10%股权，目前该案处于一审审理阶段。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0302448.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313510",
+   "publish_time": "2026-12-31 17:46:45",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "英国国债延续跌势，10年期国债收益率上涨10个基点至5.17%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4676275.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313509",
+   "publish_time": "2026-12-31 17:46:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "广期所：经研究决定，自2027年1月1日起，我所实施如下手续费减免措施。一、免收全部期货品种以下手续费：（一）交割手续费；（二）标准仓单期转现手续费；（三）标准仓单转让货款收付手续费。二、全部期货、期权品种套期保值交易手续费减半优惠，按照交易手续费标准直接收取。三、交易所认定的高频交易者除外。特此通知。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313508",
+   "publish_time": "2026-12-31 17:44:52",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【电科数字：股票交易异常波动 无应披露未披露重大事项】电科数字公告称，公司股票于2026年12月29日、12月30日、12月31日连续3个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动情形。经自查并向控股股东及实控人发函征询，截至2026年12月31日，公司及控股股东、实控人均不存在应披露而未披露的重大事项或处于筹划阶段的重大事项，董监高及控股股东、实控人在异动期间未买卖公司股票。公司目前生产经营正常，主营业务未发生重大变化。2026年前三季度公司营收78.95亿元，同比增长4.39%；归母净利润1.24亿元，同比下降51.53%，敬请投资者注意投资风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4674613.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313507",
+   "publish_time": "2026-12-31 17:44:08",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【广立微：截至11月30日累计回购股份49.98万股】广立微公告称，公司2026年11月19日审议通过新一期股份回购方案，拟使用自有资金以集中竞价方式回购股份，回购资金总额不低于5000万元且不超过1亿元，回购价格不超过80元/股，所回购股份拟用于股权激励或员工持股计划。截至2026年11月30日，公司已累计回购股份49.98万股，占公司总股本的0.2495%，最高成交价62.99元/股，最低成交价55.19元/股，成交总金额3003.72万元（不含交易费用）。后续公司将结合市场情况及资金安排，在回购期限内继续择机推进回购。公司近期接受19家机构调研，介绍了AI与EDA产品融合等业务进展。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8826698.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313506",
+   "publish_time": "2026-12-31 17:41:23",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "习近平：在全国政协新年茶话会上的讲话。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8823583.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313505",
+   "publish_time": "2026-12-31 17:40:04",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【南向资金今日净买入117.94亿港元】港股通（沪）方面，盈富基金、农业银行分别获净买入12.44亿港元、6.85亿港元；MINIMAX-W净卖出额居首，金额为3072.51万港元；港股通（深）方面，工商银行、建设银行分别获净买入16.63亿港元、10.35亿港元；腾讯控股净卖出额居首，金额为2.41亿港元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0875993.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313504",
+   "publish_time": "2026-12-31 17:40:03",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【ST信通：股票被继续实施其他风险警示 披露进展】ST信通公告称，因仍存在触及上交所股票上市规则相关其他风险警示情形，公司股票自2026年4月28日起继续被实施其他风险警示，将每月披露一次相关事项进展。德润公司案、华地恒基案于2026年4月被合肥市中院恢复执行，涉案本金合计2.83亿元，公司已就两案恢复执行事项申请执行异议。截至公告披露日，公司生产经营正常。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0875988.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313503",
+   "publish_time": "2026-12-31 17:39:53",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【凌钢股份：控股股东及部分董监高首次增持公司股份】凌钢股份公告称，公司控股股东凌钢集团及部分董事、高管于2026年12月31日通过集中竞价方式首次增持公司股份。其中凌钢集团增持271.30万股，占总股本0.09%，增持金额312.51万元；凌钢集团计划12个月内增持金额不低于1500万元、不高于3000万元。总经理张立新、董事会秘书张海龙合计增持23.11万股，占总股本0.0081%，增持金额26.48万元；含董事长张鹏在内的9名董监高计划6个月内合计增持金额不低于270万元、不高于450万元。本次增持不会导致公司控股股东及实控人发生变化，增持计划实施存在无法达到预期的风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0875839.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313502",
+   "publish_time": "2026-12-31 17:39:09",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【工商银行：韩松高级业务总监任职资格获核准】工商银行公告称，国家金融监督管理总局已核准韩松担任本行高级业务总监的任职资格，韩松担任本行高级业务总监的任职已生效。本行董事会曾于2026年12月18日批准聘任韩松为本行高级业务总监。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8821223.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313501",
+   "publish_time": "2026-12-31 17:38:47",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【丰林集团：取得最高7200万元股票回购专项贷款承诺】丰林集团公告称，公司此前审议通过以集中竞价交易方式回购股份的议案，近日取得中信银行南宁分行出具的股票回购专项贷款承诺函，贷款额度最高不超过7200万元，且不超过公司公告回购股票所需金额的90%，贷款期限3年，用途仅限于公司回购股票，承诺函有效期自出具之日起1年。具体贷款事项以双方正式签订的股票回购贷款合同为准，本次取得承诺函不代表公司对回购金额的承诺，具体回购以实施结果为准。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4668092.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313500",
+   "publish_time": "2026-12-31 17:38:40",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【永臻股份：储能项目完成设备安装调试并网运行，总投资约13.1亿元】永臻股份公告，公司此前披露下属公司永臻电力（包头）有限公司作为投资主体100%投资建设30万千瓦/180万千瓦时电网侧独立储能示范项目，项目总投资金额约为13.1亿元。近日，该项目已完成设备安装及调试工作，成功实现并网运行。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8820786.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {
+    "newenergy": [
+     "储能"
+    ]
+   }
+  },
+  {
+   "id": "5313499",
+   "publish_time": "2026-12-31 17:38:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【标普500ETF华夏：二级市场价格大幅溢价 提示投资风险】标普500ETF华夏公告称，基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月31日，基金二级市场收盘价为1.924元，当日基金份额参考净值为1.7797元。若2027年1月4日溢价幅度未有效回落，基金有权申请盘中临时停牌、延长停牌时间及连续停牌等措施警示风险。目前基金运作正常，无应披露而未披露的重大信息。提醒投资者密切关注溢价风险，审慎投资。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4667631.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313498",
+   "publish_time": "2026-12-31 17:37:30",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【俄称扎波罗热核电站班车遭乌袭击 已致6人受伤】俄方控制的扎波罗热核电站12月31日通报称，当地时间30日傍晚，该核电站一辆班车遭乌军无人机袭击，造成6名员工受伤，其中1人重伤；同日，核电站一天内第二次外部供电短暂中断，未影响安全。通报称，袭击发生时，白班人员下班后正乘班车回家。核电站方面坚决谴责袭击，称这是最近一周内又一次针对载有平民班车的袭击，对每天保障核电站安全运行人员的袭击令人深感愤慨，没有任何理由可以辩解。此外通报还称，30日外部供电中断原因是外部电网失压。核电站按常规切换至备用柴油发电机，运行三小时后，目前外部供电由“铁合金-1”架空线路保障。未记录到机组安全运行限值和条件违反，核电站工作人员正持续监控电站安全运行参数。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8819613.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313497",
+   "publish_time": "2026-12-31 17:37:10",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【首都在线：全资子公司拟9675万元采购算力服务器】首都在线公告称，公司全资子公司甘肃首云智算科技有限公司近日与深圳市四通科技控股有限公司签署采购合同，向其采购一批应用于AI推理赛道的算力服务器，合同金额9675万元，资金来源为自有或自筹资金，预计2026年12月31日前交付。本次交易在公司董事会此前授予的3.9亿元算力资产采购授权额度内，无需另行提交董事会、股东会审议，不构成关联交易及重大资产重组。本次采购旨在强化算力资源储备，若顺利实施将为公司相关业务提供基础资源支撑，同时存在估值、合同履约、盈利能力波动等风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8819246.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313496",
+   "publish_time": "2026-12-31 17:35:54",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "乌克兰总统泽连斯基：自2027年起，医务人员将分两阶段加薪：2月1日起，面向一线地区和第聂伯罗地区的医务人员；4月1日起，面向全国。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313495",
+   "publish_time": "2026-12-31 17:34:50",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【奥普特：2026年前三季度营收4.82亿元 同比增46.24%】奥普特公告称，保荐机构兴业证券于2026年12月17日对公司进行现场检查。经核查，公司治理、内控、信息披露合规，资产及人员、机构、业务、财务独立，无关联方违规占用资金情形；募集资金存放使用合规，2026年12月审议通过闲置募集资金现金管理、部分募投项目变更实施主体及地点、募集资金置换自筹资金等议案；持续督导期内无新增对外担保、重大对外投资，除董监高薪酬外无其他关联交易。2026年前三季度公司营业收入4.82亿元，同比增长46.24%；归母净利润6115.82万元，同比增长66.88%，经营状况良好。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0870795.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313494",
+   "publish_time": "2026-12-31 17:33:51",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【华立股份：累计回购股份比例达1% 耗资2994.74万元】华立股份公告称，公司拟以5000万元-10000万元回购股份用于员工持股计划或股权激励，回购价格不超过19.43元/股，回购期限为2026年11月24日至2027年11月23日。截至2026年12月31日，公司累计回购股份269.06万股，占总股本比例为1.00%，回购成交总金额为2994.74万元，回购价格区间为10.890元/股-11.437元/股。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4663194.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313493",
+   "publish_time": "2026-12-31 17:32:55",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "上期能源：经研究决定，自2027年1月1日起，各品种的套期保值交易手续费实施减半优惠，能源中心认定的高频交易者除外。能源中心可以根据市场情况进行调整。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0288291.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313492",
+   "publish_time": "2026-12-31 17:32:48",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【东方证券：拟注销6154.65万股回购股份并减资】东方证券公告称，公司股东会审议通过变更A股回购股份用途并注销的议案，将已回购的6154.65万股A股股份用途由“维护公司价值及股东权益”变更为注销并减少注册资本。注销完成后，公司股份总数将由107.85亿股变更为107.24亿股，注册资本相应减少6154.65万元。公司现通知债权人，债权人可于2027年1月1日至2月14日凭有效债权凭证要求公司清偿债务或提供相应担保，逾期未申报不影响债权有效性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0868796.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313491",
+   "publish_time": "2026-12-31 17:32:15",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "英国1月1日电力价格结算价为139.95英镑/兆瓦时。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0868204.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313490",
+   "publish_time": "2026-12-31 17:31:46",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "伊朗外长阿拉格齐表示，如果美国愿意且认真对待，结束战争的道路是存在的。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8813836.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313489",
+   "publish_time": "2026-12-31 17:31:37",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "伊朗外长表示，伊朗比以往任何时候都更做好了战争准备。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8813661.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313488",
+   "publish_time": "2026-12-31 17:31:20",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【亿纬锂能：预计2026年净利润同比增长46%—56%】亿纬锂能公告，预计2026年公司净利润为60.37亿元—64.50亿元，同比增长46%—56%。2026年年度业绩与上年同期相比实现正向增长，主要原因是：1、公司坚持致力于产品迭代、服务升级与流程优化，把握市场增长机遇，驱动公司业务持续增长，预计报告期内销售收入超过1,000亿元。2、公司坚持技术前瞻引领，多元业务矩阵和全球制造网络成型，新产能持续释放，新产品持续达成交付，筑牢规模增长底座及夯实盈利能力。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8813312.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313487",
+   "publish_time": "2026-12-31 17:30:31",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【华银电力：完成定增募资5.27亿元 新增股份1.25亿股】华银电力公告称，公司向特定对象发行A股股票完成验资，截至2026年12月25日，本次实际发行股票12524.94万股，发行价4.21元/股，募集资金总额5.27亿元，扣除发行费用后募集资金净额5.23亿元，其中计入股本1.25亿元、计入资本公积3.97亿元。本次发行后公司注册资本及股本均变更为21.56亿元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0285876.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313486",
+   "publish_time": "2026-12-31 17:30:20",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【安迪苏：中化股份间接收购公司74.81%股份】安迪苏公告称，中化集团全资子公司中化股份通过非公开协议转让方式，取得中国化工集团直接持有的蓝星集团67.3195%股权、中蓝石化持有的蓝星集团18.4172%股权，以及中国化工集团持有的中国昊华100%股权，从而间接收购安迪苏合计23.04亿股股份，占公司总股本的74.81%。本次收购属同一实控人下的股份转让，未导致公司实控人变化，符合免于要约增持股份的情形。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0285648.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313485",
+   "publish_time": "2026-12-31 17:29:49",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【对冲基金创近年最差业绩 下半年行情反转拖累走势】随着近年驱动金融市场的AI交易行情退潮，对冲基金或将迎来自2022年科技股大跌以来表现最差的一年。研究机构PivotalPath数据显示，受2026年下半年AI相关股票剧烈抛售拖累，今年前11个月基金经理平均收益率仅为4.7%。在此之前，对冲基金已经连续三年实现正收益，过去两年更是双双取得两位数回报。这一收益表现凸显出对冲基金对AI板块行情的依赖程度已经很高。PivotalPath称，基金经理收益与AI股票指数的相关性目前创下历史新高。 行情在短短数月内发生剧烈反转。数据显示，今年上半年原本是对冲基金自2009年以来表现最好的半年，基金平均收益率达到7.2%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4659281.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313484",
+   "publish_time": "2026-12-31 17:29:04",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【财政部发布2026年1-11月全国国有及国有控股企业经济运行情况】\n1-11月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.3%，利润总额同比增长1.4%。 \n一、营业总收入。1-11月，国有企业营业总收入739672.5亿元，同比下降3.3%。 \n二、利润总额。1-11月，国有企业利润总额38346.0亿元，同比增长1.4%。\n 三、应交税费。1-11月，国有企业应交税费55609.8亿元，同比增长4.3%。\n四、资产负债率。11月末，国有企业资产负债率65.5%，同比上升0.4个百分点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4658747.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313482",
+   "publish_time": "2026-12-31 17:26:50",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【上期所发布关于套期保值交易手续费优惠的通知】上期所： 经研究决定，自2027年1月1日起各品种的套期保值交易手续费实施减半优惠，交易所认定的高频交易者除外。 交易所可以根据市场情况进行调整。 特此通知。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0994771.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313481",
+   "publish_time": "2026-12-31 17:25:29",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【龙旗科技：12月31日回购4.23万股普通股】龙旗科技公告称，公司于2026年12月31日在香港联交所回购42300股普通股，每股回购价区间为17.38港元至17.95港元，付出总金额752641港元，所回购股份拟持作库存股份。本次回购后，公司已发行股份（不含库存股）为4949.14万股，库存股份为276.77万股，已发行股份总数为5225.91万股。公司回购授权于2026年5月8日通过，可回购股份上限为522.591万股，截至目前累计回购276.77万股，占授权日已发行股份（不含库存股）的5.30%，本次回购后相关新股发行及库存股出售暂止期至2027年1月30日。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8939672.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313480",
+   "publish_time": "2026-12-31 17:24:30",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【广东省住房城乡建设厅召开全省住房保障重点工作调度视频会议】12月29日，广东省住房城乡建设厅召开全省住房保障重点工作调度视频会议。会议要求，各地要围绕住房保障领域重点任务，科学统筹谋划，持续抓好推进落实，不断提升住房保障工作质效。一要按时保质完成2026年年度任务，加快推进各项任务工作进展，同时要科学谋划2027年年度计划，做好项目前期准备工作。二要做好住房保障项目资金支付和使用工作，确保资金及时准确下达，同时要做好中央财政补助资金绩效评价工作。三要加强配租型保障性住房运营管理，进一步加快配租型保障性住房房源分配。四要加力实施城市危旧房改造，动态更新改造底数，加快消除城市危旧房各类安全风险隐患。五要加快推进在建棚改项目建设工作，持续完善棚改项目基础设施建设，推动回迁安置工作提速提质。六要持续化解住房保障领域信访事项，切实维护群众住房保障合法权益。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4785868.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313479",
+   "publish_time": "2026-12-31 17:24:19",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬】开云集团首席执行官卢卡·德·梅奥周三公开致歉。他此前在古驰员工会上称，高消费奢侈品顾客被“像奶牛一样榨取”，承认企业一直把最忠实的客户视作理所当然。 视频中，德·梅奥把每年消费高达10万欧元（折合超10.6万美元）的高端奢侈品消费者称作“疯子”。 德·梅奥随后发布视频声明，表示本月早些时候在古驰员工内部会议上的发言“过火了”，“部分言论，尤其是针对客户和团队的表述是错误的，我在此道歉，深表歉意。” 伯恩斯坦投资研究公司全球奢侈品分析师卢卡·索尔卡评价，这些发言是“自毁式言论”，对这样的措辞感到意外。 索尔卡表示：“我认为古驰和开云会遭遇相当强烈的负面反噬。诋毁自家客户从来都不是明智之举。”",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0411710.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313478",
+   "publish_time": "2026-12-31 17:24:16",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【容百科技：控股子公司拟引入建信投资增资3亿元】容百科技公告称，公司控股子公司仙桃容百锂电材料有限公司拟引入建信金融资产投资有限公司作为战略投资者，建信投资拟以现金增资3.00亿元，增资款专项用于偿还银行贷款。仙桃容百现有股东均放弃本次增资的优先认购权，增资完成后，公司对仙桃容百的合计间接持股比例预计由84.0189%降至72.4418%，仙桃容百仍纳入公司合并报表范围。本次交易不会对公司财务状况、经营成果和持续经营能力构成重大不利影响。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8938423.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313477",
+   "publish_time": "2026-12-31 17:23:28",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【《北京证券交易所公司债券存续期业务指南第4号——业务办理》发布施行】为了便利市场参与主体办理公司债券存续期管理日常业务，提高存续期管理业务办理质效，北交所制定了《北京证券交易所公司债券存续期业务指南第4号——业务办理》，现予以发布，自发布之日起施行。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8937647.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313476",
+   "publish_time": "2026-12-31 17:23:00",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【奥瑞德：全资子公司拟公开挂牌出售房产及土地资产】奥瑞德公告称，公司全资子公司哈尔滨奥瑞德光电技术有限公司拟将名下位于哈尔滨市宾县宾西经济开发区海滨路的4宗土地使用权及地上房屋建筑物公开挂牌出售，首次挂牌价格为3.64亿元，最终交易对方和交易价格将根据产权交易所交易规则市场化确定。本次交易已经公司第十届董事会第四十一次会议审议通过，不构成重大资产重组，交易能否达成及最终成交价格均存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8937201.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313475",
+   "publish_time": "2026-12-31 17:22:43",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【法国驾照申请系统遭入侵 相关服务暂停】当地时间12月31日，法国内政部长努内兹表示，法国国家证件管理局负责处理驾驶执照申请的信息系统遭到入侵，相关服务已于30日晚间暂停。努内兹表示，此次入侵未造成数据外泄。为开展必要的安全核查，有关部门已采取预防性措施，暂停相关服务。目前，法国国家证件管理局官网显示系统正在维护，所有涉及驾驶执照的线上业务均暂时无法办理。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0990846.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313474",
+   "publish_time": "2026-12-31 17:22:24",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【中船科技：子公司拟6.21亿元出售锡林郭勒公司100%股权】中船科技公告称，公司全资子公司中船风电此前在产权交易所公开挂牌转让锡林郭勒公司100%股权及相关债权，其中锡林郭勒公司100%股权挂牌价格为6.21亿元。近日该标的已征集到符合受让条件的意向受让方深能北控，交易价格为6.21亿元。中船风电将与受让方签署产权交易合同并办理后续交易手续，交易完成后公司将及时履行信息披露义务。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4783787.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313473",
+   "publish_time": "2026-12-31 17:21:45",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【2026年A股收官，银行板块估值抬升】2026年A股市场正式收官，银行板块指数年内上涨14%。近五年银行板块累计上涨70%，国有大行指数累计上涨169%。农行表现突出，近5年A股、H股分别上涨250%、289%，居国有行第一。从市盈率来看，A股银行市盈率前三名为农业银行、中国银行、建设银行。（金融一线）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0989758.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313472",
+   "publish_time": "2026-12-31 17:21:10",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "新加坡海峡时报指数收盘下跌0.2%，报4846.56点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0408468.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313471",
+   "publish_time": "2026-12-31 17:20:46",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "泡泡玛特于12月31日以1870万港元回购13万股股票。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8934925.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313470",
+   "publish_time": "2026-12-31 17:20:38",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【上海黄金交易所：关于新增MKS PAMP SA为上海黄金交易所境外可提供标准金锭企业的公告】上海黄金交易所发布关于新增MKS PAMP SA为上海黄金交易所境外可提供标准金锭企业的公告 。各会员单位：依据《上海黄金交易所可提供标准金锭企业及其品级资格注册认定准则（海外试行版）》，经上海黄金交易所审核，新增MKS PAMP SA为上海黄金交易所境外可提供标准金锭企业，该企业生产的标准金锭符合本所标准，可以上市交易交割。特此公告。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4782009.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313469",
+   "publish_time": "2026-12-31 17:20:01",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【盟科药业：持股5%以上股东及其一致行动人持股增至8%】盟科药业公告称，公司持股5%以上股东南京海鲸药业股份有限公司于2026年12月24日至2026年12月31日期间，通过集中竞价交易方式增持公司股份507.4036万股，占公司总股本的0.77%，资金来源为自有资金。本次增持前，海鲸药业及其一致行动人上海仁度生物科技股份有限公司合计持股比例为7.23%；截至2026年12月31日，二者合计持股比例升至8.00%，本次权益变动触及1%刻度。本次权益变动未触及要约收购，不会导致公司控股股东、实控人发生变化。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0988218.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313468",
+   "publish_time": "2026-12-31 17:18:51",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "赞比亚11月贸易逆差为0.08亿美元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4780816.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313467",
+   "publish_time": "2026-12-31 17:18:42",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【今年前11个月上海口岸进出口货值突破13万亿元，占全国比重超26%】2026年12月31日，澎湃新闻记者从上海海关获悉，今年前11个月，上海口岸进出口货值突破13万亿元，同比增长26.7%，占全国比重提升至26.1%，开放枢纽的压舱石作用持续凸显。同期，上海港实现集装箱吞吐量5263.2万标箱，同比增长4.1%，其中外贸集装箱吞吐量占比近六成，全年集装箱吞吐量有望再创新高，继续稳居全球最大集装箱码头。（澎湃新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0406785.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313466",
+   "publish_time": "2026-12-31 17:18:38",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【鲸鱼App运营方被限高】天眼查App显示，该公司由武汉康顺集团有限公司持股51%，该股东及实控人肖国斌均已被限制高消费。历史信息显示，该公司曾因偷税被国家税务总局厦门市税务局第一稽查局罚款6万余元，曾因通过登记的住所或者经营场所无法联系，被厦门市市场监督管理局列入经营异常名录。此外，该公司还存在历史被执行人信息，执行标的800万元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0987383.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313465",
+   "publish_time": "2026-12-31 17:18:14",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【昭衍新药：子公司拟3000万元参投生物医药产业基金】昭衍新药公告称，公司全资子公司北京昭衍管理科技有限公司拟以自有资金3000万元，作为有限合伙人参与投资苏州中生未来股权投资基金合伙企业（有限合伙）。该基金目标募集规模10亿元，已备案规模7亿元，主要投资生物医药产业链相关领域，基金管理人为易方达私募基金管理有限公司。本次投资不构成关联交易及重大资产重组，无需提交股东会审议。目前昭衍管理尚未签署合伙协议，本次投资尚处筹备阶段，存在不确定性。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4780381.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313464",
+   "publish_time": "2026-12-31 17:18:11",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【华海清科：截至2026年12月31日累计回购股份21.35万股】华海清科公告称，公司拟以自有资金和超募资金回购股份用于员工持股计划或股权激励，回购金额5000万元-1亿元，回购价格不超过335.00元/股，回购期限为2026年11月20日至2027年11月19日。截至2026年12月31日，公司累计回购股份213547股，占总股本的0.0416%，回购价格区间为180.48元/股-216.00元/股，累计支付金额4258.99万元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0406413.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313463",
+   "publish_time": "2026-12-31 17:17:02",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【沙特主导联军称拦截一枚胡塞武装射向利雅得的导弹】当地时间31日，沙特阿拉伯主导的多国联军发言人图尔基·马利基表示，沙特防空部队拦截并摧毁了一枚由也门胡塞武装向利雅得地区发射的弹道导弹。也门胡塞武装方面对此暂无回应。（央视新闻）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0986311.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313462",
+   "publish_time": "2026-12-31 17:16:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【天力锂能：拟新增场外衍生品套期保值业务】天力锂能公告称，公司拟在原有境内场内商品期货套期保值基础上，新增场外衍生品套期保值工具，共用保证金和权利金及最高合约价值额度。公司及子公司套期保值业务占用的保证金和权利金上限合计不超过1亿元，任一交易日持有的最高合约价值合计不超过2亿元，额度可循环滚动使用。授权使用期限自董事会审议通过之日起至2027年11月26日止。同时公司修订套期保值业务管理制度并更名。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0985814.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313461",
+   "publish_time": "2026-12-31 17:16:19",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【OPPO将于2027年1月1日对部分机型降价，最高降至600元】12月31日，记者从OPPO方面获悉，2027年1月1日起，OPPO将推出新年购机优惠活动，覆盖Find X10系列、Reno17系列等部分机型，最高降价600元。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0405128.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313460",
+   "publish_time": "2026-12-31 17:15:56",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【2026年杭州二手房成交8.8万套左右 专家：明年市场仍在筑底过程中】杭州贝壳研究院院长上官剑说：“按照现在的趋势，今年杭州二手房成交量在8.8万套左右。这个数字意味着：价格还在底部当中，2027年还在筑底过程中。”据杭州贝壳研究院统计，杭州刚需板块占据今年二手房成交前三位置，包括临安城区、良渚、临平新城。2026年的关键词是“以价换量”，“临安城区现在网签价格都在1万元/平方米以内，明确处于以价换量的过程中”。（杭州网）",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4778760.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313459",
+   "publish_time": "2026-12-31 17:15:51",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【美元走强 伊朗相关报道引发避险需求】美元兑欧元和英镑汇率一度升至近两年来最高水平。市场对中东新一轮冲突的担忧推高了油价。欧元/美元一度下跌0.4%至1.0555，创2025年3月以来最低水平；英镑兑美元下跌0.3%至1.2661，同样创下2025年3月以来最低。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0985411.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313458",
+   "publish_time": "2026-12-31 17:13:49",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【LVMH与爱马仕家族继承人就股份纠纷达成和解】12月31日消息，法国奢侈品巨头路威酩轩集团（LVMH）发表声明称，经调解，已与爱马仕家族第五代继承人尼古拉·皮埃什（Nicolas Puech）达成和解，按双方均可接受的公平条款解决彼此间的全部法律纠纷，但未披露具体和解条款。受消息影响，LVMH股价在巴黎早盘小幅低开，爱马仕股价变化不大。皮埃什去年在巴黎民事法院起诉LVMH，试图追讨约600万股爱马仕股票（起诉时估值约140亿欧元）的价值，并指责其已故前财富管理人埃里克·弗雷蒙德（Eric Freymond）在未经其知情的情况下将股份出售给LVMH创始人伯纳德·阿尔诺。该案系十多年前阿尔诺试图收购爱马仕控制权风波的延续，2014年阿尔诺开始减持其23%的爱马仕持股，皮埃什随后退出爱马仕监事会。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8929866.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313457",
+   "publish_time": "2026-12-31 17:13:22",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【集创北方科创板IPO获受理】12月31日，上交所官网显示，北京集创北方科技股份有限公司科创板IPO申请获受理，保荐机构为中信建投证券。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4776588.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313456",
+   "publish_time": "2026-12-31 17:12:59",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "布伦特原油突破89美元/桶，日内涨5.57%。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8929057.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313455",
+   "publish_time": "2026-12-31 17:12:40",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【同创普润科创板IPO审核状态变更为已问询】12月31日，上交所官网显示，上海同创普润新材料股份有限公司科创板IPO最新审核状态为“已问询”。该公司IPO申请于2026年6月30日获受理，保荐机构为国泰海通证券。",
+   "url": "https://finance.sina.com.cn/7x24/",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313454",
+   "publish_time": "2026-12-31 17:12:37",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【中图半导体科创板IPO审核状态变更为已问询】12月31日，上交所官网显示，广东中图半导体科技股份有限公司科创板IPO最新审核状态为“已问询”。该公司IPO申请于2025年12月31日获受理，保荐机构为国泰海通证券。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8928797.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313453",
+   "publish_time": "2026-12-31 17:12:33",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【思朗科技科创板IPO因财报更新中止审核】12月31日，上交所官网显示，上海思朗科技股份有限公司科创板IPO因财务报告更新中止审核。该公司IPO申请于2026年7月7日获受理，保荐机构为国泰海通证券。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0982602.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313452",
+   "publish_time": "2026-12-31 17:12:30",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【伊莱特主板IPO审核状态变更为已问询】12月31日，上交所官网显示，伊莱特能源装备股份有限公司沪市主板IPO最新审核状态为“已问询”。该公司IPO申请于2026年6月28日获受理，保荐机构为中泰证券。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzize4775859.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  },
+  {
+   "id": "5313451",
+   "publish_time": "2026-12-31 17:12:27",
+   "first_seen_at": "2026-12-31 18:03:13",
+   "text": "【中导光电科创板IPO审核状态变更为已问询】12月31日，上交所官网显示，中导光电设备股份有限公司科创板IPO最新审核状态为“已问询”。该公司IPO申请于2026年6月28日获受理，保荐机构为国联民生证券承销保荐。",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0401898.d.html",
+   "source": "新浪7x24",
+   "capture_mode": "live_archive",
+   "matched_themes": {}
+  }
+ ]
+}

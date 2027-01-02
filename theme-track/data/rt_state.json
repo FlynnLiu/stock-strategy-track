@@ -1,0 +1,6600 @@
+{
+ "current_official": {
+  "signal_id": "2026-12-31_close",
+  "ts": "2026-12-31 15:00:00",
+  "slot_label": "15:00收盘",
+  "is_official": true,
+  "mode_label": "定时信号 15:00收盘",
+  "eval_date": "2026-12-31",
+  "action": "重仓入场",
+  "action_meta": {
+   "bg": "#fff1f0",
+   "color": "#c81e1e",
+   "border": "#fca5a5",
+   "short_color": "#b91c1c",
+   "rule": "弹性核心2 + 趋势中军2 + 扩散后排2（共6只），每只目标买入 100 万",
+   "desc": "L1 甜点位强共振、中军承接扎实且开盘未透支、无临近落地风险 → 高把握右侧主仓介入"
+  },
+  "theme_id": "data_ai",
+  "theme_name": "数据要素与词元经济（AI语料/数据基建）",
+  "theme_short_name": "数据要素 / 词元",
+  "stage": "L1启动确认",
+  "grade": "甜点位（预期差+资金共振）",
+  "A": 74.04,
+  "B": 68.82,
+  "C": 77.82,
+  "sweet_score": 64.6,
+  "total_score": 73.8,
+  "is_sweet": true,
+  "picks": {
+   "core": [
+    {
+     "code": "600602",
+     "name": "云赛智联",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "purity": 88,
+     "close": 15.22,
+     "chg_pct": 6.21,
+     "ret5_pct": 5.62,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 1.88,
+     "turnover_pct": 3.46,
+     "float_mcap_yi": 163.51,
+     "amount_yi": 5.61,
+     "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+     "pick_score": 87.934
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "purity": 88,
+     "close": 14.72,
+     "chg_pct": 9.93,
+     "ret5_pct": 4.4,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.15,
+     "turnover_pct": 9.77,
+     "float_mcap_yi": 128.51,
+     "amount_yi": 12.28,
+     "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+     "pick_score": 87.08
+    }
+   ],
+   "mid": [
+    {
+     "code": "002230",
+     "name": "科大讯飞",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "purity": 80,
+     "close": 36.99,
+     "chg_pct": 5.32,
+     "ret5_pct": 0.87,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.65,
+     "turnover_pct": 2.31,
+     "float_mcap_yi": 840.94,
+     "amount_yi": 19.25,
+     "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+     "pick_score": 83.287
+    },
+    {
+     "code": "600570",
+     "name": "恒生电子",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "purity": 78,
+     "close": 26.34,
+     "chg_pct": 5.61,
+     "ret5_pct": 7.95,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.04,
+     "turnover_pct": 3.03,
+     "float_mcap_yi": 499.57,
+     "amount_yi": 15.04,
+     "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+     "pick_score": 82.235
+    }
+   ],
+   "follow": [
+    {
+     "code": "603888",
+     "name": "新华网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "purity": 76,
+     "close": 16.68,
+     "chg_pct": 3.99,
+     "ret5_pct": 2.84,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.12,
+     "turnover_pct": 1.87,
+     "float_mcap_yi": 123.8,
+     "amount_yi": 2.3,
+     "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+     "pick_score": 81.44
+    },
+    {
+     "code": "603000",
+     "name": "人民网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "purity": 78,
+     "close": 16.88,
+     "chg_pct": 5.76,
+     "ret5_pct": 5.83,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.19,
+     "turnover_pct": 3.19,
+     "float_mcap_yi": 186.64,
+     "amount_yi": 5.91,
+     "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+     "pick_score": 78.757
+    }
+   ]
+  },
+  "six_codes": [
+   "600602",
+   "300229",
+   "002230",
+   "600570",
+   "603888",
+   "603000"
+  ],
+  "plan": {
+   "targets": [
+    {
+     "code": "600602",
+     "name": "云赛智联",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    },
+    {
+     "code": "002230",
+     "name": "科大讯飞",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    },
+    {
+     "code": "600570",
+     "name": "恒生电子",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    },
+    {
+     "code": "603888",
+     "name": "新华网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    },
+    {
+     "code": "603000",
+     "name": "人民网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万"
+    }
+   ],
+   "sell_all": false,
+   "summary": "弹性核心2 + 趋势中军2 + 扩散后排2（6只）各买 100 万，合计目标 600 万",
+   "sell_holdings_count": 0
+  },
+  "reasons": [
+   "L1甜点位强共振（A74/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制"
+  ],
+  "risks": [],
+  "held_exit_alerts": [],
+  "theme_board": [
+   {
+    "theme_id": "data_ai",
+    "short_name": "数据要素 / 词元",
+    "name": "数据要素与词元经济（AI语料/数据基建）",
+    "action": "重仓入场",
+    "reason": "L1甜点位强共振（A74/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制",
+    "A": 74.04,
+    "B": 68.82,
+    "C": 77.82,
+    "sweet_score": 64.6,
+    "total_score": 73.8,
+    "stage": "L1启动确认",
+    "grade": "甜点位（预期差+资金共振）",
+    "is_sweet": true,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 15.22,
+       "chg_pct": 6.21,
+       "ret5_pct": 5.62,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.88,
+       "turnover_pct": 3.46,
+       "float_mcap_yi": 163.51,
+       "amount_yi": 5.61,
+       "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+       "pick_score": 87.934
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 14.72,
+       "chg_pct": 9.93,
+       "ret5_pct": 4.4,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.15,
+       "turnover_pct": 9.77,
+       "float_mcap_yi": 128.51,
+       "amount_yi": 12.28,
+       "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+       "pick_score": 87.08
+      }
+     ],
+     "mid": [
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 36.99,
+       "chg_pct": 5.32,
+       "ret5_pct": 0.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.65,
+       "turnover_pct": 2.31,
+       "float_mcap_yi": 840.94,
+       "amount_yi": 19.25,
+       "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+       "pick_score": 83.287
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 78,
+       "close": 26.34,
+       "chg_pct": 5.61,
+       "ret5_pct": 7.95,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.04,
+       "turnover_pct": 3.03,
+       "float_mcap_yi": 499.57,
+       "amount_yi": 15.04,
+       "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+       "pick_score": 82.235
+      }
+     ],
+     "follow": [
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 76,
+       "close": 16.68,
+       "chg_pct": 3.99,
+       "ret5_pct": 2.84,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.12,
+       "turnover_pct": 1.87,
+       "float_mcap_yi": 123.8,
+       "amount_yi": 2.3,
+       "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+       "pick_score": 81.44
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 16.88,
+       "chg_pct": 5.76,
+       "ret5_pct": 5.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.19,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 186.64,
+       "amount_yi": 5.91,
+       "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+       "pick_score": 78.757
+      }
+     ]
+    },
+    "six_codes": [
+     "600602",
+     "300229",
+     "002230",
+     "600570",
+     "603888",
+     "603000"
+    ],
+    "stock_board_names": {
+     "core": "云赛智联、拓尔思",
+     "mid": "科大讯飞、恒生电子",
+     "follow": "新华网、人民网"
+    },
+    "is_main": true,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "copper",
+    "short_name": "铜 / 关税抢运",
+    "name": "铜 · 精炼铜关税与虹吸抢运",
+    "action": "轻仓试错",
+    "reason": "起爆第 0 天资金强度先行（B70/C78/C4中军=85，本轮超额仅 +8.3%），A83亦强，属起爆初期共振 → 轻仓试错卡位",
+    "A": 82.74,
+    "B": 69.79,
+    "C": 77.99,
+    "sweet_score": 68.0,
+    "total_score": 77.2,
+    "stage": "L1启动确认",
+    "grade": "初步确认（仍需次日承接验证）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [
+     "距落地交易日（2027-01-04）仅 1 个交易日：事件生效在周末/元旦假期内，A股节后首日才集中定价，谨防高开后兑现。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 13.14,
+       "chg_pct": 7.35,
+       "ret5_pct": 6.22,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.33,
+       "turnover_pct": 4.35,
+       "float_mcap_yi": 263.28,
+       "amount_yi": 11.31,
+       "reason": "铜采选冶炼核心企业，铜价弹性高，12月31日涨7.35%、量比5.0",
+       "pick_score": 89.554
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 13.72,
+       "chg_pct": 8.72,
+       "ret5_pct": 8.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.63,
+       "turnover_pct": 5.18,
+       "float_mcap_yi": 86.15,
+       "amount_yi": 4.36,
+       "reason": "拥有海外铜矿与铁矿资源，小市值弹性（流通市值86亿），12月31日涨8.72%",
+       "pick_score": 83.468
+      }
+     ],
+     "mid": [
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 27.05,
+       "chg_pct": 8.9,
+       "ret5_pct": 7.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.56,
+       "turnover_pct": 2.39,
+       "float_mcap_yi": 5574.14,
+       "amount_yi": 130.1,
+       "reason": "全球铜金矿业龙头，12月31日成交约71.9亿居首、涨8.90%，机构中军核心锚",
+       "pick_score": 88.742
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 31.28,
+       "chg_pct": 9.56,
+       "ret5_pct": 8.24,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.49,
+       "turnover_pct": 4.12,
+       "float_mcap_yi": 649.14,
+       "amount_yi": 26.2,
+       "reason": "国内铜业龙头（矿山+冶炼），12月31日涨9.56%、量比5.46",
+       "pick_score": 88.532
+      }
+     ],
+     "follow": [
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 88,
+       "close": 4.59,
+       "chg_pct": 7.75,
+       "ret5_pct": 5.28,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.23,
+       "turnover_pct": 3.26,
+       "float_mcap_yi": 511.46,
+       "amount_yi": 16.38,
+       "reason": "铜冶炼+米拉多铜矿权益，铜价弹性扩散，12月31日涨7.75%",
+       "pick_score": 85.543
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 8.22,
+       "chg_pct": 8.73,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.53,
+       "turnover_pct": 5.64,
+       "float_mcap_yi": 254.05,
+       "amount_yi": 14.09,
+       "reason": "铜钴镍资源开发，12月31日涨8.73%、量比4.07",
+       "pick_score": 79.771
+      }
+     ]
+    },
+    "six_codes": [
+     "000878",
+     "000923",
+     "601899",
+     "600362",
+     "000630",
+     "600711"
+    ],
+    "stock_board_names": {
+     "core": "云南铜业、河钢资源",
+     "mid": "紫金矿业、江西铜业",
+     "follow": "铜陵有色、盛屯矿业"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "agri",
+    "short_name": "农业 / 厄尔尼诺",
+    "name": "厄尔尼诺 · 农业种植与农资链",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A75强催化驱动、B80预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.92,
+    "B": 79.8,
+    "C": 59.24,
+    "sweet_score": 61.0,
+    "total_score": 70.9,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.06,
+       "chg_pct": 0.75,
+       "ret5_pct": 3.47,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.12,
+       "turnover_pct": 0.91,
+       "float_mcap_yi": 118.28,
+       "amount_yi": 1.07,
+       "reason": "种业龙头，抗逆与转基因需求方向（万联/中金研报提及）",
+       "pick_score": 87.629
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.95,
+       "chg_pct": 1.24,
+       "ret5_pct": 2.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.57,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 78.76,
+       "amount_yi": 1.25,
+       "reason": "玉米种业龙头，低库存与抗逆品种逻辑直接，12月28日曾涨4.18%",
+       "pick_score": 87.209
+      }
+     ],
+     "mid": [
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 8.26,
+       "chg_pct": 0.61,
+       "ret5_pct": 2.23,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 113.82,
+       "amount_yi": 0.78,
+       "reason": "稻麦种植一体化中军，种植收益与粮价传导直接",
+       "pick_score": 89.249
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 55.05,
+       "chg_pct": 1.36,
+       "ret5_pct": 3.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.04,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 222.46,
+       "amount_yi": 1.54,
+       "reason": "农药龙头，草甘膦/菊酯景气与机构容量兼具（新浪11/24报道提及）",
+       "pick_score": 87.932
+      }
+     ],
+     "follow": [
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 5.14,
+       "chg_pct": 1.38,
+       "ret5_pct": -0.58,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.76,
+       "float_mcap_yi": 31.56,
+       "amount_yi": 0.24,
+       "reason": "种业核心标的（官方简称已由丰乐种业变更为国投丰乐，非ST）",
+       "pick_score": 83.42
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 15.05,
+       "chg_pct": 1.42,
+       "ret5_pct": 1.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.27,
+       "turnover_pct": 2.46,
+       "float_mcap_yi": 68.28,
+       "amount_yi": 1.67,
+       "reason": "糖业与硫铁矿双主业（糖价弹性+化肥原料），非ST替代标的",
+       "pick_score": 82.42
+      }
+     ]
+    },
+    "six_codes": [
+     "000998",
+     "002041",
+     "601952",
+     "600486",
+     "000713",
+     "000833"
+    ],
+    "stock_board_names": {
+     "core": "隆平高科、登海种业",
+     "mid": "苏垦农发、扬农化工",
+     "follow": "国投丰乐、粤桂股份"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "newenergy",
+    "short_name": "锂电 / 两新补贴",
+    "name": "新能源“两新”补贴与锂电反内卷",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A76强催化驱动、B71预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 75.76,
+    "B": 70.74,
+    "C": 59.11,
+    "sweet_score": 57.6,
+    "total_score": 68.4,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 25.34,
+       "chg_pct": -1.09,
+       "ret5_pct": 6.07,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.34,
+       "turnover_pct": 5.38,
+       "float_mcap_yi": 382.4,
+       "amount_yi": 20.38,
+       "reason": "电解液与六氟龙头，报告点名中游核心，12月31日微跌1.09%",
+       "pick_score": 89.449
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 42.01,
+       "chg_pct": 0.99,
+       "ret5_pct": 1.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.3,
+       "turnover_pct": 1.62,
+       "float_mcap_yi": 355.33,
+       "amount_yi": 5.76,
+       "reason": "磷酸铁锂正极龙头（券商报告点名产能利用率受益），12月31日涨0.99%未透支",
+       "pick_score": 87.758
+      }
+     ],
+     "mid": [
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 214.77,
+       "chg_pct": -0.5,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.4,
+       "turnover_pct": 1.01,
+       "float_mcap_yi": 9150.53,
+       "amount_yi": 91.75,
+       "reason": "全球动力电池绝对龙头，券商测算月装车52.44GWh受益排产提升；当前市值9150亿的中军锚",
+       "pick_score": 94.818
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 78.59,
+       "chg_pct": 0.85,
+       "ret5_pct": 5.86,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.17,
+       "turnover_pct": 0.97,
+       "float_mcap_yi": 2740.49,
+       "amount_yi": 26.66,
+       "reason": "新能源整车龙头，10万元以下海鸥/元UP等主力车型直接对应新购补贴，12月31日涨0.85%",
+       "pick_score": 92.798
+      }
+     ],
+     "follow": [
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 43.38,
+       "chg_pct": 0.21,
+       "ret5_pct": 3.71,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.13,
+       "turnover_pct": 3.95,
+       "float_mcap_yi": 355.47,
+       "amount_yi": 13.94,
+       "reason": "锂电隔膜龙头，产能治理预期受益，12月31日涨0.21%",
+       "pick_score": 85.986
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 21.76,
+       "chg_pct": 3.03,
+       "ret5_pct": 0.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.36,
+       "float_mcap_yi": 377.9,
+       "amount_yi": 5.09,
+       "reason": "动力电池二线头部，12月31日涨3.03%",
+       "pick_score": 84.42
+      }
+     ]
+    },
+    "six_codes": [
+     "002709",
+     "301358",
+     "300750",
+     "002594",
+     "002812",
+     "002074"
+    ],
+    "stock_board_names": {
+     "core": "天赐材料、湖南裕能",
+     "mid": "宁德时代、比亚迪",
+     "follow": "恩捷股份、国轩高科"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "optical",
+    "short_name": "光模块 / CPO",
+    "name": "光模块与CPO（海外映射敏感样本）",
+    "action": "清仓离场",
+    "reason": "进入退出/兑现区：逻辑/趋势证伪：跌破MA20且缩量跑输基准（另1条）",
+    "A": 61.18,
+    "B": 86.0,
+    "C": 40.31,
+    "sweet_score": 48.6,
+    "total_score": 61.3,
+    "stage": "证伪退潮",
+    "grade": "退出/回避",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [
+     "falsified"
+    ],
+    "warnings": [
+     "已知日历临近：CES 2027 国际消费电子展（展期1月6~9日，媒体日1月4~5日） 对应A股落地日 2027-01-06（还有 3 个交易日）。展前博弈属已知日历交易，须严格在落地日前了结，不与趋势埋伏混同。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 153.7,
+       "chg_pct": -1.1,
+       "ret5_pct": -5.01,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.64,
+       "turnover_pct": 3.85,
+       "float_mcap_yi": 1928.51,
+       "amount_yi": 74.1,
+       "reason": "800G/1.6T高速光模块龙头，海外算力链弹性核心",
+       "pick_score": 80.889
+      },
+      {
+       "code": "688498",
+       "name": "源杰科技",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 85,
+       "close": 700.06,
+       "chg_pct": 1.21,
+       "ret5_pct": -2.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.39,
+       "turnover_pct": 4.21,
+       "float_mcap_yi": 861.44,
+       "amount_yi": 36.24,
+       "reason": "高速光芯片国产替代标的，11/24光通信冲高回落样本股之一",
+       "pick_score": 79.604
+      }
+     ],
+     "mid": [
+      {
+       "code": "002281",
+       "name": "光迅科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 90.53,
+       "chg_pct": 1.49,
+       "ret5_pct": -0.14,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.22,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 723.36,
+       "amount_yi": 22.85,
+       "reason": "国内光模块/光器件全产业链龙头",
+       "pick_score": 87.706
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 364.79,
+       "chg_pct": -0.94,
+       "ret5_pct": -3.39,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.03,
+       "turnover_pct": 2.35,
+       "float_mcap_yi": 4028.32,
+       "amount_yi": 94.06,
+       "reason": "全球光模块龙头（“光模块一哥”，流通市值超4000亿），中军风向标",
+       "pick_score": 85.567
+      }
+     ],
+     "follow": [
+      {
+       "code": "000988",
+       "name": "华工科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 59.58,
+       "chg_pct": 1.86,
+       "ret5_pct": -2.39,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.5,
+       "turnover_pct": 1.93,
+       "float_mcap_yi": 595.91,
+       "amount_yi": 11.41,
+       "reason": "光模块与激光装备双线标的",
+       "pick_score": 78.61
+      },
+      {
+       "code": "300548",
+       "name": "长芯博创",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 98.44,
+       "chg_pct": -0.36,
+       "ret5_pct": -3.8,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.72,
+       "turnover_pct": 3.64,
+       "float_mcap_yi": 290.01,
+       "amount_yi": 10.54,
+       "reason": "光模块与无源器件扩散标的",
+       "pick_score": 76.578
+      }
+     ]
+    },
+    "six_codes": [
+     "300502",
+     "688498",
+     "002281",
+     "300308",
+     "000988",
+     "300548"
+    ],
+    "stock_board_names": {
+     "core": "新易盛、源杰科技",
+     "mid": "光迅科技、中际旭创",
+     "follow": "华工科技、长芯博创"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "ascend",
+    "short_name": "华为昇腾",
+    "name": "华为昇腾与国产算力生态",
+    "action": "保持观察",
+    "reason": "L2趋势跟踪（A73/B71/C70，本轮超额+19.2%）：已持有可跟踪，新开仓不追高",
+    "A": 73.25,
+    "B": 71.12,
+    "C": 70.4,
+    "sweet_score": 62.2,
+    "total_score": 71.6,
+    "stage": "L2趋势跟踪",
+    "grade": "趋势进行中（不追高，等分歧回踩）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "000034",
+       "name": "神州数码",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 22.36,
+       "chg_pct": 5.17,
+       "ret5_pct": 0.45,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.42,
+       "turnover_pct": 7.06,
+       "float_mcap_yi": 189.87,
+       "amount_yi": 13.28,
+       "reason": "神州鲲泰服务器与昇腾生态重要分销/整机伙伴，12月31日涨5.17%",
+       "pick_score": 84.315
+      },
+      {
+       "code": "002261",
+       "name": "拓维信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 23.57,
+       "chg_pct": 5.7,
+       "ret5_pct": -0.59,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.85,
+       "turnover_pct": 10.46,
+       "float_mcap_yi": 270.14,
+       "amount_yi": 28.05,
+       "reason": "华为昇腾/鲲鹏软硬一体核心伙伴，12月31日涨5.70%、量比1.44",
+       "pick_score": 83.351
+      }
+     ],
+     "mid": [
+      {
+       "code": "688629",
+       "name": "华丰科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 115.21,
+       "chg_pct": -0.69,
+       "ret5_pct": 7.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.44,
+       "turnover_pct": 5.5,
+       "float_mcap_yi": 539.48,
+       "amount_yi": 29.3,
+       "reason": "昇腾高速连接器/线模组核心受益标的（本轮机构趋势龙头，11/27~12/16 +43%）",
+       "pick_score": 91.706
+      },
+      {
+       "code": "688041",
+       "name": "海光信息",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 82,
+       "close": 192.2,
+       "chg_pct": 0.87,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.71,
+       "turnover_pct": 0.96,
+       "float_mcap_yi": 4466.38,
+       "amount_yi": 42.28,
+       "reason": "国产CPU/DCU龙头（4466亿流通市值），国产替代大方向中军，与昇腾同向共振",
+       "pick_score": 86.816
+      }
+     ],
+     "follow": [
+      {
+       "code": "300339",
+       "name": "润和软件",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 34.34,
+       "chg_pct": 5.27,
+       "ret5_pct": -0.17,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.67,
+       "turnover_pct": 5.53,
+       "float_mcap_yi": 267.06,
+       "amount_yi": 14.66,
+       "reason": "昇腾与鸿蒙软件生态核心标的，12月31日涨5.27%",
+       "pick_score": 80.83
+      },
+      {
+       "code": "301236",
+       "name": "软通动力",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 82,
+       "close": 32.85,
+       "chg_pct": 3.3,
+       "ret5_pct": -2.38,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.66,
+       "turnover_pct": 2.38,
+       "float_mcap_yi": 285.12,
+       "amount_yi": 6.76,
+       "reason": "昇腾/鸿蒙生态软件与计算产品服务商，12月31日涨3.30%",
+       "pick_score": 79.82
+      }
+     ]
+    },
+    "six_codes": [
+     "000034",
+     "002261",
+     "688629",
+     "688041",
+     "300339",
+     "301236"
+    ],
+    "stock_board_names": {
+     "core": "神州数码、拓维信息",
+     "mid": "华丰科技、海光信息",
+     "follow": "润和软件、软通动力"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "cro_bd",
+    "short_name": "医药BD / AI4S",
+    "name": "创新药BD与AI4S医药上游",
+    "action": "保持观察",
+    "reason": "禁新开/观望条件生效（三轴未共振（继续观察）），不入场",
+    "A": 65.42,
+    "B": 66.47,
+    "C": 64.52,
+    "sweet_score": 55.3,
+    "total_score": 65.4,
+    "stage": "观察未达标",
+    "grade": "三轴未共振（继续观察）",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "688222",
+       "name": "成都先导",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 95,
+       "close": 34.71,
+       "chg_pct": 5.66,
+       "ret5_pct": -0.06,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.76,
+       "turnover_pct": 3.81,
+       "float_mcap_yi": 139.25,
+       "amount_yi": 5.22,
+       "reason": "与辉瑞合作直接当事方（DEL+TPD平台），12月31日涨5.66%（12/23公告首日反应需单独回看）",
+       "pick_score": 88.134
+      },
+      {
+       "code": "688105",
+       "name": "诺唯赞",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 22.0,
+       "chg_pct": 11.96,
+       "ret5_pct": 7.06,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.1,
+       "turnover_pct": 2.48,
+       "float_mcap_yi": 113.74,
+       "amount_yi": 2.74,
+       "reason": "生命科学上游分子试剂龙头，AI4S与研发上游需求传导，12月31日涨11.96%、量比2.33领涨扩散",
+       "pick_score": 82.942
+      }
+     ],
+     "mid": [
+      {
+       "code": "603259",
+       "name": "药明康德",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 82,
+       "close": 162.49,
+       "chg_pct": 3.03,
+       "ret5_pct": 3.59,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.18,
+       "turnover_pct": 1.12,
+       "float_mcap_yi": 4018.83,
+       "amount_yi": 44.44,
+       "reason": "全球一体化CXO绝对中军（流通市值超4000亿），12月31日涨3.03%",
+       "pick_score": 86.11
+      },
+      {
+       "code": "300759",
+       "name": "康龙化成",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 49.89,
+       "chg_pct": 3.36,
+       "ret5_pct": 2.8,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.91,
+       "float_mcap_yi": 708.45,
+       "amount_yi": 13.34,
+       "reason": "一体化CRO/CDMO中军，12月31日涨3.36%",
+       "pick_score": 84.368
+      }
+     ],
+     "follow": [
+      {
+       "code": "301080",
+       "name": "百普赛斯",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 96.61,
+       "chg_pct": 7.63,
+       "ret5_pct": 4.73,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.03,
+       "turnover_pct": 10.61,
+       "float_mcap_yi": 122.54,
+       "amount_yi": 12.71,
+       "reason": "重组蛋白试剂标的，12月31日涨7.63%（同时属波段追踪底池，可交叉对照）",
+       "pick_score": 81.529
+      },
+      {
+       "code": "688131",
+       "name": "皓元医药",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 105.97,
+       "chg_pct": 5.02,
+       "ret5_pct": -0.78,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.95,
+       "turnover_pct": 3.05,
+       "float_mcap_yi": 225.96,
+       "amount_yi": 6.8,
+       "reason": "分子砌块与试剂供应商，12月31日涨5.02%",
+       "pick_score": 80.22
+      }
+     ]
+    },
+    "six_codes": [
+     "688222",
+     "688105",
+     "603259",
+     "300759",
+     "301080",
+     "688131"
+    ],
+    "stock_board_names": {
+     "core": "成都先导、诺唯赞",
+     "mid": "药明康德、康龙化成",
+     "follow": "百普赛斯、皓元医药"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "cyber_pqc",
+    "short_name": "网安 / 抗量子",
+    "name": "网络安全与抗量子密码（PQC）",
+    "action": "保持观察",
+    "reason": "L1阶段但强度/承接/位置未达轻仓线（右侧强确认·追高性价比一般，A65/B40/C89，C4=93），保持观察",
+    "A": 64.7,
+    "B": 40.04,
+    "C": 89.11,
+    "sweet_score": 50.2,
+    "total_score": 65.8,
+    "stage": "L1启动确认",
+    "grade": "右侧强确认·追高性价比一般",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [
+     "情绪梯队较高：最高 3 连板，涨停 9 只（炸板率 10.0%），次日重点看分歧承接而非竞价追高。",
+     "盘面强但业绩传导偏弱（transmission 53）：上涨更多由预期/情绪驱动，需防财报或标准节点证伪。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "688489",
+       "name": "三未信安",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 95,
+       "close": 73.68,
+       "chg_pct": 16.05,
+       "ret5_pct": 29.67,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 3.95,
+       "turnover_pct": 13.75,
+       "float_mcap_yi": 123.99,
+       "amount_yi": 15.8,
+       "reason": "商用密码产品纯度最高之一，此前公告PQC产品收入百万元级，12月31日盘中创新高",
+       "pick_score": 71.33
+      },
+      {
+       "code": "688023",
+       "name": "安恒信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 82,
+       "close": 72.6,
+       "chg_pct": 19.04,
+       "ret5_pct": 28.5,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 4.38,
+       "turnover_pct": 17.95,
+       "float_mcap_yi": 74.03,
+       "amount_yi": 12.47,
+       "reason": "数据安全与AI安全核心厂商，12月31日涨19.04%",
+       "pick_score": 64.7
+      }
+     ],
+     "mid": [
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 33.04,
+       "chg_pct": 5.9,
+       "ret5_pct": 21.69,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.71,
+       "turnover_pct": 19.01,
+       "float_mcap_yi": 279.22,
+       "amount_yi": 52.23,
+       "reason": "中电科旗下密码国家队，市值与产业地位兼具的中军（公司提示PQC尚未产生业务收入）",
+       "pick_score": 76.238
+      },
+      {
+       "code": "300454",
+       "name": "深信服",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 205.99,
+       "chg_pct": 15.66,
+       "ret5_pct": 31.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.13,
+       "turnover_pct": 10.62,
+       "float_mcap_yi": 593.25,
+       "amount_yi": 59.53,
+       "reason": "企业安全与云计算龙头，机构容量大，12月31日放量涨15.66%（中军强确认锚）",
+       "pick_score": 67.5
+      }
+     ],
+     "follow": [
+      {
+       "code": "300579",
+       "name": "数字认证",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 34.3,
+       "chg_pct": 11.44,
+       "ret5_pct": 21.63,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.43,
+       "turnover_pct": 13.79,
+       "float_mcap_yi": 90.14,
+       "amount_yi": 12.09,
+       "reason": "电子认证、密码应用与安全服务，12月31日涨11.44%",
+       "pick_score": 60.432
+      },
+      {
+       "code": "300369",
+       "name": "绿盟科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 19.75,
+       "chg_pct": 13.9,
+       "ret5_pct": 30.88,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.63,
+       "turnover_pct": 18.7,
+       "float_mcap_yi": 161.78,
+       "amount_yi": 28.84,
+       "reason": "网络安全与AI安全服务商，三季报营收增长、减亏（中信建投周报提及）",
+       "pick_score": 60.0
+      }
+     ]
+    },
+    "six_codes": [
+     "688489",
+     "688023",
+     "002268",
+     "300454",
+     "300579",
+     "300369"
+    ],
+    "stock_board_names": {
+     "core": "三未信安、安恒信息",
+     "mid": "电科网安、深信服",
+     "follow": "数字认证、绿盟科技"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "airshow",
+    "short_name": "军工 / 航展日历",
+    "name": "航空军工（珠海航展日历兑现样本）",
+    "action": "保持观察",
+    "reason": "禁新开/观望条件生效（旧日历事件已消耗（软阻断）），不入场",
+    "A": 46.03,
+    "B": 67.96,
+    "C": 60.99,
+    "sweet_score": 48.7,
+    "total_score": 57.8,
+    "stage": "观察未达标",
+    "grade": "三轴未共振（继续观察）",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [
+     "calendar_consumed"
+    ],
+    "warnings": [
+     "盘面强但业绩传导偏弱（transmission 45）：上涨更多由预期/情绪驱动，需防财报或标准节点证伪。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "688297",
+       "name": "中无人机",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 34.03,
+       "chg_pct": 3.47,
+       "ret5_pct": 2.97,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.09,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 229.7,
+       "amount_yi": 3.61,
+       "reason": "大型无人机主机厂，航展期间披露拟签37亿元销售合同（个别实单代表）",
+       "pick_score": 87.279
+      },
+      {
+       "code": "600316",
+       "name": "洪都航空",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 85,
+       "close": 28.7,
+       "chg_pct": 3.46,
+       "ret5_pct": 3.27,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.76,
+       "turnover_pct": 1.3,
+       "float_mcap_yi": 205.81,
+       "amount_yi": 2.65,
+       "reason": "教练机与防务航空弹性标的",
+       "pick_score": 84.489
+      }
+     ],
+     "mid": [
+      {
+       "code": "000768",
+       "name": "中航西飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 90,
+       "close": 21.08,
+       "chg_pct": 1.2,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.24,
+       "turnover_pct": 0.72,
+       "float_mcap_yi": 585.27,
+       "amount_yi": 4.18,
+       "reason": "大中型运输机/轰炸机主机厂中军",
+       "pick_score": 91.568
+      },
+      {
+       "code": "600893",
+       "name": "航发动力",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 90,
+       "close": 34.83,
+       "chg_pct": 2.11,
+       "ret5_pct": 5.96,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.03,
+       "turnover_pct": 0.7,
+       "float_mcap_yi": 928.26,
+       "amount_yi": 6.47,
+       "reason": "航空发动机总装核心龙头中军",
+       "pick_score": 91.428
+      }
+     ],
+     "follow": [
+      {
+       "code": "600765",
+       "name": "中航重机",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 11.4,
+       "chg_pct": 2.24,
+       "ret5_pct": 4.01,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.09,
+       "turnover_pct": 1.02,
+       "float_mcap_yi": 176.98,
+       "amount_yi": 1.8,
+       "reason": "航空锻铸件核心配套",
+       "pick_score": 82.557
+      },
+      {
+       "code": "300699",
+       "name": "光威复材",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 20.11,
+       "chg_pct": 2.18,
+       "ret5_pct": 0.3,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.41,
+       "turnover_pct": 0.81,
+       "float_mcap_yi": 165.58,
+       "amount_yi": 1.33,
+       "reason": "碳纤维复合材料军机材料标的",
+       "pick_score": 81.3
+      }
+     ]
+    },
+    "six_codes": [
+     "688297",
+     "600316",
+     "000768",
+     "600893",
+     "600765",
+     "300699"
+    ],
+    "stock_board_names": {
+     "core": "中无人机、洪都航空",
+     "mid": "中航西飞、航发动力",
+     "follow": "中航重机、光威复材"
+    },
+    "is_main": false,
+    "held_in_sim": false
+   }
+  ],
+  "latch_theme_ids": [],
+  "exec_result": {
+   "skipped_duplicate": false,
+   "summary_text": "重仓入场：成交买入 6 笔 / 5,990,204 元",
+   "fills": [
+    {
+     "side": "买",
+     "code": "600602",
+     "name": "云赛智联",
+     "ok": true,
+     "qty": 65600,
+     "price": 15.22,
+     "amount": 998432.0,
+     "fee": 748.82,
+     "reason": "重仓入场买入目标 100 万"
+    },
+    {
+     "side": "买",
+     "code": "300229",
+     "name": "拓尔思",
+     "ok": true,
+     "qty": 67800,
+     "price": 14.72,
+     "amount": 998016.0,
+     "fee": 748.51,
+     "reason": "重仓入场买入目标 100 万"
+    },
+    {
+     "side": "买",
+     "code": "002230",
+     "name": "科大讯飞",
+     "ok": true,
+     "qty": 27000,
+     "price": 36.99,
+     "amount": 998730.0,
+     "fee": 749.05,
+     "reason": "重仓入场买入目标 100 万"
+    },
+    {
+     "side": "买",
+     "code": "600570",
+     "name": "恒生电子",
+     "ok": true,
+     "qty": 37900,
+     "price": 26.34,
+     "amount": 998286.0,
+     "fee": 748.71,
+     "reason": "重仓入场买入目标 100 万"
+    },
+    {
+     "side": "买",
+     "code": "603888",
+     "name": "新华网",
+     "ok": true,
+     "qty": 59900,
+     "price": 16.68,
+     "amount": 999132.0,
+     "fee": 749.35,
+     "reason": "重仓入场买入目标 100 万"
+    },
+    {
+     "side": "买",
+     "code": "603000",
+     "name": "人民网",
+     "ok": true,
+     "qty": 59100,
+     "price": 16.88,
+     "amount": 997608.0,
+     "fee": 748.21,
+     "reason": "重仓入场买入目标 100 万"
+    }
+   ],
+   "n_buy": 6,
+   "n_sell": 0,
+   "buy_amt": 5990204.0,
+   "sell_amt": 0.0,
+   "cash_after": 94005303.35
+  },
+  "account_after": {
+   "equity": 99995507.35,
+   "cash": 94005303.35,
+   "mv": 5990204.0,
+   "init_cash": 100000000.0,
+   "pnl": -4492.65,
+   "ret_pct": -0.0,
+   "cost_amt": 5994696.65,
+   "float_pnl": -4492.65,
+   "float_pnl_pct": -0.07,
+   "n_pos": 6,
+   "n_themes": 1,
+   "n_trades": 6,
+   "day_pnl": null,
+   "pending_exit": false,
+   "as_of_label": "2026-12-31 18:58:59"
+  }
+ },
+ "latest_preview": {
+  "signal_id": "2027-01-02_preview_220251",
+  "ts": "2027-01-02 22:02:51",
+  "slot_label": "收盘预案预览（未交易）",
+  "is_official": false,
+  "mode_label": "收盘预案预览（未交易）",
+  "eval_date": "2026-12-31",
+  "multi": true,
+  "action": "多题材并行",
+  "action_meta": {
+   "bg": "#eef2ff",
+   "color": "#3730a3",
+   "border": "#a5b4fc",
+   "short_color": "#3730a3",
+   "rule": "同一档全部买入信号并行执行：重仓入场（6只×100万）/ 轻仓试错（4只×50万）/ 提前埋伏（2只×50万），三类策略分仓独立记账；持仓题材各自按纪律退出",
+   "desc": "多题材并行：有信号都买，重仓/轻仓/提前埋伏三类策略分仓核算，便于逐策略复盘调优"
+  },
+  "theme_id": "data_ai",
+  "theme_name": "数据要素与词元经济（AI语料/数据基建）",
+  "theme_short_name": "数据要素 / 词元",
+  "stage": "L1启动确认",
+  "grade": "甜点位（预期差+资金共振）",
+  "A": 72.76,
+  "B": 68.82,
+  "C": 77.82,
+  "sweet_score": 64.2,
+  "total_score": 73.3,
+  "is_sweet": true,
+  "picks": {
+   "core": [
+    {
+     "code": "600602",
+     "name": "云赛智联",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "purity": 88,
+     "close": 15.22,
+     "chg_pct": 6.21,
+     "ret5_pct": 5.62,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 1.88,
+     "turnover_pct": 3.46,
+     "float_mcap_yi": 163.51,
+     "amount_yi": 5.61,
+     "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+     "pick_score": 87.934
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "purity": 88,
+     "close": 14.72,
+     "chg_pct": 9.93,
+     "ret5_pct": 4.4,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.15,
+     "turnover_pct": 9.77,
+     "float_mcap_yi": 128.51,
+     "amount_yi": 12.28,
+     "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+     "pick_score": 87.08
+    }
+   ],
+   "mid": [
+    {
+     "code": "002230",
+     "name": "科大讯飞",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "purity": 80,
+     "close": 36.99,
+     "chg_pct": 5.32,
+     "ret5_pct": 0.87,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.65,
+     "turnover_pct": 2.31,
+     "float_mcap_yi": 840.94,
+     "amount_yi": 19.25,
+     "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+     "pick_score": 83.287
+    },
+    {
+     "code": "600570",
+     "name": "恒生电子",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "purity": 78,
+     "close": 26.34,
+     "chg_pct": 5.61,
+     "ret5_pct": 7.95,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.04,
+     "turnover_pct": 3.03,
+     "float_mcap_yi": 499.57,
+     "amount_yi": 15.04,
+     "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+     "pick_score": 82.235
+    }
+   ],
+   "follow": [
+    {
+     "code": "603888",
+     "name": "新华网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "purity": 76,
+     "close": 16.68,
+     "chg_pct": 3.99,
+     "ret5_pct": 2.84,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.12,
+     "turnover_pct": 1.87,
+     "float_mcap_yi": 123.8,
+     "amount_yi": 2.3,
+     "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+     "pick_score": 81.44
+    },
+    {
+     "code": "603000",
+     "name": "人民网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "purity": 78,
+     "close": 16.88,
+     "chg_pct": 5.76,
+     "ret5_pct": 5.83,
+     "is_limit_up": false,
+     "streak": 0,
+     "open_gap_pct": 0.19,
+     "turnover_pct": 3.19,
+     "float_mcap_yi": 186.64,
+     "amount_yi": 5.91,
+     "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+     "pick_score": 78.757
+    }
+   ]
+  },
+  "six_codes": [
+   "600602",
+   "300229",
+   "002230",
+   "600570",
+   "603888",
+   "603000"
+  ],
+  "plan": {
+   "targets": [
+    {
+     "code": "600602",
+     "name": "云赛智联",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "002230",
+     "name": "科大讯飞",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "600570",
+     "name": "恒生电子",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "603888",
+     "name": "新华网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "603000",
+     "name": "人民网",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 1000000.0,
+     "per_amt": 1000000,
+     "action_text": "目标买 100 万",
+     "theme_id": "data_ai",
+     "theme_short_name": "数据要素 / 词元",
+     "action": "重仓入场"
+    },
+    {
+     "code": "000878",
+     "name": "云南铜业",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "000923",
+     "name": "河钢资源",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "601899",
+     "name": "紫金矿业",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "600362",
+     "name": "江西铜业",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "000630",
+     "name": "铜陵有色",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "600711",
+     "name": "盛屯矿业",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "copper",
+     "theme_short_name": "铜 / 关税抢运",
+     "action": "轻仓试错"
+    },
+    {
+     "code": "000998",
+     "name": "隆平高科",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "002041",
+     "name": "登海种业",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "601952",
+     "name": "苏垦农发",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "600486",
+     "name": "扬农化工",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "000713",
+     "name": "国投丰乐",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "000833",
+     "name": "粤桂股份",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "agri",
+     "theme_short_name": "农业 / 厄尔尼诺",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "002709",
+     "name": "天赐材料",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "301358",
+     "name": "湖南裕能",
+     "layer": "core",
+     "layer_label": "弹性核心",
+     "target_amt": 500000.0,
+     "per_amt": 500000,
+     "action_text": "目标买 50 万",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "300750",
+     "name": "宁德时代",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "002594",
+     "name": "比亚迪",
+     "layer": "mid",
+     "layer_label": "趋势中军",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "002812",
+     "name": "恩捷股份",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    },
+    {
+     "code": "002074",
+     "name": "国轩高科",
+     "layer": "follow",
+     "layer_label": "扩散后排",
+     "target_amt": 0.0,
+     "per_amt": null,
+     "action_text": "不买入（观察）",
+     "theme_id": "newenergy",
+     "theme_short_name": "锂电 / 两新补贴",
+     "action": "提前埋伏"
+    }
+   ],
+   "sell_all": false,
+   "summary": "多题材并行：重仓入场×1（数据要素 / 词元）；轻仓试错×1（铜 / 关税抢运）；提前埋伏×2（农业 / 厄尔尼诺、锂电 / 两新补贴）",
+   "sell_holdings_count": 0,
+   "theme_scoped": true
+  },
+  "buy_plans": [
+   {
+    "theme_id": "data_ai",
+    "short_name": "数据要素 / 词元",
+    "name": "数据要素与词元经济（AI语料/数据基建）",
+    "action": "重仓入场",
+    "reason": "L1甜点位强共振（A73/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制",
+    "A": 72.76,
+    "B": 68.82,
+    "C": 77.82,
+    "sweet_score": 64.2,
+    "total_score": 73.3,
+    "stage": "L1启动确认",
+    "grade": "甜点位（预期差+资金共振）",
+    "is_sweet": true,
+    "picks": {
+     "core": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 15.22,
+       "chg_pct": 6.21,
+       "ret5_pct": 5.62,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.88,
+       "turnover_pct": 3.46,
+       "float_mcap_yi": 163.51,
+       "amount_yi": 5.61,
+       "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+       "pick_score": 87.934
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 14.72,
+       "chg_pct": 9.93,
+       "ret5_pct": 4.4,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.15,
+       "turnover_pct": 9.77,
+       "float_mcap_yi": 128.51,
+       "amount_yi": 12.28,
+       "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+       "pick_score": 87.08
+      }
+     ],
+     "mid": [
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 36.99,
+       "chg_pct": 5.32,
+       "ret5_pct": 0.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.65,
+       "turnover_pct": 2.31,
+       "float_mcap_yi": 840.94,
+       "amount_yi": 19.25,
+       "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+       "pick_score": 83.287
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 78,
+       "close": 26.34,
+       "chg_pct": 5.61,
+       "ret5_pct": 7.95,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.04,
+       "turnover_pct": 3.03,
+       "float_mcap_yi": 499.57,
+       "amount_yi": 15.04,
+       "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+       "pick_score": 82.235
+      }
+     ],
+     "follow": [
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 76,
+       "close": 16.68,
+       "chg_pct": 3.99,
+       "ret5_pct": 2.84,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.12,
+       "turnover_pct": 1.87,
+       "float_mcap_yi": 123.8,
+       "amount_yi": 2.3,
+       "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+       "pick_score": 81.44
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 16.88,
+       "chg_pct": 5.76,
+       "ret5_pct": 5.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.19,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 186.64,
+       "amount_yi": 5.91,
+       "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+       "pick_score": 78.757
+      }
+     ]
+    },
+    "six_codes": [
+     "600602",
+     "300229",
+     "002230",
+     "600570",
+     "603888",
+     "603000"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2 + 扩散后排2（6只）各买 100 万，合计目标 600 万"
+    }
+   },
+   {
+    "theme_id": "copper",
+    "short_name": "铜 / 关税抢运",
+    "name": "铜 · 精炼铜关税与虹吸抢运",
+    "action": "轻仓试错",
+    "reason": "起爆第 0 天资金强度先行（B70/C78/C4中军=85，本轮超额仅 +8.3%），A81亦强，属起爆初期共振 → 轻仓试错卡位",
+    "A": 81.07,
+    "B": 69.79,
+    "C": 77.99,
+    "sweet_score": 67.5,
+    "total_score": 76.6,
+    "stage": "L1启动确认",
+    "grade": "初步确认（仍需次日承接验证）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 13.14,
+       "chg_pct": 7.35,
+       "ret5_pct": 6.22,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.33,
+       "turnover_pct": 4.35,
+       "float_mcap_yi": 263.28,
+       "amount_yi": 11.31,
+       "reason": "铜采选冶炼核心企业，铜价弹性高，12月31日涨7.35%、量比5.0",
+       "pick_score": 89.554
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 13.72,
+       "chg_pct": 8.72,
+       "ret5_pct": 8.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.63,
+       "turnover_pct": 5.18,
+       "float_mcap_yi": 86.15,
+       "amount_yi": 4.36,
+       "reason": "拥有海外铜矿与铁矿资源，小市值弹性（流通市值86亿），12月31日涨8.72%",
+       "pick_score": 83.468
+      }
+     ],
+     "mid": [
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 27.05,
+       "chg_pct": 8.9,
+       "ret5_pct": 7.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.56,
+       "turnover_pct": 2.39,
+       "float_mcap_yi": 5574.14,
+       "amount_yi": 130.1,
+       "reason": "全球铜金矿业龙头，12月31日成交约71.9亿居首、涨8.90%，机构中军核心锚",
+       "pick_score": 88.742
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 31.28,
+       "chg_pct": 9.56,
+       "ret5_pct": 8.24,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.49,
+       "turnover_pct": 4.12,
+       "float_mcap_yi": 649.14,
+       "amount_yi": 26.2,
+       "reason": "国内铜业龙头（矿山+冶炼），12月31日涨9.56%、量比5.46",
+       "pick_score": 88.532
+      }
+     ],
+     "follow": [
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 88,
+       "close": 4.59,
+       "chg_pct": 7.75,
+       "ret5_pct": 5.28,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.23,
+       "turnover_pct": 3.26,
+       "float_mcap_yi": 511.46,
+       "amount_yi": 16.38,
+       "reason": "铜冶炼+米拉多铜矿权益，铜价弹性扩散，12月31日涨7.75%",
+       "pick_score": 85.543
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 8.22,
+       "chg_pct": 8.73,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.53,
+       "turnover_pct": 5.64,
+       "float_mcap_yi": 254.05,
+       "amount_yi": 14.09,
+       "reason": "铜钴镍资源开发，12月31日涨8.73%、量比4.07",
+       "pick_score": 79.771
+      }
+     ]
+    },
+    "six_codes": [
+     "000878",
+     "000923",
+     "601899",
+     "600362",
+     "000630",
+     "600711"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2（4只）各买 50 万，合计目标 200 万（扩散后排不买）"
+    }
+   },
+   {
+    "theme_id": "agri",
+    "short_name": "农业 / 厄尔尼诺",
+    "name": "厄尔尼诺 · 农业种植与农资链",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B80预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.29,
+    "B": 79.8,
+    "C": 59.24,
+    "sweet_score": 60.8,
+    "total_score": 70.7,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.06,
+       "chg_pct": 0.75,
+       "ret5_pct": 3.47,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.12,
+       "turnover_pct": 0.91,
+       "float_mcap_yi": 118.28,
+       "amount_yi": 1.07,
+       "reason": "种业龙头，抗逆与转基因需求方向（万联/中金研报提及）",
+       "pick_score": 87.629
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.95,
+       "chg_pct": 1.24,
+       "ret5_pct": 2.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.57,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 78.76,
+       "amount_yi": 1.25,
+       "reason": "玉米种业龙头，低库存与抗逆品种逻辑直接，12月28日曾涨4.18%",
+       "pick_score": 87.209
+      }
+     ],
+     "mid": [
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 8.26,
+       "chg_pct": 0.61,
+       "ret5_pct": 2.23,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 113.82,
+       "amount_yi": 0.78,
+       "reason": "稻麦种植一体化中军，种植收益与粮价传导直接",
+       "pick_score": 89.249
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 55.05,
+       "chg_pct": 1.36,
+       "ret5_pct": 3.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.04,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 222.46,
+       "amount_yi": 1.54,
+       "reason": "农药龙头，草甘膦/菊酯景气与机构容量兼具（新浪11/24报道提及）",
+       "pick_score": 87.932
+      }
+     ],
+     "follow": [
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 5.14,
+       "chg_pct": 1.38,
+       "ret5_pct": -0.58,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.76,
+       "float_mcap_yi": 31.56,
+       "amount_yi": 0.24,
+       "reason": "种业核心标的（官方简称已由丰乐种业变更为国投丰乐，非ST）",
+       "pick_score": 83.42
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 15.05,
+       "chg_pct": 1.42,
+       "ret5_pct": 1.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.27,
+       "turnover_pct": 2.46,
+       "float_mcap_yi": 68.28,
+       "amount_yi": 1.67,
+       "reason": "糖业与硫铁矿双主业（糖价弹性+化肥原料），非ST替代标的",
+       "pick_score": 82.42
+      }
+     ]
+    },
+    "six_codes": [
+     "000998",
+     "002041",
+     "601952",
+     "600486",
+     "000713",
+     "000833"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    }
+   },
+   {
+    "theme_id": "newenergy",
+    "short_name": "锂电 / 两新补贴",
+    "name": "新能源“两新”补贴与锂电反内卷",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B71预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.47,
+    "B": 70.74,
+    "C": 59.11,
+    "sweet_score": 57.2,
+    "total_score": 68.0,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 25.34,
+       "chg_pct": -1.09,
+       "ret5_pct": 6.07,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.34,
+       "turnover_pct": 5.38,
+       "float_mcap_yi": 382.4,
+       "amount_yi": 20.38,
+       "reason": "电解液与六氟龙头，报告点名中游核心，12月31日微跌1.09%",
+       "pick_score": 89.449
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 42.01,
+       "chg_pct": 0.99,
+       "ret5_pct": 1.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.3,
+       "turnover_pct": 1.62,
+       "float_mcap_yi": 355.33,
+       "amount_yi": 5.76,
+       "reason": "磷酸铁锂正极龙头（券商报告点名产能利用率受益），12月31日涨0.99%未透支",
+       "pick_score": 87.758
+      }
+     ],
+     "mid": [
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 214.77,
+       "chg_pct": -0.5,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.4,
+       "turnover_pct": 1.01,
+       "float_mcap_yi": 9150.53,
+       "amount_yi": 91.75,
+       "reason": "全球动力电池绝对龙头，券商测算月装车52.44GWh受益排产提升；当前市值9150亿的中军锚",
+       "pick_score": 94.818
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 78.59,
+       "chg_pct": 0.85,
+       "ret5_pct": 5.86,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.17,
+       "turnover_pct": 0.97,
+       "float_mcap_yi": 2740.49,
+       "amount_yi": 26.66,
+       "reason": "新能源整车龙头，10万元以下海鸥/元UP等主力车型直接对应新购补贴，12月31日涨0.85%",
+       "pick_score": 92.798
+      }
+     ],
+     "follow": [
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 43.38,
+       "chg_pct": 0.21,
+       "ret5_pct": 3.71,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.13,
+       "turnover_pct": 3.95,
+       "float_mcap_yi": 355.47,
+       "amount_yi": 13.94,
+       "reason": "锂电隔膜龙头，产能治理预期受益，12月31日涨0.21%",
+       "pick_score": 85.986
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 21.76,
+       "chg_pct": 3.03,
+       "ret5_pct": 0.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.36,
+       "float_mcap_yi": 377.9,
+       "amount_yi": 5.09,
+       "reason": "动力电池二线头部，12月31日涨3.03%",
+       "pick_score": 84.42
+      }
+     ]
+    },
+    "six_codes": [
+     "002709",
+     "301358",
+     "300750",
+     "002594",
+     "002812",
+     "002074"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    }
+   }
+  ],
+  "exit_plans": [],
+  "plans": [
+   {
+    "theme_id": "data_ai",
+    "short_name": "数据要素 / 词元",
+    "name": "数据要素与词元经济（AI语料/数据基建）",
+    "action": "重仓入场",
+    "reason": "L1甜点位强共振（A73/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制",
+    "A": 72.76,
+    "B": 68.82,
+    "C": 77.82,
+    "sweet_score": 64.2,
+    "total_score": 73.3,
+    "stage": "L1启动确认",
+    "grade": "甜点位（预期差+资金共振）",
+    "is_sweet": true,
+    "picks": {
+     "core": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 15.22,
+       "chg_pct": 6.21,
+       "ret5_pct": 5.62,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.88,
+       "turnover_pct": 3.46,
+       "float_mcap_yi": 163.51,
+       "amount_yi": 5.61,
+       "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+       "pick_score": 87.934
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 14.72,
+       "chg_pct": 9.93,
+       "ret5_pct": 4.4,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.15,
+       "turnover_pct": 9.77,
+       "float_mcap_yi": 128.51,
+       "amount_yi": 12.28,
+       "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+       "pick_score": 87.08
+      }
+     ],
+     "mid": [
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 36.99,
+       "chg_pct": 5.32,
+       "ret5_pct": 0.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.65,
+       "turnover_pct": 2.31,
+       "float_mcap_yi": 840.94,
+       "amount_yi": 19.25,
+       "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+       "pick_score": 83.287
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 78,
+       "close": 26.34,
+       "chg_pct": 5.61,
+       "ret5_pct": 7.95,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.04,
+       "turnover_pct": 3.03,
+       "float_mcap_yi": 499.57,
+       "amount_yi": 15.04,
+       "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+       "pick_score": 82.235
+      }
+     ],
+     "follow": [
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 76,
+       "close": 16.68,
+       "chg_pct": 3.99,
+       "ret5_pct": 2.84,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.12,
+       "turnover_pct": 1.87,
+       "float_mcap_yi": 123.8,
+       "amount_yi": 2.3,
+       "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+       "pick_score": 81.44
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 16.88,
+       "chg_pct": 5.76,
+       "ret5_pct": 5.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.19,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 186.64,
+       "amount_yi": 5.91,
+       "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+       "pick_score": 78.757
+      }
+     ]
+    },
+    "six_codes": [
+     "600602",
+     "300229",
+     "002230",
+     "600570",
+     "603888",
+     "603000"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2 + 扩散后排2（6只）各买 100 万，合计目标 600 万"
+    }
+   },
+   {
+    "theme_id": "copper",
+    "short_name": "铜 / 关税抢运",
+    "name": "铜 · 精炼铜关税与虹吸抢运",
+    "action": "轻仓试错",
+    "reason": "起爆第 0 天资金强度先行（B70/C78/C4中军=85，本轮超额仅 +8.3%），A81亦强，属起爆初期共振 → 轻仓试错卡位",
+    "A": 81.07,
+    "B": 69.79,
+    "C": 77.99,
+    "sweet_score": 67.5,
+    "total_score": 76.6,
+    "stage": "L1启动确认",
+    "grade": "初步确认（仍需次日承接验证）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 13.14,
+       "chg_pct": 7.35,
+       "ret5_pct": 6.22,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.33,
+       "turnover_pct": 4.35,
+       "float_mcap_yi": 263.28,
+       "amount_yi": 11.31,
+       "reason": "铜采选冶炼核心企业，铜价弹性高，12月31日涨7.35%、量比5.0",
+       "pick_score": 89.554
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 13.72,
+       "chg_pct": 8.72,
+       "ret5_pct": 8.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.63,
+       "turnover_pct": 5.18,
+       "float_mcap_yi": 86.15,
+       "amount_yi": 4.36,
+       "reason": "拥有海外铜矿与铁矿资源，小市值弹性（流通市值86亿），12月31日涨8.72%",
+       "pick_score": 83.468
+      }
+     ],
+     "mid": [
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 27.05,
+       "chg_pct": 8.9,
+       "ret5_pct": 7.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.56,
+       "turnover_pct": 2.39,
+       "float_mcap_yi": 5574.14,
+       "amount_yi": 130.1,
+       "reason": "全球铜金矿业龙头，12月31日成交约71.9亿居首、涨8.90%，机构中军核心锚",
+       "pick_score": 88.742
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 31.28,
+       "chg_pct": 9.56,
+       "ret5_pct": 8.24,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.49,
+       "turnover_pct": 4.12,
+       "float_mcap_yi": 649.14,
+       "amount_yi": 26.2,
+       "reason": "国内铜业龙头（矿山+冶炼），12月31日涨9.56%、量比5.46",
+       "pick_score": 88.532
+      }
+     ],
+     "follow": [
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 88,
+       "close": 4.59,
+       "chg_pct": 7.75,
+       "ret5_pct": 5.28,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.23,
+       "turnover_pct": 3.26,
+       "float_mcap_yi": 511.46,
+       "amount_yi": 16.38,
+       "reason": "铜冶炼+米拉多铜矿权益，铜价弹性扩散，12月31日涨7.75%",
+       "pick_score": 85.543
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 8.22,
+       "chg_pct": 8.73,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.53,
+       "turnover_pct": 5.64,
+       "float_mcap_yi": 254.05,
+       "amount_yi": 14.09,
+       "reason": "铜钴镍资源开发，12月31日涨8.73%、量比4.07",
+       "pick_score": 79.771
+      }
+     ]
+    },
+    "six_codes": [
+     "000878",
+     "000923",
+     "601899",
+     "600362",
+     "000630",
+     "600711"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2（4只）各买 50 万，合计目标 200 万（扩散后排不买）"
+    }
+   },
+   {
+    "theme_id": "agri",
+    "short_name": "农业 / 厄尔尼诺",
+    "name": "厄尔尼诺 · 农业种植与农资链",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B80预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.29,
+    "B": 79.8,
+    "C": 59.24,
+    "sweet_score": 60.8,
+    "total_score": 70.7,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.06,
+       "chg_pct": 0.75,
+       "ret5_pct": 3.47,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.12,
+       "turnover_pct": 0.91,
+       "float_mcap_yi": 118.28,
+       "amount_yi": 1.07,
+       "reason": "种业龙头，抗逆与转基因需求方向（万联/中金研报提及）",
+       "pick_score": 87.629
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.95,
+       "chg_pct": 1.24,
+       "ret5_pct": 2.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.57,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 78.76,
+       "amount_yi": 1.25,
+       "reason": "玉米种业龙头，低库存与抗逆品种逻辑直接，12月28日曾涨4.18%",
+       "pick_score": 87.209
+      }
+     ],
+     "mid": [
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 8.26,
+       "chg_pct": 0.61,
+       "ret5_pct": 2.23,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 113.82,
+       "amount_yi": 0.78,
+       "reason": "稻麦种植一体化中军，种植收益与粮价传导直接",
+       "pick_score": 89.249
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 55.05,
+       "chg_pct": 1.36,
+       "ret5_pct": 3.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.04,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 222.46,
+       "amount_yi": 1.54,
+       "reason": "农药龙头，草甘膦/菊酯景气与机构容量兼具（新浪11/24报道提及）",
+       "pick_score": 87.932
+      }
+     ],
+     "follow": [
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 5.14,
+       "chg_pct": 1.38,
+       "ret5_pct": -0.58,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.76,
+       "float_mcap_yi": 31.56,
+       "amount_yi": 0.24,
+       "reason": "种业核心标的（官方简称已由丰乐种业变更为国投丰乐，非ST）",
+       "pick_score": 83.42
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 15.05,
+       "chg_pct": 1.42,
+       "ret5_pct": 1.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.27,
+       "turnover_pct": 2.46,
+       "float_mcap_yi": 68.28,
+       "amount_yi": 1.67,
+       "reason": "糖业与硫铁矿双主业（糖价弹性+化肥原料），非ST替代标的",
+       "pick_score": 82.42
+      }
+     ]
+    },
+    "six_codes": [
+     "000998",
+     "002041",
+     "601952",
+     "600486",
+     "000713",
+     "000833"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    }
+   },
+   {
+    "theme_id": "newenergy",
+    "short_name": "锂电 / 两新补贴",
+    "name": "新能源“两新”补贴与锂电反内卷",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B71预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.47,
+    "B": 70.74,
+    "C": 59.11,
+    "sweet_score": 57.2,
+    "total_score": 68.0,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "picks": {
+     "core": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 25.34,
+       "chg_pct": -1.09,
+       "ret5_pct": 6.07,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.34,
+       "turnover_pct": 5.38,
+       "float_mcap_yi": 382.4,
+       "amount_yi": 20.38,
+       "reason": "电解液与六氟龙头，报告点名中游核心，12月31日微跌1.09%",
+       "pick_score": 89.449
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 42.01,
+       "chg_pct": 0.99,
+       "ret5_pct": 1.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.3,
+       "turnover_pct": 1.62,
+       "float_mcap_yi": 355.33,
+       "amount_yi": 5.76,
+       "reason": "磷酸铁锂正极龙头（券商报告点名产能利用率受益），12月31日涨0.99%未透支",
+       "pick_score": 87.758
+      }
+     ],
+     "mid": [
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 214.77,
+       "chg_pct": -0.5,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.4,
+       "turnover_pct": 1.01,
+       "float_mcap_yi": 9150.53,
+       "amount_yi": 91.75,
+       "reason": "全球动力电池绝对龙头，券商测算月装车52.44GWh受益排产提升；当前市值9150亿的中军锚",
+       "pick_score": 94.818
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 78.59,
+       "chg_pct": 0.85,
+       "ret5_pct": 5.86,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.17,
+       "turnover_pct": 0.97,
+       "float_mcap_yi": 2740.49,
+       "amount_yi": 26.66,
+       "reason": "新能源整车龙头，10万元以下海鸥/元UP等主力车型直接对应新购补贴，12月31日涨0.85%",
+       "pick_score": 92.798
+      }
+     ],
+     "follow": [
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 43.38,
+       "chg_pct": 0.21,
+       "ret5_pct": 3.71,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.13,
+       "turnover_pct": 3.95,
+       "float_mcap_yi": 355.47,
+       "amount_yi": 13.94,
+       "reason": "锂电隔膜龙头，产能治理预期受益，12月31日涨0.21%",
+       "pick_score": 85.986
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 21.76,
+       "chg_pct": 3.03,
+       "ret5_pct": 0.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.36,
+       "float_mcap_yi": 377.9,
+       "amount_yi": 5.09,
+       "reason": "动力电池二线头部，12月31日涨3.03%",
+       "pick_score": 84.42
+      }
+     ]
+    },
+    "six_codes": [
+     "002709",
+     "301358",
+     "300750",
+     "002594",
+     "002812",
+     "002074"
+    ],
+    "plan": {
+     "targets": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    }
+   }
+  ],
+  "reasons": [
+   "[重仓入场] 数据要素 / 词元：L1甜点位强共振（A73/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制",
+   "[轻仓试错] 铜 / 关税抢运：起爆第 0 天资金强度先行（B70/C78/C4中军=85，本轮超额仅 +8.3%），A81亦强，属起爆初期共振 → 轻仓试错卡位",
+   "[提前埋伏] 农业 / 厄尔尼诺：L0左侧强催化预埋：A74强催化驱动、B80预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+   "[提前埋伏] 锂电 / 两新补贴：L0左侧强催化预埋：A74强催化驱动、B71预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏"
+  ],
+  "risks": [
+   "距落地交易日（2027-01-04）仅 1 个交易日：事件生效在周末/元旦假期内，A股节后首日才集中定价，谨防高开后兑现。",
+   "铜 / 关税抢运落地窗口：主题日历/落地事件（见题材详情） A股落地交易日 2027-01-04（距今 1 个交易日），注意兑现节奏"
+  ],
+  "held_exit_alerts": [],
+  "pending_exits": [],
+  "theme_board": [
+   {
+    "theme_id": "data_ai",
+    "short_name": "数据要素 / 词元",
+    "name": "数据要素与词元经济（AI语料/数据基建）",
+    "action": "重仓入场",
+    "reason": "L1甜点位强共振（A73/B69/C78），中军承接强（C4=83），开盘跳空+0.63%、本轮超额+5.3%未透支，无临近落地压制",
+    "A": 72.76,
+    "B": 68.82,
+    "C": 77.82,
+    "sweet_score": 64.2,
+    "total_score": 73.3,
+    "stage": "L1启动确认",
+    "grade": "甜点位（预期差+资金共振）",
+    "is_sweet": true,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 15.22,
+       "chg_pct": 6.21,
+       "ret5_pct": 5.62,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.88,
+       "turnover_pct": 3.46,
+       "float_mcap_yi": 163.51,
+       "amount_yi": 5.61,
+       "reason": "上海国资云与数据产业平台，直接受益上海“攀峰计划”与语料券政策，12月31日涨6.21%、量比2.51",
+       "pick_score": 87.934
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 14.72,
+       "chg_pct": 9.93,
+       "ret5_pct": 4.4,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.15,
+       "turnover_pct": 9.77,
+       "float_mcap_yi": 128.51,
+       "amount_yi": 12.28,
+       "reason": "NLP/语料库与政务数据治理核心，12月31日涨9.93%（创业板未涨停，注意区分）",
+       "pick_score": 87.08
+      }
+     ],
+     "mid": [
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 36.99,
+       "chg_pct": 5.32,
+       "ret5_pct": 0.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.65,
+       "turnover_pct": 2.31,
+       "float_mcap_yi": 840.94,
+       "amount_yi": 19.25,
+       "reason": "国产大模型与语料数据中军，12月31日涨5.32%、量比1.94",
+       "pick_score": 83.287
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 78,
+       "close": 26.34,
+       "chg_pct": 5.61,
+       "ret5_pct": 7.95,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.04,
+       "turnover_pct": 3.03,
+       "float_mcap_yi": 499.57,
+       "amount_yi": 15.04,
+       "reason": "金融数据与AI应用中军，金融语料高价值场景，12月31日涨5.61%",
+       "pick_score": 82.235
+      }
+     ],
+     "follow": [
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 76,
+       "close": 16.68,
+       "chg_pct": 3.99,
+       "ret5_pct": 2.84,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.12,
+       "turnover_pct": 1.87,
+       "float_mcap_yi": 123.8,
+       "amount_yi": 2.3,
+       "reason": "权威媒体语料库资源，12月31日涨3.99%、量比2.26",
+       "pick_score": 81.44
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 16.88,
+       "chg_pct": 5.76,
+       "ret5_pct": 5.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.19,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 186.64,
+       "amount_yi": 5.91,
+       "reason": "权威内容语料与数据确权平台，12月31日涨5.76%、量比2.42",
+       "pick_score": 78.757
+      }
+     ]
+    },
+    "six_codes": [
+     "600602",
+     "300229",
+     "002230",
+     "600570",
+     "603888",
+     "603000"
+    ],
+    "stock_board_names": {
+     "core": "云赛智联、拓尔思",
+     "mid": "科大讯飞、恒生电子",
+     "follow": "新华网、人民网"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "600602",
+       "name": "云赛智联",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "300229",
+       "name": "拓尔思",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "002230",
+       "name": "科大讯飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "600570",
+       "name": "恒生电子",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603888",
+       "name": "新华网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      },
+      {
+       "code": "603000",
+       "name": "人民网",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 1000000.0,
+       "per_amt": 1000000,
+       "action_text": "目标买 100 万"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2 + 扩散后排2（6只）各买 100 万，合计目标 600 万"
+    },
+    "is_exec": true,
+    "exec_kind": "buy",
+    "exec_action": "重仓入场",
+    "is_main": true,
+    "held_sleeves": [
+     "重仓入场"
+    ],
+    "held_in_sim": true
+   },
+   {
+    "theme_id": "copper",
+    "short_name": "铜 / 关税抢运",
+    "name": "铜 · 精炼铜关税与虹吸抢运",
+    "action": "轻仓试错",
+    "reason": "起爆第 0 天资金强度先行（B70/C78/C4中军=85，本轮超额仅 +8.3%），A81亦强，属起爆初期共振 → 轻仓试错卡位",
+    "A": 81.07,
+    "B": 69.79,
+    "C": 77.99,
+    "sweet_score": 67.5,
+    "total_score": 76.6,
+    "stage": "L1启动确认",
+    "grade": "初步确认（仍需次日承接验证）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [
+     "距落地交易日（2027-01-04）仅 1 个交易日：事件生效在周末/元旦假期内，A股节后首日才集中定价，谨防高开后兑现。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 13.14,
+       "chg_pct": 7.35,
+       "ret5_pct": 6.22,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.33,
+       "turnover_pct": 4.35,
+       "float_mcap_yi": 263.28,
+       "amount_yi": 11.31,
+       "reason": "铜采选冶炼核心企业，铜价弹性高，12月31日涨7.35%、量比5.0",
+       "pick_score": 89.554
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 13.72,
+       "chg_pct": 8.72,
+       "ret5_pct": 8.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.63,
+       "turnover_pct": 5.18,
+       "float_mcap_yi": 86.15,
+       "amount_yi": 4.36,
+       "reason": "拥有海外铜矿与铁矿资源，小市值弹性（流通市值86亿），12月31日涨8.72%",
+       "pick_score": 83.468
+      }
+     ],
+     "mid": [
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 27.05,
+       "chg_pct": 8.9,
+       "ret5_pct": 7.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.56,
+       "turnover_pct": 2.39,
+       "float_mcap_yi": 5574.14,
+       "amount_yi": 130.1,
+       "reason": "全球铜金矿业龙头，12月31日成交约71.9亿居首、涨8.90%，机构中军核心锚",
+       "pick_score": 88.742
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 31.28,
+       "chg_pct": 9.56,
+       "ret5_pct": 8.24,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.49,
+       "turnover_pct": 4.12,
+       "float_mcap_yi": 649.14,
+       "amount_yi": 26.2,
+       "reason": "国内铜业龙头（矿山+冶炼），12月31日涨9.56%、量比5.46",
+       "pick_score": 88.532
+      }
+     ],
+     "follow": [
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 88,
+       "close": 4.59,
+       "chg_pct": 7.75,
+       "ret5_pct": 5.28,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.23,
+       "turnover_pct": 3.26,
+       "float_mcap_yi": 511.46,
+       "amount_yi": 16.38,
+       "reason": "铜冶炼+米拉多铜矿权益，铜价弹性扩散，12月31日涨7.75%",
+       "pick_score": 85.543
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 78,
+       "close": 8.22,
+       "chg_pct": 8.73,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.53,
+       "turnover_pct": 5.64,
+       "float_mcap_yi": 254.05,
+       "amount_yi": 14.09,
+       "reason": "铜钴镍资源开发，12月31日涨8.73%、量比4.07",
+       "pick_score": 79.771
+      }
+     ]
+    },
+    "six_codes": [
+     "000878",
+     "000923",
+     "601899",
+     "600362",
+     "000630",
+     "600711"
+    ],
+    "stock_board_names": {
+     "core": "云南铜业、河钢资源",
+     "mid": "紫金矿业、江西铜业",
+     "follow": "铜陵有色、盛屯矿业"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "000878",
+       "name": "云南铜业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000923",
+       "name": "河钢资源",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601899",
+       "name": "紫金矿业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "600362",
+       "name": "江西铜业",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "000630",
+       "name": "铜陵有色",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600711",
+       "name": "盛屯矿业",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2 + 趋势中军2（4只）各买 50 万，合计目标 200 万（扩散后排不买）"
+    },
+    "is_exec": true,
+    "exec_kind": "buy",
+    "exec_action": "轻仓试错",
+    "is_main": true,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "agri",
+    "short_name": "农业 / 厄尔尼诺",
+    "name": "厄尔尼诺 · 农业种植与农资链",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B80预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.29,
+    "B": 79.8,
+    "C": 59.24,
+    "sweet_score": 60.8,
+    "total_score": 70.7,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.06,
+       "chg_pct": 0.75,
+       "ret5_pct": 3.47,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.12,
+       "turnover_pct": 0.91,
+       "float_mcap_yi": 118.28,
+       "amount_yi": 1.07,
+       "reason": "种业龙头，抗逆与转基因需求方向（万联/中金研报提及）",
+       "pick_score": 87.629
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 8.95,
+       "chg_pct": 1.24,
+       "ret5_pct": 2.87,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.57,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 78.76,
+       "amount_yi": 1.25,
+       "reason": "玉米种业龙头，低库存与抗逆品种逻辑直接，12月28日曾涨4.18%",
+       "pick_score": 87.209
+      }
+     ],
+     "mid": [
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 8.26,
+       "chg_pct": 0.61,
+       "ret5_pct": 2.23,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 113.82,
+       "amount_yi": 0.78,
+       "reason": "稻麦种植一体化中军，种植收益与粮价传导直接",
+       "pick_score": 89.249
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 55.05,
+       "chg_pct": 1.36,
+       "ret5_pct": 3.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.04,
+       "turnover_pct": 0.69,
+       "float_mcap_yi": 222.46,
+       "amount_yi": 1.54,
+       "reason": "农药龙头，草甘膦/菊酯景气与机构容量兼具（新浪11/24报道提及）",
+       "pick_score": 87.932
+      }
+     ],
+     "follow": [
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 5.14,
+       "chg_pct": 1.38,
+       "ret5_pct": -0.58,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.0,
+       "turnover_pct": 0.76,
+       "float_mcap_yi": 31.56,
+       "amount_yi": 0.24,
+       "reason": "种业核心标的（官方简称已由丰乐种业变更为国投丰乐，非ST）",
+       "pick_score": 83.42
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 15.05,
+       "chg_pct": 1.42,
+       "ret5_pct": 1.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.27,
+       "turnover_pct": 2.46,
+       "float_mcap_yi": 68.28,
+       "amount_yi": 1.67,
+       "reason": "糖业与硫铁矿双主业（糖价弹性+化肥原料），非ST替代标的",
+       "pick_score": 82.42
+      }
+     ]
+    },
+    "six_codes": [
+     "000998",
+     "002041",
+     "601952",
+     "600486",
+     "000713",
+     "000833"
+    ],
+    "stock_board_names": {
+     "core": "隆平高科、登海种业",
+     "mid": "苏垦农发、扬农化工",
+     "follow": "国投丰乐、粤桂股份"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "000998",
+       "name": "隆平高科",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "002041",
+       "name": "登海种业",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "601952",
+       "name": "苏垦农发",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600486",
+       "name": "扬农化工",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000713",
+       "name": "国投丰乐",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000833",
+       "name": "粤桂股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    },
+    "is_exec": true,
+    "exec_kind": "buy",
+    "exec_action": "提前埋伏",
+    "is_main": true,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "newenergy",
+    "short_name": "锂电 / 两新补贴",
+    "name": "新能源“两新”补贴与锂电反内卷",
+    "action": "提前埋伏",
+    "reason": "L0左侧强催化预埋：A74强催化驱动、B71预期差充足（非B4自弹），C59资金尚处发酵前段，用弹性核心提前埋伏",
+    "A": 74.47,
+    "B": 70.74,
+    "C": 59.11,
+    "sweet_score": 57.2,
+    "total_score": 68.0,
+    "stage": "L0预埋观察",
+    "grade": "左侧预埋观察（小仓/等放量确认）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 25.34,
+       "chg_pct": -1.09,
+       "ret5_pct": 6.07,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.34,
+       "turnover_pct": 5.38,
+       "float_mcap_yi": 382.4,
+       "amount_yi": 20.38,
+       "reason": "电解液与六氟龙头，报告点名中游核心，12月31日微跌1.09%",
+       "pick_score": 89.449
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 42.01,
+       "chg_pct": 0.99,
+       "ret5_pct": 1.94,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.3,
+       "turnover_pct": 1.62,
+       "float_mcap_yi": 355.33,
+       "amount_yi": 5.76,
+       "reason": "磷酸铁锂正极龙头（券商报告点名产能利用率受益），12月31日涨0.99%未透支",
+       "pick_score": 87.758
+      }
+     ],
+     "mid": [
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 214.77,
+       "chg_pct": -0.5,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.4,
+       "turnover_pct": 1.01,
+       "float_mcap_yi": 9150.53,
+       "amount_yi": 91.75,
+       "reason": "全球动力电池绝对龙头，券商测算月装车52.44GWh受益排产提升；当前市值9150亿的中军锚",
+       "pick_score": 94.818
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 78.59,
+       "chg_pct": 0.85,
+       "ret5_pct": 5.86,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.17,
+       "turnover_pct": 0.97,
+       "float_mcap_yi": 2740.49,
+       "amount_yi": 26.66,
+       "reason": "新能源整车龙头，10万元以下海鸥/元UP等主力车型直接对应新购补贴，12月31日涨0.85%",
+       "pick_score": 92.798
+      }
+     ],
+     "follow": [
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 43.38,
+       "chg_pct": 0.21,
+       "ret5_pct": 3.71,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -1.13,
+       "turnover_pct": 3.95,
+       "float_mcap_yi": 355.47,
+       "amount_yi": 13.94,
+       "reason": "锂电隔膜龙头，产能治理预期受益，12月31日涨0.21%",
+       "pick_score": 85.986
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 85,
+       "close": 21.76,
+       "chg_pct": 3.03,
+       "ret5_pct": 0.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.36,
+       "float_mcap_yi": 377.9,
+       "amount_yi": 5.09,
+       "reason": "动力电池二线头部，12月31日涨3.03%",
+       "pick_score": 84.42
+      }
+     ]
+    },
+    "six_codes": [
+     "002709",
+     "301358",
+     "300750",
+     "002594",
+     "002812",
+     "002074"
+    ],
+    "stock_board_names": {
+     "core": "天赐材料、湖南裕能",
+     "mid": "宁德时代、比亚迪",
+     "follow": "恩捷股份、国轩高科"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "002709",
+       "name": "天赐材料",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "301358",
+       "name": "湖南裕能",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 500000.0,
+       "per_amt": 500000,
+       "action_text": "目标买 50 万"
+      },
+      {
+       "code": "300750",
+       "name": "宁德时代",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002594",
+       "name": "比亚迪",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002812",
+       "name": "恩捷股份",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002074",
+       "name": "国轩高科",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "弹性核心2（2只）各买 50 万，合计目标 100 万（中军/后排不买）"
+    },
+    "is_exec": true,
+    "exec_kind": "buy",
+    "exec_action": "提前埋伏",
+    "is_main": true,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "optical",
+    "short_name": "光模块 / CPO",
+    "name": "光模块与CPO（海外映射敏感样本）",
+    "action": "清仓离场",
+    "reason": "进入退出/兑现区：逻辑/趋势证伪：跌破MA20且缩量跑输基准（另1条）",
+    "A": 59.86,
+    "B": 86.0,
+    "C": 40.31,
+    "sweet_score": 48.2,
+    "total_score": 60.9,
+    "stage": "证伪退潮",
+    "grade": "退出/回避",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [
+     "falsified"
+    ],
+    "warnings": [
+     "已知日历临近：CES 2027 国际消费电子展（展期1月6~9日，媒体日1月4~5日） 对应A股落地日 2027-01-06（还有 3 个交易日）。展前博弈属已知日历交易，须严格在落地日前了结，不与趋势埋伏混同。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 92,
+       "close": 153.7,
+       "chg_pct": -1.1,
+       "ret5_pct": -5.01,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.64,
+       "turnover_pct": 3.85,
+       "float_mcap_yi": 1928.51,
+       "amount_yi": 74.1,
+       "reason": "800G/1.6T高速光模块龙头，海外算力链弹性核心",
+       "pick_score": 80.889
+      },
+      {
+       "code": "688498",
+       "name": "源杰科技",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 85,
+       "close": 700.06,
+       "chg_pct": 1.21,
+       "ret5_pct": -2.36,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.39,
+       "turnover_pct": 4.21,
+       "float_mcap_yi": 861.44,
+       "amount_yi": 36.24,
+       "reason": "高速光芯片国产替代标的，11/24光通信冲高回落样本股之一",
+       "pick_score": 79.604
+      }
+     ],
+     "mid": [
+      {
+       "code": "002281",
+       "name": "光迅科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 88,
+       "close": 90.53,
+       "chg_pct": 1.49,
+       "ret5_pct": -0.14,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.22,
+       "turnover_pct": 3.19,
+       "float_mcap_yi": 723.36,
+       "amount_yi": 22.85,
+       "reason": "国内光模块/光器件全产业链龙头",
+       "pick_score": 87.706
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 95,
+       "close": 364.79,
+       "chg_pct": -0.94,
+       "ret5_pct": -3.39,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.03,
+       "turnover_pct": 2.35,
+       "float_mcap_yi": 4028.32,
+       "amount_yi": 94.06,
+       "reason": "全球光模块龙头（“光模块一哥”，流通市值超4000亿），中军风向标",
+       "pick_score": 85.567
+      }
+     ],
+     "follow": [
+      {
+       "code": "000988",
+       "name": "华工科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 59.58,
+       "chg_pct": 1.86,
+       "ret5_pct": -2.39,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.5,
+       "turnover_pct": 1.93,
+       "float_mcap_yi": 595.91,
+       "amount_yi": 11.41,
+       "reason": "光模块与激光装备双线标的",
+       "pick_score": 78.61
+      },
+      {
+       "code": "300548",
+       "name": "长芯博创",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 98.44,
+       "chg_pct": -0.36,
+       "ret5_pct": -3.8,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.72,
+       "turnover_pct": 3.64,
+       "float_mcap_yi": 290.01,
+       "amount_yi": 10.54,
+       "reason": "光模块与无源器件扩散标的",
+       "pick_score": 76.578
+      }
+     ]
+    },
+    "six_codes": [
+     "300502",
+     "688498",
+     "002281",
+     "300308",
+     "000988",
+     "300548"
+    ],
+    "stock_board_names": {
+     "core": "新易盛、源杰科技",
+     "mid": "光迅科技、中际旭创",
+     "follow": "华工科技、长芯博创"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      },
+      {
+       "code": "688498",
+       "name": "源杰科技",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      },
+      {
+       "code": "002281",
+       "name": "光迅科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      },
+      {
+       "code": "000988",
+       "name": "华工科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      },
+      {
+       "code": "300548",
+       "name": "长芯博创",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "全卖（若持有）"
+      }
+     ],
+     "sell_all": true,
+     "summary": "清仓离场：卖出模拟仓全部持仓（T+1 锁定或跌停卖不出部分下轮优先补卖）"
+    },
+    "is_exec": false,
+    "exec_kind": null,
+    "exec_action": null,
+    "is_main": false,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "ascend",
+    "short_name": "华为昇腾",
+    "name": "华为昇腾与国产算力生态",
+    "action": "保持观察",
+    "reason": "L2趋势跟踪（A73/B71/C70，本轮超额+19.2%）：已持有可跟踪，新开仓不追高",
+    "A": 72.91,
+    "B": 71.12,
+    "C": 70.4,
+    "sweet_score": 62.1,
+    "total_score": 71.5,
+    "stage": "L2趋势跟踪",
+    "grade": "趋势进行中（不追高，等分歧回踩）",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "000034",
+       "name": "神州数码",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 22.36,
+       "chg_pct": 5.17,
+       "ret5_pct": 0.45,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.42,
+       "turnover_pct": 7.06,
+       "float_mcap_yi": 189.87,
+       "amount_yi": 13.28,
+       "reason": "神州鲲泰服务器与昇腾生态重要分销/整机伙伴，12月31日涨5.17%",
+       "pick_score": 84.315
+      },
+      {
+       "code": "002261",
+       "name": "拓维信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 88,
+       "close": 23.57,
+       "chg_pct": 5.7,
+       "ret5_pct": -0.59,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.85,
+       "turnover_pct": 10.46,
+       "float_mcap_yi": 270.14,
+       "amount_yi": 28.05,
+       "reason": "华为昇腾/鲲鹏软硬一体核心伙伴，12月31日涨5.70%、量比1.44",
+       "pick_score": 83.351
+      }
+     ],
+     "mid": [
+      {
+       "code": "688629",
+       "name": "华丰科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 115.21,
+       "chg_pct": -0.69,
+       "ret5_pct": 7.42,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -2.44,
+       "turnover_pct": 5.5,
+       "float_mcap_yi": 539.48,
+       "amount_yi": 29.3,
+       "reason": "昇腾高速连接器/线模组核心受益标的（本轮机构趋势龙头，11/27~12/16 +43%）",
+       "pick_score": 91.706
+      },
+      {
+       "code": "688041",
+       "name": "海光信息",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 82,
+       "close": 192.2,
+       "chg_pct": 0.87,
+       "ret5_pct": 5.12,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.71,
+       "turnover_pct": 0.96,
+       "float_mcap_yi": 4466.38,
+       "amount_yi": 42.28,
+       "reason": "国产CPU/DCU龙头（4466亿流通市值），国产替代大方向中军，与昇腾同向共振",
+       "pick_score": 86.816
+      }
+     ],
+     "follow": [
+      {
+       "code": "300339",
+       "name": "润和软件",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 34.34,
+       "chg_pct": 5.27,
+       "ret5_pct": -0.17,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.67,
+       "turnover_pct": 5.53,
+       "float_mcap_yi": 267.06,
+       "amount_yi": 14.66,
+       "reason": "昇腾与鸿蒙软件生态核心标的，12月31日涨5.27%",
+       "pick_score": 80.83
+      },
+      {
+       "code": "301236",
+       "name": "软通动力",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 82,
+       "close": 32.85,
+       "chg_pct": 3.3,
+       "ret5_pct": -2.38,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.66,
+       "turnover_pct": 2.38,
+       "float_mcap_yi": 285.12,
+       "amount_yi": 6.76,
+       "reason": "昇腾/鸿蒙生态软件与计算产品服务商，12月31日涨3.30%",
+       "pick_score": 79.82
+      }
+     ]
+    },
+    "six_codes": [
+     "000034",
+     "002261",
+     "688629",
+     "688041",
+     "300339",
+     "301236"
+    ],
+    "stock_board_names": {
+     "core": "神州数码、拓维信息",
+     "mid": "华丰科技、海光信息",
+     "follow": "润和软件、软通动力"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "000034",
+       "name": "神州数码",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002261",
+       "name": "拓维信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "688629",
+       "name": "华丰科技",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "688041",
+       "name": "海光信息",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300339",
+       "name": "润和软件",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "301236",
+       "name": "软通动力",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "保持观察：当日不入场（不新开仓、不加仓；未触发退出的既有持仓继续跟踪）"
+    },
+    "is_exec": false,
+    "exec_kind": null,
+    "exec_action": null,
+    "is_main": false,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "cro_bd",
+    "short_name": "医药BD / AI4S",
+    "name": "创新药BD与AI4S医药上游",
+    "action": "保持观察",
+    "reason": "禁新开/观望条件生效（三轴未共振（继续观察）），不入场",
+    "A": 64.92,
+    "B": 66.47,
+    "C": 64.52,
+    "sweet_score": 55.1,
+    "total_score": 65.2,
+    "stage": "观察未达标",
+    "grade": "三轴未共振（继续观察）",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [],
+    "warnings": [],
+    "picks": {
+     "core": [
+      {
+       "code": "688222",
+       "name": "成都先导",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 95,
+       "close": 34.71,
+       "chg_pct": 5.66,
+       "ret5_pct": -0.06,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.76,
+       "turnover_pct": 3.81,
+       "float_mcap_yi": 139.25,
+       "amount_yi": 5.22,
+       "reason": "与辉瑞合作直接当事方（DEL+TPD平台），12月31日涨5.66%（12/23公告首日反应需单独回看）",
+       "pick_score": 88.134
+      },
+      {
+       "code": "688105",
+       "name": "诺唯赞",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 78,
+       "close": 22.0,
+       "chg_pct": 11.96,
+       "ret5_pct": 7.06,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.1,
+       "turnover_pct": 2.48,
+       "float_mcap_yi": 113.74,
+       "amount_yi": 2.74,
+       "reason": "生命科学上游分子试剂龙头，AI4S与研发上游需求传导，12月31日涨11.96%、量比2.33领涨扩散",
+       "pick_score": 82.942
+      }
+     ],
+     "mid": [
+      {
+       "code": "603259",
+       "name": "药明康德",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 82,
+       "close": 162.49,
+       "chg_pct": 3.03,
+       "ret5_pct": 3.59,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.18,
+       "turnover_pct": 1.12,
+       "float_mcap_yi": 4018.83,
+       "amount_yi": 44.44,
+       "reason": "全球一体化CXO绝对中军（流通市值超4000亿），12月31日涨3.03%",
+       "pick_score": 86.11
+      },
+      {
+       "code": "300759",
+       "name": "康龙化成",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 80,
+       "close": 49.89,
+       "chg_pct": 3.36,
+       "ret5_pct": 2.8,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.52,
+       "turnover_pct": 1.91,
+       "float_mcap_yi": 708.45,
+       "amount_yi": 13.34,
+       "reason": "一体化CRO/CDMO中军，12月31日涨3.36%",
+       "pick_score": 84.368
+      }
+     ],
+     "follow": [
+      {
+       "code": "301080",
+       "name": "百普赛斯",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 96.61,
+       "chg_pct": 7.63,
+       "ret5_pct": 4.73,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.03,
+       "turnover_pct": 10.61,
+       "float_mcap_yi": 122.54,
+       "amount_yi": 12.71,
+       "reason": "重组蛋白试剂标的，12月31日涨7.63%（同时属波段追踪底池，可交叉对照）",
+       "pick_score": 81.529
+      },
+      {
+       "code": "688131",
+       "name": "皓元医药",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 105.97,
+       "chg_pct": 5.02,
+       "ret5_pct": -0.78,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.95,
+       "turnover_pct": 3.05,
+       "float_mcap_yi": 225.96,
+       "amount_yi": 6.8,
+       "reason": "分子砌块与试剂供应商，12月31日涨5.02%",
+       "pick_score": 80.22
+      }
+     ]
+    },
+    "six_codes": [
+     "688222",
+     "688105",
+     "603259",
+     "300759",
+     "301080",
+     "688131"
+    ],
+    "stock_board_names": {
+     "core": "成都先导、诺唯赞",
+     "mid": "药明康德、康龙化成",
+     "follow": "百普赛斯、皓元医药"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "688222",
+       "name": "成都先导",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "688105",
+       "name": "诺唯赞",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "603259",
+       "name": "药明康德",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300759",
+       "name": "康龙化成",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "301080",
+       "name": "百普赛斯",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "688131",
+       "name": "皓元医药",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "保持观察：当日不入场（不新开仓、不加仓；未触发退出的既有持仓继续跟踪）"
+    },
+    "is_exec": false,
+    "exec_kind": null,
+    "exec_action": null,
+    "is_main": false,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "cyber_pqc",
+    "short_name": "网安 / 抗量子",
+    "name": "网络安全与抗量子密码（PQC）",
+    "action": "保持观察",
+    "reason": "L1阶段但强度/承接/位置未达轻仓线（右侧强确认·追高性价比一般，A64/B40/C89，C4=93），保持观察",
+    "A": 63.98,
+    "B": 40.04,
+    "C": 89.11,
+    "sweet_score": 50.1,
+    "total_score": 65.6,
+    "stage": "L1启动确认",
+    "grade": "右侧强确认·追高性价比一般",
+    "is_sweet": false,
+    "no_new_buy": false,
+    "gates": [],
+    "warnings": [
+     "情绪梯队较高：最高 3 连板，涨停 9 只（炸板率 10.0%），次日重点看分歧承接而非竞价追高。",
+     "盘面强但业绩传导偏弱（transmission 53）：上涨更多由预期/情绪驱动，需防财报或标准节点证伪。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "688489",
+       "name": "三未信安",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 95,
+       "close": 73.68,
+       "chg_pct": 16.05,
+       "ret5_pct": 29.67,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 3.95,
+       "turnover_pct": 13.75,
+       "float_mcap_yi": 123.99,
+       "amount_yi": 15.8,
+       "reason": "商用密码产品纯度最高之一，此前公告PQC产品收入百万元级，12月31日盘中创新高",
+       "pick_score": 71.33
+      },
+      {
+       "code": "688023",
+       "name": "安恒信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 82,
+       "close": 72.6,
+       "chg_pct": 19.04,
+       "ret5_pct": 28.5,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 4.38,
+       "turnover_pct": 17.95,
+       "float_mcap_yi": 74.03,
+       "amount_yi": 12.47,
+       "reason": "数据安全与AI安全核心厂商，12月31日涨19.04%",
+       "pick_score": 64.7
+      }
+     ],
+     "mid": [
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 92,
+       "close": 33.04,
+       "chg_pct": 5.9,
+       "ret5_pct": 21.69,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.71,
+       "turnover_pct": 19.01,
+       "float_mcap_yi": 279.22,
+       "amount_yi": 52.23,
+       "reason": "中电科旗下密码国家队，市值与产业地位兼具的中军（公司提示PQC尚未产生业务收入）",
+       "pick_score": 76.238
+      },
+      {
+       "code": "300454",
+       "name": "深信服",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 85,
+       "close": 205.99,
+       "chg_pct": 15.66,
+       "ret5_pct": 31.83,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.13,
+       "turnover_pct": 10.62,
+       "float_mcap_yi": 593.25,
+       "amount_yi": 59.53,
+       "reason": "企业安全与云计算龙头，机构容量大，12月31日放量涨15.66%（中军强确认锚）",
+       "pick_score": 67.5
+      }
+     ],
+     "follow": [
+      {
+       "code": "300579",
+       "name": "数字认证",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 34.3,
+       "chg_pct": 11.44,
+       "ret5_pct": 21.63,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 1.43,
+       "turnover_pct": 13.79,
+       "float_mcap_yi": 90.14,
+       "amount_yi": 12.09,
+       "reason": "电子认证、密码应用与安全服务，12月31日涨11.44%",
+       "pick_score": 60.432
+      },
+      {
+       "code": "300369",
+       "name": "绿盟科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 19.75,
+       "chg_pct": 13.9,
+       "ret5_pct": 30.88,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.63,
+       "turnover_pct": 18.7,
+       "float_mcap_yi": 161.78,
+       "amount_yi": 28.84,
+       "reason": "网络安全与AI安全服务商，三季报营收增长、减亏（中信建投周报提及）",
+       "pick_score": 60.0
+      }
+     ]
+    },
+    "six_codes": [
+     "688489",
+     "688023",
+     "002268",
+     "300454",
+     "300579",
+     "300369"
+    ],
+    "stock_board_names": {
+     "core": "三未信安、安恒信息",
+     "mid": "电科网安、深信服",
+     "follow": "数字认证、绿盟科技"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "688489",
+       "name": "三未信安",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "688023",
+       "name": "安恒信息",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300454",
+       "name": "深信服",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300579",
+       "name": "数字认证",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300369",
+       "name": "绿盟科技",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "保持观察：当日不入场（不新开仓、不加仓；未触发退出的既有持仓继续跟踪）"
+    },
+    "is_exec": false,
+    "exec_kind": null,
+    "exec_action": null,
+    "is_main": false,
+    "held_sleeves": [],
+    "held_in_sim": false
+   },
+   {
+    "theme_id": "airshow",
+    "short_name": "军工 / 航展日历",
+    "name": "航空军工（珠海航展日历兑现样本）",
+    "action": "保持观察",
+    "reason": "禁新开/观望条件生效（旧日历事件已消耗（软阻断）），不入场",
+    "A": 46.08,
+    "B": 67.96,
+    "C": 60.99,
+    "sweet_score": 48.8,
+    "total_score": 57.9,
+    "stage": "观察未达标",
+    "grade": "三轴未共振（继续观察）",
+    "is_sweet": false,
+    "no_new_buy": true,
+    "gates": [
+     "calendar_consumed"
+    ],
+    "warnings": [
+     "盘面强但业绩传导偏弱（transmission 45）：上涨更多由预期/情绪驱动，需防财报或标准节点证伪。"
+    ],
+    "picks": {
+     "core": [
+      {
+       "code": "688297",
+       "name": "中无人机",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 90,
+       "close": 34.03,
+       "chg_pct": 3.47,
+       "ret5_pct": 2.97,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.09,
+       "turnover_pct": 1.59,
+       "float_mcap_yi": 229.7,
+       "amount_yi": 3.61,
+       "reason": "大型无人机主机厂，航展期间披露拟签37亿元销售合同（个别实单代表）",
+       "pick_score": 87.279
+      },
+      {
+       "code": "600316",
+       "name": "洪都航空",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "purity": 85,
+       "close": 28.7,
+       "chg_pct": 3.46,
+       "ret5_pct": 3.27,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.76,
+       "turnover_pct": 1.3,
+       "float_mcap_yi": 205.81,
+       "amount_yi": 2.65,
+       "reason": "教练机与防务航空弹性标的",
+       "pick_score": 84.489
+      }
+     ],
+     "mid": [
+      {
+       "code": "000768",
+       "name": "中航西飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 90,
+       "close": 21.08,
+       "chg_pct": 1.2,
+       "ret5_pct": 4.05,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.24,
+       "turnover_pct": 0.72,
+       "float_mcap_yi": 585.27,
+       "amount_yi": 4.18,
+       "reason": "大中型运输机/轰炸机主机厂中军",
+       "pick_score": 91.568
+      },
+      {
+       "code": "600893",
+       "name": "航发动力",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "purity": 90,
+       "close": 34.83,
+       "chg_pct": 2.11,
+       "ret5_pct": 5.96,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.03,
+       "turnover_pct": 0.7,
+       "float_mcap_yi": 928.26,
+       "amount_yi": 6.47,
+       "reason": "航空发动机总装核心龙头中军",
+       "pick_score": 91.428
+      }
+     ],
+     "follow": [
+      {
+       "code": "600765",
+       "name": "中航重机",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 11.4,
+       "chg_pct": 2.24,
+       "ret5_pct": 4.01,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": 0.09,
+       "turnover_pct": 1.02,
+       "float_mcap_yi": 176.98,
+       "amount_yi": 1.8,
+       "reason": "航空锻铸件核心配套",
+       "pick_score": 82.557
+      },
+      {
+       "code": "300699",
+       "name": "光威复材",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "purity": 80,
+       "close": 20.11,
+       "chg_pct": 2.18,
+       "ret5_pct": 0.3,
+       "is_limit_up": false,
+       "streak": 0,
+       "open_gap_pct": -0.41,
+       "turnover_pct": 0.81,
+       "float_mcap_yi": 165.58,
+       "amount_yi": 1.33,
+       "reason": "碳纤维复合材料军机材料标的",
+       "pick_score": 81.3
+      }
+     ]
+    },
+    "six_codes": [
+     "688297",
+     "600316",
+     "000768",
+     "600893",
+     "600765",
+     "300699"
+    ],
+    "stock_board_names": {
+     "core": "中无人机、洪都航空",
+     "mid": "中航西飞、航发动力",
+     "follow": "中航重机、光威复材"
+    },
+    "plan": {
+     "targets": [
+      {
+       "code": "688297",
+       "name": "中无人机",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600316",
+       "name": "洪都航空",
+       "layer": "core",
+       "layer_label": "弹性核心",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "000768",
+       "name": "中航西飞",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600893",
+       "name": "航发动力",
+       "layer": "mid",
+       "layer_label": "趋势中军",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "600765",
+       "name": "中航重机",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      },
+      {
+       "code": "300699",
+       "name": "光威复材",
+       "layer": "follow",
+       "layer_label": "扩散后排",
+       "target_amt": 0.0,
+       "per_amt": null,
+       "action_text": "不买入（观察）"
+      }
+     ],
+     "sell_all": false,
+     "summary": "保持观察：当日不入场（不新开仓、不加仓；未触发退出的既有持仓继续跟踪）"
+    },
+    "is_exec": false,
+    "exec_kind": null,
+    "exec_action": null,
+    "is_main": false,
+    "held_sleeves": [],
+    "held_in_sim": false
+   }
+  ],
+  "latch_theme_ids": [
+   "data_ai"
+  ],
+  "exec_result": null
+ },
+ "latest_quotes": {
+  "000032": {
+   "price": 11.99,
+   "chg_pct": 3.99,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 12.68,
+   "limit_down": 10.38
+  },
+  "000034": {
+   "price": 22.36,
+   "chg_pct": 5.17,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 23.39,
+   "limit_down": 19.13
+  },
+  "000158": {
+   "price": 16.1,
+   "chg_pct": 9.97,
+   "ts": "2026-12-31 16:14:18",
+   "limit_up": 16.1,
+   "limit_down": 13.18
+  },
+  "000408": {
+   "price": 70.2,
+   "chg_pct": 10.0,
+   "ts": "2026-12-31 16:14:21",
+   "limit_up": 70.2,
+   "limit_down": 57.44
+  },
+  "000630": {
+   "price": 4.59,
+   "chg_pct": 7.75,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 4.69,
+   "limit_down": 3.83
+  },
+  "000713": {
+   "price": 5.14,
+   "chg_pct": 1.38,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 5.58,
+   "limit_down": 4.56
+  },
+  "000737": {
+   "price": 10.05,
+   "chg_pct": 9.96,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 10.05,
+   "limit_down": 8.23
+  },
+  "000768": {
+   "price": 21.08,
+   "chg_pct": 1.2,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 22.91,
+   "limit_down": 18.75
+  },
+  "000792": {
+   "price": 24.96,
+   "chg_pct": 3.61,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 26.5,
+   "limit_down": 21.68
+  },
+  "000833": {
+   "price": 15.05,
+   "chg_pct": 1.42,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 16.32,
+   "limit_down": 13.36
+  },
+  "000878": {
+   "price": 13.14,
+   "chg_pct": 7.35,
+   "ts": "2026-12-31 16:14:21",
+   "limit_up": 13.46,
+   "limit_down": 11.02
+  },
+  "000902": {
+   "price": 15.5,
+   "chg_pct": -0.06,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 17.06,
+   "limit_down": 13.96
+  },
+  "000923": {
+   "price": 13.72,
+   "chg_pct": 8.72,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 13.88,
+   "limit_down": 11.36
+  },
+  "000938": {
+   "price": 27.9,
+   "chg_pct": 10.02,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 27.9,
+   "limit_down": 22.82
+  },
+  "000977": {
+   "price": 46.58,
+   "chg_pct": 4.11,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 49.21,
+   "limit_down": 40.27
+  },
+  "000988": {
+   "price": 59.58,
+   "chg_pct": 1.86,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 64.34,
+   "limit_down": 52.64
+  },
+  "000998": {
+   "price": 8.06,
+   "chg_pct": 0.75,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 8.8,
+   "limit_down": 7.2
+  },
+  "002041": {
+   "price": 8.95,
+   "chg_pct": 1.24,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 9.72,
+   "limit_down": 7.96
+  },
+  "002074": {
+   "price": 21.76,
+   "chg_pct": 3.03,
+   "ts": "2026-12-31 16:14:42",
+   "limit_up": 23.23,
+   "limit_down": 19.01
+  },
+  "002179": {
+   "price": 35.61,
+   "chg_pct": 1.16,
+   "ts": "2026-12-31 16:14:39",
+   "limit_up": 38.72,
+   "limit_down": 31.68
+  },
+  "002212": {
+   "price": 11.47,
+   "chg_pct": 9.97,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 11.47,
+   "limit_down": 9.39
+  },
+  "002230": {
+   "price": 36.99,
+   "chg_pct": 5.32,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 38.63,
+   "limit_down": 31.61
+  },
+  "002261": {
+   "price": 23.57,
+   "chg_pct": 5.7,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 24.53,
+   "limit_down": 20.07
+  },
+  "002265": {
+   "price": 19.1,
+   "chg_pct": 3.58,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 20.28,
+   "limit_down": 16.6
+  },
+  "002268": {
+   "price": 33.04,
+   "chg_pct": 5.9,
+   "ts": "2026-12-31 16:14:48",
+   "limit_up": 34.32,
+   "limit_down": 28.08
+  },
+  "002281": {
+   "price": 90.53,
+   "chg_pct": 1.49,
+   "ts": "2026-12-31 16:14:39",
+   "limit_up": 98.12,
+   "limit_down": 80.28
+  },
+  "002385": {
+   "price": 2.79,
+   "chg_pct": 1.45,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 3.03,
+   "limit_down": 2.48
+  },
+  "002389": {
+   "price": 17.26,
+   "chg_pct": 0.41,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 18.91,
+   "limit_down": 15.47
+  },
+  "002407": {
+   "price": 19.04,
+   "chg_pct": 1.82,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 20.57,
+   "limit_down": 16.83
+  },
+  "002439": {
+   "price": 22.82,
+   "chg_pct": 7.14,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 23.43,
+   "limit_down": 19.17
+  },
+  "002460": {
+   "price": 33.49,
+   "chg_pct": 2.35,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 35.99,
+   "limit_down": 29.45
+  },
+  "002466": {
+   "price": 31.92,
+   "chg_pct": 2.6,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 34.22,
+   "limit_down": 28.0
+  },
+  "002594": {
+   "price": 78.59,
+   "chg_pct": 0.85,
+   "ts": "2026-12-31 16:14:33",
+   "limit_up": 85.72,
+   "limit_down": 70.14
+  },
+  "002709": {
+   "price": 25.34,
+   "chg_pct": -1.09,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 28.18,
+   "limit_down": 23.06
+  },
+  "002812": {
+   "price": 43.38,
+   "chg_pct": 0.21,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 47.62,
+   "limit_down": 38.96
+  },
+  "002821": {
+   "price": 135.4,
+   "chg_pct": 5.74,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 140.86,
+   "limit_down": 115.25
+  },
+  "002850": {
+   "price": 189.22,
+   "chg_pct": 8.75,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 191.4,
+   "limit_down": 156.6
+  },
+  "002912": {
+   "price": 31.28,
+   "chg_pct": 9.99,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 31.28,
+   "limit_down": 25.6
+  },
+  "003029": {
+   "price": 31.42,
+   "chg_pct": 10.01,
+   "ts": "2026-12-31 16:15:00",
+   "limit_up": 31.42,
+   "limit_down": 25.7
+  },
+  "300014": {
+   "price": 41.44,
+   "chg_pct": 1.02,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 49.22,
+   "limit_down": 32.82
+  },
+  "300149": {
+   "price": 8.04,
+   "chg_pct": 2.81,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 9.38,
+   "limit_down": 6.26
+  },
+  "300229": {
+   "price": 14.72,
+   "chg_pct": 9.93,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 16.07,
+   "limit_down": 10.71
+  },
+  "300308": {
+   "price": 364.79,
+   "chg_pct": -0.94,
+   "ts": "2026-12-31 16:14:33",
+   "limit_up": 441.9,
+   "limit_down": 294.6
+  },
+  "300339": {
+   "price": 34.34,
+   "chg_pct": 5.27,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 39.14,
+   "limit_down": 26.1
+  },
+  "300347": {
+   "price": 41.92,
+   "chg_pct": 2.69,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 48.98,
+   "limit_down": 32.66
+  },
+  "300364": {
+   "price": 21.21,
+   "chg_pct": 3.21,
+   "ts": "2026-12-31 16:14:42",
+   "limit_up": 24.66,
+   "limit_down": 16.44
+  },
+  "300369": {
+   "price": 19.75,
+   "chg_pct": 13.9,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 20.81,
+   "limit_down": 13.87
+  },
+  "300394": {
+   "price": 126.57,
+   "chg_pct": -1.27,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 153.84,
+   "limit_down": 102.56
+  },
+  "300454": {
+   "price": 205.99,
+   "chg_pct": 15.66,
+   "ts": "2026-12-31 16:14:33",
+   "limit_up": 213.72,
+   "limit_down": 142.48
+  },
+  "300502": {
+   "price": 153.7,
+   "chg_pct": -1.1,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 186.49,
+   "limit_down": 124.33
+  },
+  "300548": {
+   "price": 98.44,
+   "chg_pct": -0.36,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 118.56,
+   "limit_down": 79.04
+  },
+  "300570": {
+   "price": 100.55,
+   "chg_pct": -1.66,
+   "ts": "2026-12-31 16:14:33",
+   "limit_up": 122.7,
+   "limit_down": 81.8
+  },
+  "300579": {
+   "price": 34.3,
+   "chg_pct": 11.44,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 36.94,
+   "limit_down": 24.62
+  },
+  "300674": {
+   "price": 24.4,
+   "chg_pct": 6.78,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 27.42,
+   "limit_down": 18.28
+  },
+  "300699": {
+   "price": 20.11,
+   "chg_pct": 2.18,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 23.62,
+   "limit_down": 15.74
+  },
+  "300725": {
+   "price": 39.18,
+   "chg_pct": 3.71,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 45.34,
+   "limit_down": 30.22
+  },
+  "300750": {
+   "price": 214.77,
+   "chg_pct": -0.5,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 259.02,
+   "limit_down": 172.68
+  },
+  "300759": {
+   "price": 49.89,
+   "chg_pct": 3.36,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 57.92,
+   "limit_down": 38.62
+  },
+  "300766": {
+   "price": 20.7,
+   "chg_pct": 5.5,
+   "ts": "2026-12-31 16:14:42",
+   "limit_up": 23.54,
+   "limit_down": 15.7
+  },
+  "300768": {
+   "price": 25.13,
+   "chg_pct": 20.01,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 25.13,
+   "limit_down": 16.75
+  },
+  "300810": {
+   "price": 17.77,
+   "chg_pct": 3.31,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 20.64,
+   "limit_down": 13.76
+  },
+  "301018": {
+   "price": 54.68,
+   "chg_pct": 2.36,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 64.1,
+   "limit_down": 42.74
+  },
+  "301080": {
+   "price": 96.61,
+   "chg_pct": 7.63,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 107.71,
+   "limit_down": 71.81
+  },
+  "301205": {
+   "price": 99.21,
+   "chg_pct": -0.23,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 119.33,
+   "limit_down": 79.55
+  },
+  "301230": {
+   "price": 27.1,
+   "chg_pct": 4.63,
+   "ts": "2026-12-31 16:14:21",
+   "limit_up": 31.08,
+   "limit_down": 20.72
+  },
+  "301236": {
+   "price": 32.85,
+   "chg_pct": 3.3,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 38.16,
+   "limit_down": 25.44
+  },
+  "301316": {
+   "price": 43.47,
+   "chg_pct": 2.72,
+   "ts": "2026-12-31 16:14:15",
+   "limit_up": 50.78,
+   "limit_down": 33.86
+  },
+  "301358": {
+   "price": 42.01,
+   "chg_pct": 0.99,
+   "ts": "2026-12-31 16:14:30",
+   "limit_up": 49.92,
+   "limit_down": 33.28
+  },
+  "600096": {
+   "price": 28.15,
+   "chg_pct": -0.07,
+   "ts": "2026-12-31 16:14:59",
+   "limit_up": 30.99,
+   "limit_down": 25.35
+  },
+  "600141": {
+   "price": 21.56,
+   "chg_pct": 0.33,
+   "ts": "2026-12-31 16:14:52",
+   "limit_up": 23.64,
+   "limit_down": 19.34
+  },
+  "600198": {
+   "price": 7.23,
+   "chg_pct": 7.27,
+   "ts": "2026-12-31 16:14:50",
+   "limit_up": 7.41,
+   "limit_down": 6.07
+  },
+  "600313": {
+   "price": 5.94,
+   "chg_pct": 1.54,
+   "ts": "2026-12-31 16:14:46",
+   "limit_up": 6.44,
+   "limit_down": 5.27
+  },
+  "600316": {
+   "price": 28.7,
+   "chg_pct": 3.46,
+   "ts": "2026-12-31 16:14:53",
+   "limit_up": 30.51,
+   "limit_down": 24.97
+  },
+  "600354": {
+   "price": 6.83,
+   "chg_pct": 2.86,
+   "ts": "2026-12-31 16:14:48",
+   "limit_up": 7.3,
+   "limit_down": 5.98
+  },
+  "600362": {
+   "price": 31.28,
+   "chg_pct": 9.56,
+   "ts": "2026-12-31 16:14:36",
+   "limit_up": 31.41,
+   "limit_down": 25.7
+  },
+  "600371": {
+   "price": 11.06,
+   "chg_pct": 1.28,
+   "ts": "2026-12-31 16:14:36",
+   "limit_up": 12.01,
+   "limit_down": 9.83
+  },
+  "600372": {
+   "price": 10.94,
+   "chg_pct": 1.86,
+   "ts": "2026-12-31 16:14:36",
+   "limit_up": 11.81,
+   "limit_down": 9.67
+  },
+  "600486": {
+   "price": 55.05,
+   "chg_pct": 1.36,
+   "ts": "2026-12-31 16:14:38",
+   "limit_up": 59.74,
+   "limit_down": 48.88
+  },
+  "600570": {
+   "price": 26.34,
+   "chg_pct": 5.61,
+   "ts": "2026-12-31 16:14:58",
+   "limit_up": 27.43,
+   "limit_down": 22.45
+  },
+  "600598": {
+   "price": 14.9,
+   "chg_pct": 1.36,
+   "ts": "2026-12-31 16:14:48",
+   "limit_up": 16.17,
+   "limit_down": 13.23
+  },
+  "600602": {
+   "price": 15.22,
+   "chg_pct": 6.21,
+   "ts": "2026-12-31 16:14:57",
+   "limit_up": 15.76,
+   "limit_down": 12.9
+  },
+  "600711": {
+   "price": 8.22,
+   "chg_pct": 8.73,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 8.32,
+   "limit_down": 6.8
+  },
+  "600737": {
+   "price": 11.79,
+   "chg_pct": 0.34,
+   "ts": "2026-12-31 16:14:55",
+   "limit_up": 12.93,
+   "limit_down": 10.58
+  },
+  "600760": {
+   "price": 45.46,
+   "chg_pct": 2.3,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 48.88,
+   "limit_down": 40.0
+  },
+  "600764": {
+   "price": 15.18,
+   "chg_pct": 1.4,
+   "ts": "2026-12-31 16:14:35",
+   "limit_up": 16.47,
+   "limit_down": 13.47
+  },
+  "600765": {
+   "price": 11.4,
+   "chg_pct": 2.24,
+   "ts": "2026-12-31 16:14:57",
+   "limit_up": 12.27,
+   "limit_down": 10.04
+  },
+  "600893": {
+   "price": 34.83,
+   "chg_pct": 2.11,
+   "ts": "2026-12-31 16:14:48",
+   "limit_up": 37.52,
+   "limit_down": 30.7
+  },
+  "601118": {
+   "price": 5.39,
+   "chg_pct": -1.28,
+   "ts": "2026-12-31 16:14:55",
+   "limit_up": 6.01,
+   "limit_down": 4.91
+  },
+  "601138": {
+   "price": 35.58,
+   "chg_pct": 1.11,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 38.71,
+   "limit_down": 31.67
+  },
+  "601168": {
+   "price": 28.18,
+   "chg_pct": 9.99,
+   "ts": "2026-12-31 16:14:57",
+   "limit_up": 28.18,
+   "limit_down": 23.06
+  },
+  "601360": {
+   "price": 11.04,
+   "chg_pct": 9.96,
+   "ts": "2026-12-31 16:14:59",
+   "limit_up": 11.04,
+   "limit_down": 9.04
+  },
+  "601858": {
+   "price": 18.43,
+   "chg_pct": 1.71,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 19.93,
+   "limit_down": 16.31
+  },
+  "601899": {
+   "price": 27.05,
+   "chg_pct": 8.9,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 27.32,
+   "limit_down": 22.36
+  },
+  "601952": {
+   "price": 8.26,
+   "chg_pct": 0.61,
+   "ts": "2026-12-31 16:14:53",
+   "limit_up": 9.03,
+   "limit_down": 7.39
+  },
+  "603000": {
+   "price": 16.88,
+   "chg_pct": 5.76,
+   "ts": "2026-12-31 16:14:47",
+   "limit_up": 17.56,
+   "limit_down": 14.36
+  },
+  "603019": {
+   "price": 82.52,
+   "chg_pct": 2.76,
+   "ts": "2026-12-31 16:14:42",
+   "limit_up": 88.33,
+   "limit_down": 72.27
+  },
+  "603026": {
+   "price": 48.94,
+   "chg_pct": 1.22,
+   "ts": "2026-12-31 16:14:43",
+   "limit_up": 53.19,
+   "limit_down": 43.52
+  },
+  "603083": {
+   "price": 82.3,
+   "chg_pct": 1.08,
+   "ts": "2026-12-31 16:14:57",
+   "limit_up": 89.56,
+   "limit_down": 73.28
+  },
+  "603127": {
+   "price": 38.58,
+   "chg_pct": 2.33,
+   "ts": "2026-12-31 16:14:56",
+   "limit_up": 41.47,
+   "limit_down": 33.93
+  },
+  "603138": {
+   "price": 17.41,
+   "chg_pct": 9.98,
+   "ts": "2026-12-31 16:14:53",
+   "limit_up": 17.41,
+   "limit_down": 14.25
+  },
+  "603232": {
+   "price": 28.18,
+   "chg_pct": 9.99,
+   "ts": "2026-12-31 16:14:44",
+   "limit_up": 28.18,
+   "limit_down": 23.06
+  },
+  "603259": {
+   "price": 162.49,
+   "chg_pct": 3.03,
+   "ts": "2026-12-31 16:14:49",
+   "limit_up": 173.48,
+   "limit_down": 141.94
+  },
+  "603496": {
+   "price": 23.49,
+   "chg_pct": 10.02,
+   "ts": "2026-12-31 16:14:40",
+   "limit_up": 23.49,
+   "limit_down": 19.22
+  },
+  "603659": {
+   "price": 18.8,
+   "chg_pct": 1.02,
+   "ts": "2026-12-31 16:14:41",
+   "limit_up": 20.47,
+   "limit_down": 16.75
+  },
+  "603888": {
+   "price": 16.68,
+   "chg_pct": 3.99,
+   "ts": "2026-12-31 16:14:55",
+   "limit_up": 17.64,
+   "limit_down": 14.44
+  },
+  "603906": {
+   "price": 17.26,
+   "chg_pct": 1.23,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 18.76,
+   "limit_down": 15.35
+  },
+  "603979": {
+   "price": 49.91,
+   "chg_pct": 10.01,
+   "ts": "2026-12-31 16:14:44",
+   "limit_up": 49.91,
+   "limit_down": 40.83
+  },
+  "603993": {
+   "price": 13.38,
+   "chg_pct": 10.03,
+   "ts": "2026-12-31 16:14:53",
+   "limit_up": 13.38,
+   "limit_down": 10.94
+  },
+  "688023": {
+   "price": 72.6,
+   "chg_pct": 19.04,
+   "ts": "2026-12-31 16:14:43",
+   "limit_up": 73.19,
+   "limit_down": 48.79
+  },
+  "688027": {
+   "price": 394.91,
+   "chg_pct": 7.06,
+   "ts": "2026-12-31 16:14:52",
+   "limit_up": 442.64,
+   "limit_down": 295.1
+  },
+  "688030": {
+   "price": 28.34,
+   "chg_pct": 19.98,
+   "ts": "2026-12-31 16:14:45",
+   "limit_up": 28.34,
+   "limit_down": 18.9
+  },
+  "688031": {
+   "price": 66.72,
+   "chg_pct": 20.0,
+   "ts": "2026-12-31 16:14:34",
+   "limit_up": 66.72,
+   "limit_down": 44.48
+  },
+  "688041": {
+   "price": 192.2,
+   "chg_pct": 0.87,
+   "ts": "2026-12-31 16:14:58",
+   "limit_up": 228.66,
+   "limit_down": 152.44
+  },
+  "688048": {
+   "price": 110.15,
+   "chg_pct": -0.2,
+   "ts": "2026-12-31 16:14:50",
+   "limit_up": 132.44,
+   "limit_down": 88.3
+  },
+  "688105": {
+   "price": 22.0,
+   "chg_pct": 11.96,
+   "ts": "2026-12-31 16:14:43",
+   "limit_up": 23.58,
+   "limit_down": 15.72
+  },
+  "688111": {
+   "price": 217.35,
+   "chg_pct": 2.93,
+   "ts": "2026-12-31 16:14:32",
+   "limit_up": 253.4,
+   "limit_down": 168.94
+  },
+  "688131": {
+   "price": 105.97,
+   "chg_pct": 5.02,
+   "ts": "2026-12-31 16:14:56",
+   "limit_up": 121.08,
+   "limit_down": 80.72
+  },
+  "688137": {
+   "price": 115.8,
+   "chg_pct": 5.47,
+   "ts": "2026-12-31 16:14:42",
+   "limit_up": 131.75,
+   "limit_down": 87.83
+  },
+  "688202": {
+   "price": 74.54,
+   "chg_pct": 3.54,
+   "ts": "2026-12-31 16:14:59",
+   "limit_up": 86.39,
+   "limit_down": 57.59
+  },
+  "688222": {
+   "price": 34.71,
+   "chg_pct": 5.66,
+   "ts": "2026-12-31 16:14:54",
+   "limit_up": 39.42,
+   "limit_down": 26.28
+  },
+  "688239": {
+   "price": 39.65,
+   "chg_pct": 2.85,
+   "ts": "2026-12-31 16:14:52",
+   "limit_up": 46.26,
+   "limit_down": 30.84
+  },
+  "688262": {
+   "price": 37.88,
+   "chg_pct": 19.99,
+   "ts": "2026-12-31 16:14:59",
+   "limit_up": 37.88,
+   "limit_down": 25.26
+  },
+  "688297": {
+   "price": 34.03,
+   "chg_pct": 3.47,
+   "ts": "2026-12-31 16:14:57",
+   "limit_up": 39.47,
+   "limit_down": 26.31
+  },
+  "688313": {
+   "price": 76.5,
+   "chg_pct": -0.52,
+   "ts": "2026-12-31 16:14:44",
+   "limit_up": 92.28,
+   "limit_down": 61.52
+  },
+  "688489": {
+   "price": 73.68,
+   "chg_pct": 16.05,
+   "ts": "2026-12-31 16:14:52",
+   "limit_up": 76.19,
+   "limit_down": 50.79
+  },
+  "688498": {
+   "price": 700.06,
+   "chg_pct": 1.21,
+   "ts": "2026-12-31 16:14:59",
+   "limit_up": 830.04,
+   "limit_down": 553.36
+  },
+  "688561": {
+   "price": 47.45,
+   "chg_pct": 20.01,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 47.45,
+   "limit_down": 31.63
+  },
+  "688629": {
+   "price": 115.21,
+   "chg_pct": -0.69,
+   "ts": "2026-12-31 16:14:51",
+   "limit_up": 139.21,
+   "limit_down": 92.81
+  },
+  "688692": {
+   "price": 252.01,
+   "chg_pct": 19.03,
+   "ts": "2026-12-31 16:14:56",
+   "limit_up": 254.06,
+   "limit_down": 169.38
+  },
+  "688787": {
+   "price": 96.66,
+   "chg_pct": 3.25,
+   "ts": "2026-12-31 16:14:53",
+   "limit_up": 112.34,
+   "limit_down": 74.9
+  }
+ },
+ "updated_at": "2027-01-02 22:02:51",
+ "price_as_of_label": "2026-12-31 最近交易日收盘",
+ "quote_ts_sample": "2026-12-31 16:15:00",
+ "last_tick": {
+  "slot_label": "15:00收盘",
+  "ts": "2026-12-31 15:00:00",
+  "signal_id": "2026-12-31_close",
+  "action": "重仓入场",
+  "summary": "重仓入场：成交买入 6 笔 / 5,990,204 元",
+  "ok": true
+ },
+ "last_error": null,
+ "price_label_for_preview": "2026-12-31 最近交易日收盘",
+ "next_refresh": {
+  "next_date": "2027-01-04",
+  "next_slot": "09:25",
+  "next_ts": "2027-01-04 09:25:00",
+  "text": "2027-01-04 09:25（约 86小时26分00秒后）",
+  "epoch": 1799025900,
+  "is_today": false
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "meta": {
+  "updated": "2026-12-31",
+  "rules": [
+   "只收录外部信息/政策/订单/商品与气候事实催化，绝不把A股板块涨幅当催化喂进A轴（盘面表现只进C轴，防止动量双重计分）。",
+   "publish_time 一律指「投资者首次可公开获知的时间」（而非文件内部签署日）：跨时区政策以A股权威媒体公开报道时刻为准；仅有日期无精确时分的时间统一按当日15:00保守处理，意味着只能用于当日收盘信号、次日开盘交易。",
+   "is_rehash=true 表示旧闻二次报道/同政策解读，参与证据加权但不刷新 fresh 新鲜度分。",
+   "polarity=-1 为风险提示/证伪/监管降温类信息，按 penalty 拉低催化增量 delta 与业绩传导 transmission，防只挑利好。",
+   "首轮种子数据 capture_mode=backfill_research，来源URL均来自公开检索原文；今后对话口令新增信息写 capture_mode=dialogue_curated，自动快讯归档写 capture_mode=live_archive。"
+  ]
+ },
+ "catalysts": [
+  {
+   "id": "air_00",
+   "theme_id": "airshow",
+   "title": "官方确认第十六届中国航展于2026年12月7日至13日在珠海举行（展期提前50天明确公布）",
+   "summary": "央广网报道：第十六届中国航展将于12月7日至13日在广东珠海举行，门票自10月19日起分8个批次开售。展期属于提前数月公开的确定日历信息，非临时突发增量消息。",
+   "source": "央广网",
+   "url": "http://news.cnr.cn/native/gd/20261017/t20261017_527844426.shtml",
+   "publish_time": "2026-10-17 07:40",
+   "kind": "calendar",
+   "stage": "即将发生",
+   "polarity": 1,
+   "importance": 0.8,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 96,
+    "delta": 42,
+    "transmission": 50
+   },
+   "note": "确定性高但增量低（delta 42），符合日历事件特征。"
+  },
+  {
+   "id": "cp_01",
+   "theme_id": "cyber_pqc",
+   "title": "海外机构加速PQC迁移与NSA安全系统切换呼吁",
+   "summary": "美国ONCD/NSA/CISA发布声明要求国家安全系统立即加速向后量子密码迁移，亚马逊、苹果、谷歌、微软等八家科技公司联名支持加快NIST PQC标准迁移；Anthropic格密码研究引发密码体系有效服役周期重估。",
+   "source": "新浪财经转载AI+安全行业点评（引NSA/ONCD等公开声明）",
+   "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/industry/rptid/849878728241/index.phtml",
+   "publish_time": "2026-12-02",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 88,
+    "delta": 80,
+    "transmission": 45
+   },
+   "note": "产业议程级别高，但当前距离A股公司利润兑现传导链条长（transmission 45）。"
+  },
+  {
+   "id": "cp_02",
+   "theme_id": "cyber_pqc",
+   "title": "首批PQC概念股密集发布风险提示公告：收入极小或未产品化",
+   "summary": "大唐电信称抗量子密码芯片仍处预研尚未产品化；格尔软件称业务处市场推广初期收入占比极小；三未信安称PQC收入为百万元级；纬德信息、山石网科称未形成收入，国内抗量子算法标准尚未正式发布。",
+   "source": "证券时报",
+   "url": "https://stcn.com/article/detail/4367869.html",
+   "publish_time": "2026-12-04 21:01",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.85,
+   "penalty": 7,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 96,
+    "delta": 0,
+    "transmission": 28
+   },
+   "note": "公司公告属一手风险证据，直接对冲纯概念炒作的传导预期。"
+  },
+  {
+   "id": "cp_03",
+   "theme_id": "cyber_pqc",
+   "title": "抗量子密码行情降温分化，龙虎榜以游资净买入为主",
+   "summary": "11/27~12/11行情中16只概念股10只登龙虎榜，游资营业部净买入约9.91亿元、机构专用席位净买入约3.09亿元；12月11日16只中12只下跌，上涨集中于少数标的，板块进入结构分化。",
+   "source": "央广网财经（腾讯新闻转载）",
+   "url": "https://view.inews.qq.com/k/20261211A0FA5E00?no-redirect=1",
+   "publish_time": "2026-12-11 19:49",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.7,
+   "penalty": 4,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 85,
+    "delta": 0,
+    "transmission": 35
+   },
+   "note": "资金结构证据提示纯情绪接力占比高。"
+  },
+  {
+   "id": "cp_04",
+   "theme_id": "cyber_pqc",
+   "title": "国安部披露供应链网络攻击 + 数据局行动计划提及密码保护",
+   "summary": "12月20日国家安全部公众号文章披露攻击者利用第三方优化平台漏洞向178家机构官网注入恶意代码；同日国家数据局就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，提出强化密码保护、推动商用密码应用；微软CEO纳德拉发布网络安全长文。",
+   "source": "中国金融信息网（新华财经）",
+   "url": "https://m.cnfin.com/gs-lb/zixun/20261221/4511886_1.html",
+   "publish_time": "2026-12-20",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 92,
+    "delta": 78,
+    "transmission": 60
+   },
+   "note": "周末多源共振催化，下一个A股交易日为12月21日周一。"
+  },
+  {
+   "id": "cp_05",
+   "theme_id": "cyber_pqc",
+   "title": "AI攻防模型密集发布、国内PQC工程化起步",
+   "summary": "OpenAI发布GPT-6.2 Cyber；阿里云发布《后量子密码迁移规划》；蚂蚁推出PQC迁移智能体；工行、农行公告拟合计向中国互联网投资基金（网络安全为重点投向）出资150亿元。券商指出短期由事件与海外映射驱动，中期订单拐点取决于国内算法标准与金融政务试点扩围。",
+   "source": "中信建投计算机周报（第47期）",
+   "url": "https://activity.csc108.com/activity/messageCon/#/homePage?reportId=2_1_1f89b645-a9e9-4347-a9d4-1b75a9a3d13d_1798349528241",
+   "publish_time": "2026-12-28 06:08",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.9,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 86,
+    "delta": 78,
+    "transmission": 56
+   }
+  },
+  {
+   "id": "cp_06",
+   "theme_id": "cyber_pqc",
+   "title": "奇安信上线“AI攻击风险雷达”，金融政企安全应急请求激增、企业紧急追加安全预算",
+   "summary": "据12月31日异动梳理引财联社采访：奇安信威胁情报中心12月28日上线“AI攻击风险雷达”；奇安信安全专家表示近期金融及政企客户安全应急请求远超以往，部分企业正紧急追加网络安全预算。需求侧从远期概念转向当期预算追加信号。",
+   "source": "金融界/电报君异动梳理（引财联社采访）",
+   "url": "http://m.toutiao.com/group/7725323388885008936/",
+   "publish_time": "2026-12-28",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 80,
+    "delta": 82,
+    "transmission": 66
+   },
+   "note": "publish_time取已确认发生日（无精确时分按15:00保守）；这是本轮12/28起第二波资金敢接力中军的重要逻辑支撑。"
+  },
+  {
+   "id": "cp_07",
+   "theme_id": "cyber_pqc",
+   "title": "三未信安、吉大正元12月30日晚再发异动风险提示（尚无规模化收入/无相关收入）",
+   "summary": "12月30日晚三未信安、吉大正元分别发布股票交易异常波动公告，提示抗量子密码产品尚未形成规模化收入、公司目前没有抗量子密码方面收入。12月31日盘面仍大涨，显示资金强但预期与业绩错配进一步加大。",
+   "source": "金融界/电报君异动梳理（引公司公告）",
+   "url": "http://m.toutiao.com/group/7725323388885008936/",
+   "publish_time": "2026-12-30",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.95,
+   "penalty": 9,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 97,
+    "delta": 0,
+    "transmission": 22
+   },
+   "note": "涨在风险公告之后，说明短线由资金动量主导，A轴必须用风险扣分避免高估催化质量。"
+  },
+  {
+   "id": "cu_01",
+   "theme_id": "copper",
+   "title": "白宫签署精炼铜232关税公告：2027-01-01征15%，2028-01-01提至30%",
+   "summary": "白宫于美东12月30日发布总统公告，依据《1962年贸易扩展法》第232条对进口精炼铜及铜合金加征15%关税（2027年1月1日生效）、2028年1月1日起提高至30%，并提及未来数周研究铜衍生品纳入清单。A股首次权威中文快讯可获知时间为12月31日12:01（午间休市）。",
+   "source": "白宫官方Fact Sheet（链接）/ 财联社12月31日12:01报道",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "publish_time": "2026-12-31 12:01",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.25,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 98,
+    "delta": 90,
+    "transmission": 90
+   },
+   "note": "防时区未来函数：文件签署于美东12/30，但以A股投资者午间获知并可在13:00交易的12:01计入publish_time。白宫原文：https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ ；财联社：https://www.cls.cn/detail/2578186"
+  },
+  {
+   "id": "cu_02",
+   "theme_id": "copper",
+   "title": "财联社报道关税生效细节与虹吸效应：纽伦价差此前已抹平，本轮预期差大",
+   "summary": "财联社12/31 12:01原创报道：此前行业风传新年征铜关税但未对精炼铜落地，纽伦价差一度被抹平，市场曾定价关税推迟或豁免（法兴此前估算15%关税概率仅14.6%）；美国精炼铜进口依存度约46%，关税重启美国虹吸效应并加剧非美地区供应短缺，上期所铜库存上周减少过半。报道时伦铜涨超6.5%至12770美元/吨，COMEX铜涨超11%。",
+   "source": "财联社原创（环球市场情报）",
+   "url": "https://www.cls.cn/detail/2578186",
+   "publish_time": "2026-12-31 12:01",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": true,
+   "subscores": {
+    "authority": 94,
+    "delta": 92,
+    "transmission": 88
+   },
+   "note": "与白宫公告同一事件，标记 is_rehash=true 只增加传导与预期差证据、不重复刷新新鲜度。"
+  },
+  {
+   "id": "cu_03",
+   "theme_id": "copper",
+   "title": "商品端价格剧烈验证：沪铜主力盘中触及涨停、COMEX铜一度涨近17%、LME铜涨超6%",
+   "summary": "上海金属网（SMM）12月31日数据显示：截至13:19 COMEX铜涨16.84%至6.402美元/磅，LME铜涨6.31%至12762.5美元/吨，沪铜主力涨7.98%报98770元/吨（盘中触及涨停价99700元/吨）。外部商品价格上涨直接验证资源端利润逻辑（非A股股价，属基本面外部证据）。",
+   "source": "上海金属网 SMM",
+   "url": "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-tariff-shock-sends-copper-prices-soaring-year-end-lme-and-shfe-copper-closes-remain-uncertain",
+   "publish_time": "2026-12-31 14:49",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.8,
+   "is_rehash": true,
+   "subscores": {
+    "authority": 92,
+    "delta": 88,
+    "transmission": 94
+   },
+   "note": "商品期货属外部供需定价证据，可入A轴佐证；A股板块涨幅绝不入A轴。"
+  },
+  {
+   "id": "ne_01",
+   "theme_id": "newenergy",
+   "title": "全国工信工作会议（12/25~26）部署2027产能调控与反内卷",
+   "summary": "全国工业和信息化工作会议在京召开，提出2027年综合整治无序非理性竞争，做好光伏、锂电池等产能调控，实施以国家标准提升引领传统产业优化升级行动和新产业标准化领航工程。12月28日光伏、锂电池板块涨停潮。",
+   "source": "极目新闻（网易转载，含工信部会议报道）",
+   "url": "https://www.163.com/dy/article/LF8DVEAT053469LG.html",
+   "publish_time": "2026-12-26",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 90,
+    "delta": 74,
+    "transmission": 64
+   },
+   "note": "12/26为周六，按15:00保守处理，A股下一可交易时点为12/28周一开盘。"
+  },
+  {
+   "id": "ne_02",
+   "theme_id": "newenergy",
+   "title": "发改委、财政部印发2027年“两新”通知：首次新增新能源车直接购新补贴（6%）",
+   "summary": "发改环资〔2026〕1897号文明确：2027年个人购买符合条件新能源乘用车/皮卡，报废更新补车价12%（上限2万）、置换更新补8%（上限1.5万）、直接新购补6%（上限1.3万）；新能源报废/置换补贴标准不变，新增直接新购覆盖首购增购人群，燃油新车未列入补助，动力电池及城市公交新能源更新同步支持。",
+   "source": "国家发改委、财政部通知（券商研报原文转引文号）",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202612311833467269_1.pdf",
+   "publish_time": "2026-12-29",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.2,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 98,
+    "delta": 88,
+    "transmission": 80
+   },
+   "note": "正式印发日12月29日（无精确发布时分按15:00保守），次日12月30日起可交易。"
+  },
+  {
+   "id": "ne_03",
+   "theme_id": "newenergy",
+   "title": "中金点评2027汽车补贴“超预期”，聚焦新能源替代",
+   "summary": "中金研报指出政策保留报废/置换补贴并新增新购补贴，燃油车退出而新能源聚焦，整体超预期；预计2027年新能源乘用车上险量同比+10.7%、渗透率65.9%，部分需求或前置释放（提示购置税减半2027年底退出）。",
+   "source": "中金公司研报（新浪财经报道，12月31日11:10）",
+   "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfyxmh8927254.shtml",
+   "publish_time": "2026-12-31 11:10",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.5,
+   "is_rehash": true,
+   "subscores": {
+    "authority": 78,
+    "delta": 80,
+    "transmission": 75
+   },
+   "note": "同一政策的权威券商预期验证，is_rehash=true避免重复加分。"
+  },
+  {
+   "id": "da_01",
+   "theme_id": "data_ai",
+   "title": "国家数据局就《国家数据基础设施建设行动计划》公开征求意见：首提“词元工厂”",
+   "summary": "征求意见稿明确“三年夯基、两年提质”，提出推动人工智能就绪数据集规模化建设、探索数算模一体化供给模式、发展词元工厂等新业态；提出突破向量数据库、时序数据库等关键技术，加强中央财政资金牵引。征求意见期至12月26日。",
+   "source": "中国经济新闻网 / 国泰海通计算机点评",
+   "url": "https://www.cet.com.cn/cms/show-10689616.html",
+   "publish_time": "2026-12-20",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.05,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 94,
+    "delta": 80,
+    "transmission": 68
+   }
+  },
+  {
+   "id": "da_02",
+   "theme_id": "data_ai",
+   "title": "全国数据工作会议定调2027“数据要素价值释放提升年”，日均词元调用量半年翻倍",
+   "summary": "12月25日全国数据工作会议在京举行，提出2027年是“数智驱动数据要素价值释放提升年”；国家数据局局长刘烈宏介绍截至11月底我国日均词元（Token）调用量已超1200万亿，最近半年实现翻倍增长。机构看好出版、权威媒体等高价值语料公司数据资产化。本条目publish_time采用已验证公开报道链接的时间（12/28晚），不提前回溯至会议当天。",
+   "source": "南方财经（东方财富网稿件）",
+   "url": "https://www.sfccn.com/2026/12-28/5NMDE0MDRfMjM1MzI5NQ.html",
+   "publish_time": "2026-12-28 21:13",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.1,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 90,
+    "delta": 82,
+    "transmission": 74
+   },
+   "note": "严格按已验证公开报道时间计入，避免把会议日当已知信息。"
+  },
+  {
+   "id": "da_03",
+   "theme_id": "data_ai",
+   "title": "上海发布前沿模型“攀峰”计划：攻关十万亿参数模型、建设词元工厂、优化语料券",
+   "summary": "方案提出到2028年带动人工智能产业规模超8500亿元、重点领域智能体应用普及率达85%；攻关十万亿参数级基础模型，建设面向智能体的词元（Token）工厂，打造高价值语料服务体系并持续优化语料券政策。同期《人工智能法（草案）》提请审议。",
+   "source": "华尔街见闻（今日头条转载上海政策原文要点）",
+   "url": "http://m.toutiao.com/group/7724566052104880683/",
+   "publish_time": "2026-12-29 11:41",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.95,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 88,
+    "delta": 80,
+    "transmission": 72
+   }
+  },
+  {
+   "id": "ag_01",
+   "theme_id": "agri",
+   "title": "中国气象局8月新闻发布会正式定调：夏秋季将形成东部型强到超强厄尔尼诺事件",
+   "summary": "国家气候中心贾小龙在8月4日发布会上介绍：6月Niño3.4区海温指数1.60℃（较5月升0.64℃），7月第2候起稳定高于2.0℃，预计夏秋季形成东部型强到超强厄尔尼诺事件、秋冬季达峰值、2027年春夏季逐步衰减。文字直播页面发布时间2026-08-04 11:44。",
+   "source": "中国气象局发布会网上文字直播（中国网直播实录）",
+   "url": "http://www.china.com.cn/zhibo/content_118630722.htm",
+   "publish_time": "2026-08-04 11:44",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.25,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 98,
+    "delta": 90,
+    "transmission": 80
+   },
+   "note": "11:44盘中发布，当日收盘价可作信号参考，按规则下一开盘（8月5日）才是无争议可成交起点。"
+  },
+  {
+   "id": "ag_02",
+   "theme_id": "agri",
+   "title": "国家气候中心：厄尔尼诺快速发展有望冲击历史最强（海温指数快速攀升）",
+   "summary": "7月监测区海温指数2.09℃（比6月升0.49℃），8月上半月进一步攀升至2.64℃；预计11至12月前后达到峰值、大概率成为历史最强超强厄尔尼诺事件，并说明3个月滑动平均判定标准。",
+   "source": "中国天气网（国家气候中心稿）",
+   "url": "https://e.weather.com.cn/news/2026/08/4765291.shtml",
+   "publish_time": "2026-08-18 14:08",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.85,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 96,
+    "delta": 78,
+    "transmission": 80
+   }
+  },
+  {
+   "id": "ag_03",
+   "theme_id": "agri",
+   "title": "WMO公报确认厄尔尼诺将持续至2027年2月（概率接近100%）",
+   "summary": "世界气象组织9月3日公报确认本轮厄尔尼诺事件将持续至2027年2月，概率接近100%；同期USDA 8月报告下调美玉米单产预期，全球供需预期收紧（据万联证券10/29专题复盘引用）。",
+   "source": "万联证券专题研报（引WMO 9月3日公报）",
+   "url": "http://m.microbell.com/wap_detail.aspx?id=d7f53328f36ec210cecc699c13c077a2",
+   "publish_time": "2026-09-03",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.9,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 94,
+    "delta": 76,
+    "transmission": 82
+   },
+   "note": "官方公报日期回填（capture_mode=backfill_official_date语义），无时分按15:00保守。"
+  },
+  {
+   "id": "ag_04",
+   "theme_id": "agri",
+   "title": "WMO最新公报：本轮强厄尔尼诺正接近预期峰值（预计2027年1月前后最大强度）",
+   "summary": "WMO 12月22日发布公报称本轮异常强烈的厄尔尼诺正接近预期峰值、2027年1月前后达最大强度；同期报道指出今年大米、棉花、大豆、食糖价格分别上涨91%、41%、21%、16%，并叠加中央农村工作会议抓好种业振兴的政策窗口。",
+   "source": "东方财富网·风口研报（引WMO公报及中央农村工作会议）",
+   "url": "https://finance.eastmoney.com/a/202612233962268022.html",
+   "publish_time": "2026-12-23 15:10",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 92,
+    "delta": 80,
+    "transmission": 80
+   }
+  },
+  {
+   "id": "ag_05",
+   "theme_id": "agri",
+   "title": "机构提示“天气预期定价已较充分”，后续超额取决于减产与粮价实证",
+   "summary": "万联证券复盘指出行情高点观察窗口指向2027Q3~2028Q1，板块内部梯度清晰：渔业、种植领涨，饲料、动保因成本传导受压；国信证券等提示天气预期交易之后需减产兑现接力。",
+   "source": "万联证券农林牧渔专题报告",
+   "url": "http://m.microbell.com/wap_detail.aspx?id=d7f53328f36ec210cecc699c13c077a2",
+   "publish_time": "2026-10-29 16:42",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.6,
+   "penalty": 3,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 84,
+    "delta": 0,
+    "transmission": 62
+   }
+  },
+  {
+   "id": "as_01",
+   "theme_id": "ascend",
+   "title": "美国BIS发布远程访问先进半导体管制规则（11月19日联邦公报刊登生效）",
+   "summary": "美国商务部BIS发布《关于远程访问先进半导体》临时最终规则，将管制边界延伸至境外部署芯片的远程算力调用，倒逼国产算力从“备选”转向主用替代。",
+   "source": "新浪财经转载计算机行业周报（引BIS规则）",
+   "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849302384624/index.phtml",
+   "publish_time": "2026-11-19",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 94,
+    "delta": 84,
+    "transmission": 78
+   }
+  },
+  {
+   "id": "as_02",
+   "theme_id": "ascend",
+   "title": "中国电信基于8192张昇腾910C训练285B大模型并公开权重",
+   "summary": "11月28日中国电信星辰团队公开Xing4.1-Preview权重：总参数2850亿、激活参数约170亿，全程采用8192张华为昇腾910C及MindSpore训练，验证国产算力大规模训练能力。",
+   "source": "新浪财经转载计算机周报（引中国电信星辰团队发布）",
+   "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849302384624/index.phtml",
+   "publish_time": "2026-11-28",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.95,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 90,
+    "delta": 84,
+    "transmission": 80
+   }
+  },
+  {
+   "id": "as_03",
+   "theme_id": "ascend",
+   "title": "华为云灵衢昇腾950智算集群服务正式海外商用",
+   "summary": "11月30日华为云灵衢昇腾950智算集群服务面向海外市场正式商用（国内已于9月30日商用），叠加广东算力“十五五”规划鼓励优先使用国产算力芯片。",
+   "source": "东方财富网",
+   "url": "https://finance.eastmoney.com/news/11822,202612033945889737.html",
+   "publish_time": "2026-11-30",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.85,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 90,
+    "delta": 78,
+    "transmission": 80
+   }
+  },
+  {
+   "id": "as_04",
+   "theme_id": "ascend",
+   "title": "DeepSeek正式开源昇腾生产级推理代码DeepInfer，披露线上真实流量与经济性",
+   "summary": "DeepSeek开源DeepInfer在昇腾平台生产级推理代码，覆盖算子、通信、内存及任务调度；披露在昇腾950DT真机运行V4.1 Flash平均98K输入P50首字时延277ms、单流138 Token/s，按闲时价格折算每卡每小时收入118元，并已承接线上真实流量。标志国产算力从试点走向成本可算的规模化应用。",
+   "source": "东方财富研报中心（国海/计算机行业周报引DeepSeek官方）",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202612081832488098_1.pdf",
+   "publish_time": "2026-12-01",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.2,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 92,
+    "delta": 92,
+    "transmission": 88
+   }
+  },
+  {
+   "id": "as_05",
+   "theme_id": "ascend",
+   "title": "华为轮值董事长徐直军：2026昇腾发货量突破百万，未来5年有望取得10倍增长",
+   "summary": "12月12日早间华为心声社区刊登徐直军在2026全球核心供应伙伴大会讲话：2026年昇腾发货量突破百万、超出年初预期，未来5年昇腾有望取得10倍增长。产业出货锚清晰，但此时距11/27首波启动已有12个交易日，边际催化的“新增信息新鲜度”低于第一波。",
+   "source": "中国经营报（腾讯新闻转载，引华为心声社区）",
+   "url": "http://news.qq.com/rain/a/20261219A02N9C00",
+   "publish_time": "2026-12-12",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 94,
+    "delta": 84,
+    "transmission": 88
+   }
+  },
+  {
+   "id": "cro_01",
+   "theme_id": "cro_bd",
+   "title": "成都先导公告与辉瑞达成多靶点研究合作（TPD诱导临近+DEL平台获跨国药企认可）",
+   "summary": "12月23日盘后公告：与辉瑞达成研究合作与许可协议，利用专有TPD平台与DEL核心技术共同发现优化临床前候选化合物，合作方包括辉瑞负责后续临床、生产与商业化；获合计数百万美元首付款、单项目潜在里程碑付款总额超2.5亿美元及分级特许权使用费。",
+   "source": "上海证券报·中国证券网（公司公告）",
+   "url": "http://www.cnstock.com/commonDetail/846503",
+   "publish_time": "2026-12-23 16:59",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.1,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 98,
+    "delta": 84,
+    "transmission": 74
+   },
+   "note": "收盘后16:59公告，下一可交易时点12/24开盘；12/31盘中拉升属二次发酵扩散。"
+  },
+  {
+   "id": "cro_02",
+   "theme_id": "cro_bd",
+   "title": "公司公告风险提示：2.5亿美元为单项目潜在上限而非确定收入，里程碑付款存在不确定性",
+   "summary": "成都先导公告明确：合同包含多个项目，首付款合计数百万美元；实际收取里程碑款与特许权使用费受研发进程、履约与客户需求等影响存在重大不确定性，不构成业绩承诺。",
+   "source": "巨潮资讯官方公告PDF",
+   "url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261223/647926732d134ab9bfd623416e988784.PDF",
+   "publish_time": "2026-12-23 16:59",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.7,
+   "penalty": 5,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 98,
+    "delta": 0,
+    "transmission": 52
+   },
+   "note": "同一公告自带风险条款，防止把2.5亿美元上限全额当作当期营收催化。"
+  },
+  {
+   "id": "cro_03",
+   "theme_id": "cro_bd",
+   "title": "财联社盘中再聚焦成都先导-辉瑞合作与AI4S上游逻辑，生命科学上游个股拉升",
+   "summary": "12月31日10:58财联社电报重提成都先导与辉瑞合作（单项目潜在总额超2.5亿美元），并引方正证券观点称AI4S带动医药上游基础研究需求转化为CXO订单。属于对12/23旧公告的盘中二次扩散，不能当作12/31新签订单。",
+   "source": "财联社电报（微博聚合页12/31收评电报流）",
+   "url": "https://m.weibo.cn/detail/5382118524061768",
+   "publish_time": "2026-12-31 10:58",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 0.25,
+   "is_rehash": true,
+   "subscores": {
+    "authority": 75,
+    "delta": 40,
+    "transmission": 45
+   },
+   "note": "is_rehash=true 防止旧闻当新闻加分。"
+  },
+  {
+   "id": "op_01",
+   "theme_id": "optical",
+   "title": "英伟达恢复黄仁勋总裁/CEO职务，中际旭创拟20~40亿元回购（但缺乏技术/需求新增量）",
+   "summary": "11月23日晚英伟达宣布恢复黄仁勋职务、美股大涨；中际旭创同步推出20~40亿元回购方案。第一财经次日复盘指出：人事变动并未带来新的AI基建技术、需求或产品迭代，Vera Rubin交付节奏、云厂部署、出口合规等核心变量并未改变。",
+   "source": "第一财经（新浪财经转载）",
+   "url": "https://finance.sina.com.cn/roll/2026-11-24/doc-inizvzif4713317.shtml",
+   "publish_time": "2026-11-23",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 88,
+    "delta": 56,
+    "transmission": 32
+   },
+   "note": "典型“新闻热、增量利润传导弱”：delta中等偏低、transmission仅32。"
+  },
+  {
+   "id": "op_02",
+   "theme_id": "optical",
+   "title": "光模块/CPO盘中高开冲高后跳水：CPO由早盘+7%回落至收涨0.95%，中际旭创收平、次日再跌",
+   "summary": "11月24日CPO开盘前10分钟最大涨幅7%，中际旭创早盘一度涨超12%冲至469元；午后显著跳水，光通信指数收盘仅+0.95%（回落6.2pct），中际旭创收微跌0.05%。次日11月25日继续下跌收409元，高点追入两天浮亏约13%。",
+   "source": "第一财经 + 36氪复盘",
+   "url": "https://36kr.com/p/4086270388377481",
+   "publish_time": "2026-11-24 20:35",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.9,
+   "penalty": 7,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 90,
+    "delta": 0,
+    "transmission": 35
+   },
+   "note": "本条在D0收盘后才可知，用于评估D1及以后是否接力，绝不用于D0盘中决策。"
+  },
+  {
+   "id": "op_03",
+   "theme_id": "optical",
+   "title": "CES 2027官方持续发布参会与演讲阵容预告（展会定于2027年1月6~9日拉斯维加斯举行）",
+   "summary": "CES官方12月29日发布新闻稿公布新一批演讲嘉宾（含机器人、AI相关议题），确认CES 2027于2027年1月6日至9日在拉斯维加斯举行（媒体日1月4~5日）。属日期提前公开的已知日历事件，展前需防预期提前定价。",
+   "source": "CES官方网站新闻稿",
+   "url": "https://www.ces.tech/press-releases/meet-the-stars-celebrity-guests-at-ces-2027",
+   "publish_time": "2026-12-29",
+   "kind": "upcoming",
+   "stage": "即将发生",
+   "polarity": 1,
+   "importance": 0.75,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 94,
+    "delta": 50,
+    "transmission": 45
+   },
+   "note": "即将发生但未落地的展会催化，叠加calendar.json中的已知日历节点共同打分。"
+  },
+  {
+   "id": "air_01",
+   "theme_id": "airshow",
+   "title": "第十六届中国航展于12月7日正式开幕（展期12月7~13日，日期数月前已公开）",
+   "summary": "航展开幕是高度确定的日历事件，多款新型装备首次亮相属展前已充分宣传的看点。中航证券复盘指出展前板块已连续上涨反映预期，开幕后信息由预期转入兑现，部分事件驱动资金选择兑现收益。",
+   "source": "中航证券军工行业周报（12/15复盘）",
+   "url": "http://m.microbell.cn/wap_detail.aspx?id=fe1183f99d4503cc851a9f8e63710112",
+   "publish_time": "2026-12-07 09:30",
+   "kind": "calendar",
+   "stage": "刚发生",
+   "polarity": 1,
+   "importance": 1.0,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 85,
+    "delta": 38,
+    "transmission": 45
+   },
+   "note": "开幕日事件按日历已知信息处理：delta仅38（缺乏未预期增量），并配合硬闸门。"
+  },
+  {
+   "id": "air_02",
+   "theme_id": "airshow",
+   "title": "航展开幕周板块缩量下跌：国防军工指数-2.17%、成交额-20.22%、行业排名30/31",
+   "summary": "中航证券12/12周报：12月7~11日国防军工（申万）累计下跌2.17%，跑输沪深300达2.46pct，成交额1955.11亿元（-20.22%），在申万31个一级行业中排名第30。报告统计历届7届航展周军工指数全部下跌。",
+   "source": "中航证券军工行业周报",
+   "url": "http://m.microbell.cn/wap_detail.aspx?id=fe1183f99d4503cc851a9f8e63710112",
+   "publish_time": "2026-12-15 19:07",
+   "kind": "confirmed",
+   "stage": "刚发生",
+   "polarity": -1,
+   "importance": 0.9,
+   "penalty": 8,
+   "is_rehash": false,
+   "subscores": {
+    "authority": 86,
+    "delta": 0,
+    "transmission": 40
+   },
+   "note": "publish_time为研报公开时间，只影响12/15之后的评估，绝不泄漏到12/7。"
+  }
+ ]
+}

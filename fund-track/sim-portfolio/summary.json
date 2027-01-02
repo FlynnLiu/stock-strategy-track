@@ -1,0 +1,735 @@
+{
+ "updated_at": "2027-01-02 22:02:45",
+ "meta": {
+  "created_at": "2027-01-01 23:36:41",
+  "start_date": "2026-07-21",
+  "init_capital_per_index": 1000000.0,
+  "exec_mode": "open",
+  "fee": 0.0003,
+  "updated_at": "2027-01-02 22:02:45",
+  "latest_trade_date": "2026-12-31",
+  "rhythm_journal_note": "短线节奏信号独立台账；已存在日期 signals 永不修改；backfill 为上线时一次性回溯底稿，realtime 为启用后最新交易日首次实时落盘",
+  "rhythm_added_last": {
+   "realtime": 0,
+   "other": 0
+  }
+ },
+ "indices": {
+  "sh": {
+   "equityWan": 99.89,
+   "pnlWan": -0.11,
+   "retPct": -0.11,
+   "bhRetPct": -5.28,
+   "excessPp": 5.17,
+   "mddPct": -5.2,
+   "bhMddPct": -12.88,
+   "avgPos": 39.0,
+   "posNow": 70.2,
+   "posRefNow": 70,
+   "hit1Pct": 54.2,
+   "hit1N": 72,
+   "hit5Pct": 42.6,
+   "hit5N": 68,
+   "hit10Pct": 44.4,
+   "hit10N": 63,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 99.89,
+   "bhNavNow": 94.72
+  },
+  "hs300": {
+   "equityWan": 96.87,
+   "pnlWan": -3.13,
+   "retPct": -3.13,
+   "bhRetPct": -13.93,
+   "excessPp": 10.8,
+   "mddPct": -6.9,
+   "bhMddPct": -17.78,
+   "avgPos": 36.4,
+   "posNow": 70.2,
+   "posRefNow": 70,
+   "hit1Pct": 50.0,
+   "hit1N": 78,
+   "hit5Pct": 48.6,
+   "hit5N": 74,
+   "hit10Pct": 50.7,
+   "hit10N": 69,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 96.87,
+   "bhNavNow": 86.07
+  },
+  "sz50": {
+   "equityWan": 100.5,
+   "pnlWan": 0.5,
+   "retPct": 0.5,
+   "bhRetPct": -4.59,
+   "excessPp": 5.09,
+   "mddPct": -3.17,
+   "bhMddPct": -8.9,
+   "avgPos": 43.1,
+   "posNow": 70.2,
+   "posRefNow": 70,
+   "hit1Pct": 57.1,
+   "hit1N": 84,
+   "hit5Pct": 54.9,
+   "hit5N": 82,
+   "hit10Pct": 66.2,
+   "hit10N": 77,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 100.5,
+   "bhNavNow": 95.41
+  },
+  "zz500": {
+   "equityWan": 97.16,
+   "pnlWan": -2.84,
+   "retPct": -2.84,
+   "bhRetPct": -13.35,
+   "excessPp": 10.51,
+   "mddPct": -10.6,
+   "bhMddPct": -28.36,
+   "avgPos": 39.6,
+   "posNow": 50.6,
+   "posRefNow": 50,
+   "hit1Pct": 44.3,
+   "hit1N": 70,
+   "hit5Pct": 40.9,
+   "hit5N": 66,
+   "hit10Pct": 50.8,
+   "hit10N": 63,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 97.16,
+   "bhNavNow": 86.65
+  },
+  "zz1000": {
+   "equityWan": 98.75,
+   "pnlWan": -1.25,
+   "retPct": -1.25,
+   "bhRetPct": -13.88,
+   "excessPp": 12.63,
+   "mddPct": -11.47,
+   "bhMddPct": -30.58,
+   "avgPos": 40.1,
+   "posNow": 50.6,
+   "posRefNow": 70,
+   "hit1Pct": 55.7,
+   "hit1N": 61,
+   "hit5Pct": 43.9,
+   "hit5N": 57,
+   "hit10Pct": 52.7,
+   "hit10N": 55,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 98.75,
+   "bhNavNow": 86.12
+  },
+  "cyb": {
+   "equityWan": 82.81,
+   "pnlWan": -17.19,
+   "retPct": -17.19,
+   "bhRetPct": -35.8,
+   "excessPp": 18.61,
+   "mddPct": -22.13,
+   "bhMddPct": -41.62,
+   "avgPos": 40.9,
+   "posNow": 50.4,
+   "posRefNow": 50,
+   "hit1Pct": 43.8,
+   "hit1N": 64,
+   "hit5Pct": 35.5,
+   "hit5N": 62,
+   "hit10Pct": 36.7,
+   "hit10N": 60,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 82.81,
+   "bhNavNow": 64.2
+  },
+  "kc": {
+   "equityWan": 86.91,
+   "pnlWan": -13.09,
+   "retPct": -13.09,
+   "bhRetPct": -29.13,
+   "excessPp": 16.04,
+   "mddPct": -18.11,
+   "bhMddPct": -39.51,
+   "avgPos": 43.9,
+   "posNow": 50.5,
+   "posRefNow": 50,
+   "hit1Pct": 50.0,
+   "hit1N": 60,
+   "hit5Pct": 37.5,
+   "hit5N": 56,
+   "hit10Pct": 39.2,
+   "hit10N": 51,
+   "nDays": 112,
+   "nRealtime": 0,
+   "navNow": 86.91,
+   "bhNavNow": 70.87
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-07-21",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-22",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-23",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-24",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-27",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-28",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-29",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-30",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-07-31",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-03",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-04",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-05",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-06",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-07",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-10",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-11",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-12",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-13",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-14",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-17",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-18",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-19",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-20",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-21",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-24",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-25",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-26",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-27",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-28",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-08-31",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-01",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-02",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-03",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-04",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-07",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-08",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-09",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-10",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-11",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-14",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-15",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-16",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-17",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-18",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-21",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-22",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-23",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-24",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-28",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-29",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-09-30",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-08",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-09",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-12",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-13",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-14",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-15",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-16",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-19",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-20",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-21",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-22",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-23",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-26",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-27",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-28",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-29",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-10-30",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-02",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-03",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-04",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-05",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-06",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-09",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-10",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-11",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-12",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-13",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-16",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-17",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-18",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-19",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-20",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-23",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-24",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-25",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-26",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-27",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-11-30",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-01",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-02",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-03",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-04",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-07",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-08",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-09",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-10",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-11",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-14",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-15",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-16",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-17",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-18",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-21",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-22",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-23",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-24",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-25",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-28",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-29",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-30",
+   "sources": "backfill",
+   "n_indices": 7
+  },
+  {
+   "date": "2026-12-31",
+   "sources": "backfill",
+   "n_indices": 7
+  }
+ ]
+}

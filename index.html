@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>stock-strategy-track · 波段与策略追踪工作台</title>
+<title>stock-strategy-track · 波段·策略·资金·题材 追踪工作台</title>
 <style>
   :root {
     --bg: #f6f8fb; --panel: #ffffff; --line: #e3e8ef;
@@ -65,7 +65,7 @@
 <body>
 <div class="header">
   <div class="bar">
-    <h1>stock-strategy-track <span class="thin">· 波段与策略追踪工作台</span></h1>
+    <h1>stock-strategy-track <span class="thin">· 波段 · 策略 · 资金 · 题材 追踪工作台</span></h1>
     <div class="spacer"></div>
     <div class="actions">
       <button class="act" id="btn-reload" title="重新加载当前模块（数据更新后用它避开浏览器缓存）">↻ 刷新</button>
@@ -83,7 +83,9 @@
     <p>该汇总页需要启用 JavaScript 才能切换 Tab。也可直接打开各模块页面：</p>
     <p>
       <a href="point-track/index.html">波段追踪</a>　·　
-      <a href="strategy-management/index.html">策略追踪</a>
+      <a href="strategy-management/index.html">策略追踪</a>　·　
+      <a href="fund-track/index.html">资金追踪</a>　·　
+      <a href="theme-track/index.html">题材追踪</a>
     </p>
   </div>
 </noscript>
@@ -101,7 +103,15 @@ var MODULES = [
 
   { group: '波段与策略', name: '策略追踪', src: 'strategy-management/index.html',
     desc: '6 个指数择时策略：上证50 / 沪深300 / 中证500 / 中证1000 / 创业板指 / 科创50 · 模拟盘基准 2026-09-30 · 回测自 2023-04-26 · 含按月收益汇总',
-    cmd: '更新策略信号', cmdSuffix: '（cd strategy-management && python update_all.py all）' }
+    cmd: '更新策略信号', cmdSuffix: '（cd strategy-management && python update_all.py all）' },
+
+  { group: '资金与题材', name: '资金追踪', src: 'fund-track/index.html',
+    desc: '5 个子 Tab 直接集成（无 iframe）：首页（短线顶底节奏 + 中线仓位参考） / 模拟仓（逐日预判台账与命中复盘） / 股指期货 / 被动·国家队 / 对冲·量化 · 天级别盘后数据',
+    cmd: '更新资金追踪', cmdSuffix: '（cd fund-track && python update.py 更新资金追踪）' },
+
+  { group: '资金与题材', name: '题材追踪', src: 'theme-track/index.html',
+    desc: '提前埋伏 1~2 周趋势题材：A 外部催化 / B 预期差 / C 盘面资金 三轴评分 · 实时追踪首页（当日操作结论 + 每题材 6 只标的）· 模拟仓（上限 1 亿）· 定时信号（交易日 09:25 起每 30 分钟，由 rt_service.py 驱动，无 HTTP 端口）',
+    cmd: '更新题材追踪', cmdSuffix: '（cd theme-track && python update.py 更新题材追踪；定时调度 python rt_service.py start|stop|status）' }
 ];
 
 var tabsEl = document.getElementById('tabs');

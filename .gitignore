@@ -28,3 +28,9 @@ point-track/data/run/live.json
 point-track/data/archive/
 point-track/data/_removed/
 **/__pycache__/
+
+# fund-track / theme-track 运行时产物
+theme-track/data/rt_service.pid
+theme-track/data/rt_heartbeat.json
+theme-track/data/.rt_signal.lock
+*.tmp

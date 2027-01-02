@@ -1,4 +1,5 @@
-# stock-strategy-track（波段追踪 + 策略追踪）Python 依赖
+# stock-strategy-track（波段追踪 + 策略追踪 + 资金追踪 + 题材追踪）Python 依赖
+# 资金追踪取数需 requests/numpy/scipy/akshare；波段追踪需 requests/pandas/numpy/scipy；题材追踪仅用标准库
 # Python >= 3.10
 requests>=2.28
 numpy>=1.24

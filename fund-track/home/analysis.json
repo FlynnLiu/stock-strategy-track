@@ -1,0 +1,2929 @@
+{
+ "meta": {
+  "built": "2027-01-02 22:02:44",
+  "source": "中金所官方日行情/持仓排名CSV + 交易所ETF份额 + 腾讯指数日K（本地自主因子模型）",
+  "model": "六支柱非对称方向模型 v1.0（基差20/持仓量价20/席位20/PCR15/隐波偏斜15/ETF10，冻结权重，零OOS调参）",
+  "horizon": "未来5~10个交易日"
+ },
+ "date": "2026-12-31",
+ "summary": {
+  "date": "2026-12-31",
+  "direction_label": "偏多配置",
+  "short_label": "偏多·看涨",
+  "score_ma3": 0.2806,
+  "score_blue": 0.4105,
+  "score_grow": 0.1831,
+  "pos_ref": 0.7,
+  "conf": "中等偏强",
+  "action_note": "方向模型偏多，且边际资金（减空/申购/撤保险）同向配合，共振度较高；最新单日期货总持仓回落 -2.33%，有短线减仓兑现压力",
+  "beh_tag": "主动增仓做多",
+  "b_score": 0.4,
+  "bull_names": [
+   "沪深300",
+   "上证指数",
+   "上证50"
+  ],
+  "bull_etf": [
+   "沪深300ETF",
+   "上证综指ETF",
+   "上证50ETF"
+  ],
+  "bull_elastic_names": [
+   "中证1000",
+   "科创50"
+  ],
+  "bear_risk_names": [
+   "中证500",
+   "创业板指"
+  ],
+  "bear_risk_mode": "relative",
+  "high_beta_stress": [
+   "科创50",
+   "创业板指"
+  ],
+  "summary_line": "【看涨主线】沪深300、上证指数、上证50（方向分高且机构期货席位、量价持仓同向配合）；【进攻弹性备选】中证1000、科创50（β 高、弹性大，但期货端有增仓下跌或分歧，须右侧确认）。【看跌与风险】当前没有触发模型偏空/看空信号的指数（不作单边做空判断）；相对偏弱、需防跑输的是 中证500、创业板指（机构期货端席位偏加空，确定性弱于上述看涨主线）。一旦市场未来整体转入偏空/看空档，领跌弹性最大的品种通常是 科创50、创业板指（β≈2.5~2.7），最抗跌的避风港是上证50（β≈0.56）。"
+ },
+ "indices": [
+  {
+   "sk": "sh",
+   "name": "上证指数",
+   "close": 3610.97,
+   "chg1": 0.76,
+   "sm3": 40.1,
+   "score": 49.4,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "conf": "较强",
+   "pillars": {
+    "基差定价": 87.0,
+    "持仓量价": 85.1,
+    "席位多空": 91.0,
+    "期权PCR": -56.5,
+    "隐波偏斜": 16.1,
+    "被动ETF": 27.9
+   },
+   "beta": 0.81
+  },
+  {
+   "sk": "hs300",
+   "name": "沪深300",
+   "close": 3985.8,
+   "chg1": 0.89,
+   "sm3": 40.8,
+   "score": 48.9,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "conf": "较强",
+   "pillars": {
+    "基差定价": 82.3,
+    "持仓量价": 93.3,
+    "席位多空": 83.7,
+    "期权PCR": -56.5,
+    "隐波偏斜": 16.1,
+    "被动ETF": 31.4
+   },
+   "beta": 1.0
+  },
+  {
+   "sk": "sz50",
+   "name": "上证50",
+   "close": 2817.38,
+   "chg1": 0.8,
+   "sm3": 42.2,
+   "score": 50.5,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "conf": "较强",
+   "pillars": {
+    "基差定价": 90.1,
+    "持仓量价": 76.9,
+    "席位多空": 87.0,
+    "期权PCR": -32.5,
+    "隐波偏斜": 24.5,
+    "被动ETF": 8.6
+   },
+   "beta": 0.56
+  },
+  {
+   "sk": "zz500",
+   "name": "中证500",
+   "close": 6444.33,
+   "chg1": 2.11,
+   "sm3": 17.9,
+   "score": 24.8,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "conf": "中等",
+   "pillars": {
+    "基差定价": 73.3,
+    "持仓量价": 57.1,
+    "席位多空": -22.6,
+    "期权PCR": -31.2,
+    "隐波偏斜": 24.0,
+    "被动ETF": 43.0
+   },
+   "beta": 1.75
+  },
+  {
+   "sk": "zz1000",
+   "name": "中证1000",
+   "close": 6007.67,
+   "chg1": 2.18,
+   "sm3": 21.5,
+   "score": 19.9,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "conf": "中等偏强",
+   "pillars": {
+    "基差定价": 90.0,
+    "持仓量价": -37.3,
+    "席位多空": 4.1,
+    "期权PCR": 18.9,
+    "隐波偏斜": 24.6,
+    "被动ETF": 20.5
+   },
+   "beta": 1.84
+  },
+  {
+   "sk": "cyb",
+   "name": "创业板指",
+   "close": 2227.2,
+   "chg1": 1.45,
+   "sm3": 16.2,
+   "score": 20.5,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "conf": "中等",
+   "pillars": {
+    "基差定价": 82.1,
+    "持仓量价": 9.9,
+    "席位多空": -14.1,
+    "期权PCR": -48.6,
+    "隐波偏斜": 28.6,
+    "被动ETF": 78.9
+   },
+   "beta": 2.47
+  },
+  {
+   "sk": "kc",
+   "name": "科创50",
+   "close": 1238.45,
+   "chg1": 1.69,
+   "sm3": 17.6,
+   "score": 14.8,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "conf": "中等",
+   "pillars": {
+    "基差定价": 90.0,
+    "持仓量价": -37.3,
+    "席位多空": 4.1,
+    "期权PCR": -22.8,
+    "隐波偏斜": 5.4,
+    "被动ETF": 60.9
+   },
+   "beta": 2.73
+  }
+ ],
+ "bt_oos": {
+  "sh": {
+   "open": {
+    "days": 112,
+    "ret_pct": -0.11,
+    "bh_pct": -5.28,
+    "excess_pp": 5.17,
+    "mdd_pct": -5.2,
+    "bh_mdd_pct": -12.88,
+    "sharpe": 0.0,
+    "avg_pos_pct": 39.0,
+    "turnover": 8.4
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -0.16,
+    "bh_pct": -5.28,
+    "excess_pp": 5.12,
+    "mdd_pct": -5.23,
+    "bh_mdd_pct": -12.88,
+    "sharpe": -0.01,
+    "avg_pos_pct": 39.0,
+    "turnover": 8.4
+   }
+  },
+  "hs300": {
+   "open": {
+    "days": 112,
+    "ret_pct": -3.13,
+    "bh_pct": -13.93,
+    "excess_pp": 10.8,
+    "mdd_pct": -6.9,
+    "bh_mdd_pct": -17.78,
+    "sharpe": -0.86,
+    "avg_pos_pct": 36.4,
+    "turnover": 8.8
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -2.84,
+    "bh_pct": -13.93,
+    "excess_pp": 11.09,
+    "mdd_pct": -7.65,
+    "bh_mdd_pct": -17.78,
+    "sharpe": -0.72,
+    "avg_pos_pct": 36.4,
+    "turnover": 8.8
+   }
+  },
+  "sz50": {
+   "open": {
+    "days": 112,
+    "ret_pct": 0.5,
+    "bh_pct": -4.59,
+    "excess_pp": 5.09,
+    "mdd_pct": -3.17,
+    "bh_mdd_pct": -8.9,
+    "sharpe": 0.22,
+    "avg_pos_pct": 43.1,
+    "turnover": 9.6
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -0.42,
+    "bh_pct": -4.59,
+    "excess_pp": 4.17,
+    "mdd_pct": -3.43,
+    "bh_mdd_pct": -8.9,
+    "sharpe": -0.14,
+    "avg_pos_pct": 43.0,
+    "turnover": 9.6
+   }
+  },
+  "zz500": {
+   "open": {
+    "days": 112,
+    "ret_pct": -2.84,
+    "bh_pct": -13.35,
+    "excess_pp": 10.51,
+    "mdd_pct": -10.6,
+    "bh_mdd_pct": -28.36,
+    "sharpe": -0.38,
+    "avg_pos_pct": 39.6,
+    "turnover": 8.0
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -2.13,
+    "bh_pct": -13.35,
+    "excess_pp": 11.23,
+    "mdd_pct": -11.39,
+    "bh_mdd_pct": -28.36,
+    "sharpe": -0.23,
+    "avg_pos_pct": 39.6,
+    "turnover": 7.9
+   }
+  },
+  "zz1000": {
+   "open": {
+    "days": 112,
+    "ret_pct": -1.25,
+    "bh_pct": -13.88,
+    "excess_pp": 12.63,
+    "mdd_pct": -11.47,
+    "bh_mdd_pct": -30.58,
+    "sharpe": -0.11,
+    "avg_pos_pct": 40.1,
+    "turnover": 9.0
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -1.04,
+    "bh_pct": -13.88,
+    "excess_pp": 12.84,
+    "mdd_pct": -10.9,
+    "bh_mdd_pct": -30.58,
+    "sharpe": -0.07,
+    "avg_pos_pct": 40.1,
+    "turnover": 8.9
+   }
+  },
+  "cyb": {
+   "open": {
+    "days": 112,
+    "ret_pct": -17.19,
+    "bh_pct": -35.8,
+    "excess_pp": 18.61,
+    "mdd_pct": -22.13,
+    "bh_mdd_pct": -41.62,
+    "sharpe": -2.09,
+    "avg_pos_pct": 40.9,
+    "turnover": 7.8
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -11.69,
+    "bh_pct": -35.8,
+    "excess_pp": 24.11,
+    "mdd_pct": -19.85,
+    "bh_mdd_pct": -41.62,
+    "sharpe": -1.18,
+    "avg_pos_pct": 41.0,
+    "turnover": 7.8
+   }
+  },
+  "kc": {
+   "open": {
+    "days": 112,
+    "ret_pct": -13.09,
+    "bh_pct": -29.13,
+    "excess_pp": 16.04,
+    "mdd_pct": -18.12,
+    "bh_mdd_pct": -39.51,
+    "sharpe": -1.21,
+    "avg_pos_pct": 43.9,
+    "turnover": 8.5
+   },
+   "close": {
+    "days": 112,
+    "ret_pct": -13.0,
+    "bh_pct": -29.13,
+    "excess_pp": 16.13,
+    "mdd_pct": -20.95,
+    "bh_mdd_pct": -39.51,
+    "sharpe": -1.09,
+    "avg_pos_pct": 43.9,
+    "turnover": 8.4
+   }
+  }
+ },
+ "daily": [
+  {
+   "date": "2025-12-22",
+   "score_ma3": 0.0919,
+   "score_blue": 0.0635,
+   "score_grow": 0.1133,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.429,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2025-12-23",
+   "score_ma3": 0.087,
+   "score_blue": 0.073,
+   "score_grow": 0.0976,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.409,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2025-12-24",
+   "score_ma3": 0.0768,
+   "score_blue": 0.0231,
+   "score_grow": 0.117,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.446,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2025-12-25",
+   "score_ma3": 0.0865,
+   "score_blue": 0.0226,
+   "score_grow": 0.1344,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.362,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2025-12-26",
+   "score_ma3": 0.1704,
+   "score_blue": 0.1224,
+   "score_grow": 0.2064,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.067,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2025-12-29",
+   "score_ma3": 0.2362,
+   "score_blue": 0.2236,
+   "score_grow": 0.2456,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.188,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2025-12-30",
+   "score_ma3": 0.232,
+   "score_blue": 0.2166,
+   "score_grow": 0.2436,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": -0.157,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2025-12-31",
+   "score_ma3": 0.1423,
+   "score_blue": 0.1217,
+   "score_grow": 0.1578,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.068,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-01-05",
+   "score_ma3": 0.0939,
+   "score_blue": 0.0654,
+   "score_grow": 0.1153,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.027,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-01-06",
+   "score_ma3": 0.0412,
+   "score_blue": 0.0168,
+   "score_grow": 0.0594,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.017,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-01-07",
+   "score_ma3": 0.0253,
+   "score_blue": -0.0312,
+   "score_grow": 0.0677,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.084,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-01-08",
+   "score_ma3": -0.0051,
+   "score_blue": -0.0688,
+   "score_grow": 0.0427,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.164,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-01-09",
+   "score_ma3": 0.0398,
+   "score_blue": -0.0679,
+   "score_grow": 0.1206,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.046,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-01-12",
+   "score_ma3": -0.034,
+   "score_blue": -0.1807,
+   "score_grow": 0.076,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.041,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-01-13",
+   "score_ma3": -0.1143,
+   "score_blue": -0.2844,
+   "score_grow": 0.0132,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.093,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-01-14",
+   "score_ma3": -0.2376,
+   "score_blue": -0.3832,
+   "score_grow": -0.1283,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.342,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-15",
+   "score_ma3": -0.271,
+   "score_blue": -0.3595,
+   "score_grow": -0.2046,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.46,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-16",
+   "score_ma3": -0.315,
+   "score_blue": -0.3685,
+   "score_grow": -0.275,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.406,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-01-19",
+   "score_ma3": -0.2717,
+   "score_blue": -0.3009,
+   "score_grow": -0.2499,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.361,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-01-20",
+   "score_ma3": -0.2031,
+   "score_blue": -0.2165,
+   "score_grow": -0.1931,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.385,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-01-21",
+   "score_ma3": -0.1197,
+   "score_blue": -0.1101,
+   "score_grow": -0.1269,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.42,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-01-22",
+   "score_ma3": -0.1331,
+   "score_blue": -0.1145,
+   "score_grow": -0.1471,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.432,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-01-23",
+   "score_ma3": -0.1342,
+   "score_blue": -0.1609,
+   "score_grow": -0.1142,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.685,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-26",
+   "score_ma3": -0.1451,
+   "score_blue": -0.2385,
+   "score_grow": -0.0751,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.649,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-27",
+   "score_ma3": -0.1108,
+   "score_blue": -0.2471,
+   "score_grow": -0.0086,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.565,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-28",
+   "score_ma3": -0.0898,
+   "score_blue": -0.2171,
+   "score_grow": 0.0057,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.532,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-29",
+   "score_ma3": -0.0535,
+   "score_blue": -0.1345,
+   "score_grow": 0.0073,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.545,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-01-30",
+   "score_ma3": -0.0626,
+   "score_blue": -0.0983,
+   "score_grow": -0.0358,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.336,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-02-02",
+   "score_ma3": -0.0785,
+   "score_blue": -0.104,
+   "score_grow": -0.0593,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.112,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-02-03",
+   "score_ma3": -0.1343,
+   "score_blue": -0.1857,
+   "score_grow": -0.0957,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.353,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-02-04",
+   "score_ma3": -0.1245,
+   "score_blue": -0.1958,
+   "score_grow": -0.0709,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.294,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-02-05",
+   "score_ma3": -0.0766,
+   "score_blue": -0.1365,
+   "score_grow": -0.0316,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.077,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-02-06",
+   "score_ma3": 0.0094,
+   "score_blue": 0.0025,
+   "score_grow": 0.0146,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.043,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-02-09",
+   "score_ma3": 0.0219,
+   "score_blue": 0.0488,
+   "score_grow": 0.0018,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.298,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-02-10",
+   "score_ma3": -0.0076,
+   "score_blue": 0.0494,
+   "score_grow": -0.0504,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.123,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-02-11",
+   "score_ma3": -0.0781,
+   "score_blue": -0.0307,
+   "score_grow": -0.1136,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.223,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-02-12",
+   "score_ma3": -0.1059,
+   "score_blue": -0.0676,
+   "score_grow": -0.1346,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.333,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-02-13",
+   "score_ma3": -0.1034,
+   "score_blue": -0.0815,
+   "score_grow": -0.1199,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.096,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-02-24",
+   "score_ma3": -0.1379,
+   "score_blue": -0.1314,
+   "score_grow": -0.1428,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.286,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-02-25",
+   "score_ma3": -0.1205,
+   "score_blue": -0.1366,
+   "score_grow": -0.1085,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.179,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-02-26",
+   "score_ma3": -0.155,
+   "score_blue": -0.1904,
+   "score_grow": -0.1285,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.002,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-02-27",
+   "score_ma3": -0.1087,
+   "score_blue": -0.1507,
+   "score_grow": -0.0771,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.05,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-02",
+   "score_ma3": -0.063,
+   "score_blue": -0.1033,
+   "score_grow": -0.0328,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.019,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-03-03",
+   "score_ma3": -0.015,
+   "score_blue": -0.0526,
+   "score_grow": 0.0133,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.357,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-03-04",
+   "score_ma3": -0.0194,
+   "score_blue": -0.0714,
+   "score_grow": 0.0195,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.419,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-03-05",
+   "score_ma3": -0.0672,
+   "score_blue": -0.1087,
+   "score_grow": -0.0361,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.467,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-03-06",
+   "score_ma3": -0.0656,
+   "score_blue": -0.0986,
+   "score_grow": -0.0408,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.432,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-03-09",
+   "score_ma3": -0.0266,
+   "score_blue": -0.0511,
+   "score_grow": -0.0082,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.342,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-03-10",
+   "score_ma3": -0.0211,
+   "score_blue": -0.0076,
+   "score_grow": -0.0312,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.125,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-11",
+   "score_ma3": -0.0368,
+   "score_blue": -0.0109,
+   "score_grow": -0.0563,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.148,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-12",
+   "score_ma3": -0.0663,
+   "score_blue": -0.0426,
+   "score_grow": -0.084,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.083,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-13",
+   "score_ma3": -0.0321,
+   "score_blue": -0.0438,
+   "score_grow": -0.0232,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.11,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-03-16",
+   "score_ma3": 0.0034,
+   "score_blue": -0.0015,
+   "score_grow": 0.0071,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.046,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-03-17",
+   "score_ma3": 0.0311,
+   "score_blue": 0.0284,
+   "score_grow": 0.0331,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.127,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-03-18",
+   "score_ma3": -0.0152,
+   "score_blue": -0.0337,
+   "score_grow": -0.0013,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.154,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-03-19",
+   "score_ma3": -0.011,
+   "score_blue": -0.0341,
+   "score_grow": 0.0064,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.015,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-03-20",
+   "score_ma3": -0.034,
+   "score_blue": -0.0434,
+   "score_grow": -0.0269,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.097,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-03-23",
+   "score_ma3": -0.0442,
+   "score_blue": -0.0239,
+   "score_grow": -0.0593,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.114,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-03-24",
+   "score_ma3": -0.0778,
+   "score_blue": -0.0201,
+   "score_grow": -0.1211,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.178,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-03-25",
+   "score_ma3": -0.0218,
+   "score_blue": 0.0651,
+   "score_grow": -0.087,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.386,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-03-26",
+   "score_ma3": 0.0567,
+   "score_blue": 0.1525,
+   "score_grow": -0.0151,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.144,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-27",
+   "score_ma3": 0.0919,
+   "score_blue": 0.1639,
+   "score_grow": 0.0379,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.301,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-03-30",
+   "score_ma3": 0.0534,
+   "score_blue": 0.1195,
+   "score_grow": 0.0037,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.148,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-03-31",
+   "score_ma3": 0.0481,
+   "score_blue": 0.1273,
+   "score_grow": -0.0114,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.045,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-04-01",
+   "score_ma3": 0.0316,
+   "score_blue": 0.1072,
+   "score_grow": -0.025,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.132,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-04-02",
+   "score_ma3": 0.0213,
+   "score_blue": 0.0739,
+   "score_grow": -0.0182,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.052,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-04-03",
+   "score_ma3": -0.0143,
+   "score_blue": 0.0132,
+   "score_grow": -0.035,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.026,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-04-07",
+   "score_ma3": -0.0502,
+   "score_blue": -0.0331,
+   "score_grow": -0.0631,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.073,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-04-08",
+   "score_ma3": -0.0316,
+   "score_blue": -0.0023,
+   "score_grow": -0.0536,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.307,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-04-09",
+   "score_ma3": -0.0787,
+   "score_blue": -0.0884,
+   "score_grow": -0.0714,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.185,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-04-10",
+   "score_ma3": -0.0899,
+   "score_blue": -0.0782,
+   "score_grow": -0.0988,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.409,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-04-13",
+   "score_ma3": -0.1453,
+   "score_blue": -0.142,
+   "score_grow": -0.1477,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.403,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-04-14",
+   "score_ma3": -0.1128,
+   "score_blue": -0.0558,
+   "score_grow": -0.1555,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.469,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-04-15",
+   "score_ma3": -0.1169,
+   "score_blue": -0.0482,
+   "score_grow": -0.1684,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.227,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-04-16",
+   "score_ma3": -0.1128,
+   "score_blue": 0.0141,
+   "score_grow": -0.208,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.45,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-04-17",
+   "score_ma3": -0.1068,
+   "score_blue": 0.0451,
+   "score_grow": -0.2207,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.012,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-04-20",
+   "score_ma3": -0.0483,
+   "score_blue": 0.1366,
+   "score_grow": -0.187,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.096,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-04-21",
+   "score_ma3": -0.0316,
+   "score_blue": 0.1408,
+   "score_grow": -0.1609,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.107,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-04-22",
+   "score_ma3": 0.002,
+   "score_blue": 0.1368,
+   "score_grow": -0.0991,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.104,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-04-23",
+   "score_ma3": -0.0064,
+   "score_blue": 0.0357,
+   "score_grow": -0.038,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.358,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-04-24",
+   "score_ma3": 0.0581,
+   "score_blue": 0.079,
+   "score_grow": 0.0424,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.011,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-04-27",
+   "score_ma3": 0.0325,
+   "score_blue": 0.0381,
+   "score_grow": 0.0283,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.005,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-04-28",
+   "score_ma3": 0.0002,
+   "score_blue": 0.0805,
+   "score_grow": -0.06,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.11,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-04-29",
+   "score_ma3": -0.0529,
+   "score_blue": 0.0407,
+   "score_grow": -0.123,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.153,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-04-30",
+   "score_ma3": -0.0644,
+   "score_blue": 0.042,
+   "score_grow": -0.1442,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.388,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-05-06",
+   "score_ma3": -0.0579,
+   "score_blue": 0.0124,
+   "score_grow": -0.1106,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.523,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-07",
+   "score_ma3": -0.0613,
+   "score_blue": -0.0339,
+   "score_grow": -0.0818,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.585,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-08",
+   "score_ma3": -0.0743,
+   "score_blue": -0.0485,
+   "score_grow": -0.0936,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.548,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-11",
+   "score_ma3": -0.1551,
+   "score_blue": -0.1152,
+   "score_grow": -0.185,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.699,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-12",
+   "score_ma3": -0.21,
+   "score_blue": -0.1781,
+   "score_grow": -0.2339,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.56,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-05-13",
+   "score_ma3": -0.2465,
+   "score_blue": -0.2261,
+   "score_grow": -0.2617,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.555,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-05-14",
+   "score_ma3": -0.1529,
+   "score_blue": -0.1793,
+   "score_grow": -0.1331,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.343,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-15",
+   "score_ma3": -0.1094,
+   "score_blue": -0.1395,
+   "score_grow": -0.0869,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.38,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-18",
+   "score_ma3": -0.037,
+   "score_blue": -0.1031,
+   "score_grow": 0.0125,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.057,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-05-19",
+   "score_ma3": -0.0999,
+   "score_blue": -0.1898,
+   "score_grow": -0.0325,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.045,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-05-20",
+   "score_ma3": -0.0879,
+   "score_blue": -0.2182,
+   "score_grow": 0.0098,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.075,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-05-21",
+   "score_ma3": -0.134,
+   "score_blue": -0.2616,
+   "score_grow": -0.0384,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.16,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-05-22",
+   "score_ma3": -0.1272,
+   "score_blue": -0.252,
+   "score_grow": -0.0336,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.125,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-05-25",
+   "score_ma3": -0.1732,
+   "score_blue": -0.2901,
+   "score_grow": -0.0854,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.206,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-05-26",
+   "score_ma3": -0.1974,
+   "score_blue": -0.3417,
+   "score_grow": -0.0892,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.093,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-05-27",
+   "score_ma3": -0.2041,
+   "score_blue": -0.3297,
+   "score_grow": -0.1099,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.03,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-05-28",
+   "score_ma3": -0.2205,
+   "score_blue": -0.3317,
+   "score_grow": -0.1372,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.099,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-05-29",
+   "score_ma3": -0.2172,
+   "score_blue": -0.2739,
+   "score_grow": -0.1748,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.131,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-06-01",
+   "score_ma3": -0.2132,
+   "score_blue": -0.2777,
+   "score_grow": -0.1648,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.203,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-06-02",
+   "score_ma3": -0.1902,
+   "score_blue": -0.2442,
+   "score_grow": -0.1497,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.038,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-06-03",
+   "score_ma3": -0.106,
+   "score_blue": -0.1468,
+   "score_grow": -0.0755,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.28,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-06-04",
+   "score_ma3": -0.0493,
+   "score_blue": -0.0967,
+   "score_grow": -0.0137,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.261,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-06-05",
+   "score_ma3": -0.0108,
+   "score_blue": -0.1032,
+   "score_grow": 0.0585,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.346,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-06-08",
+   "score_ma3": -0.053,
+   "score_blue": -0.2245,
+   "score_grow": 0.0757,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.298,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-06-09",
+   "score_ma3": -0.0599,
+   "score_blue": -0.2772,
+   "score_grow": 0.1031,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.386,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-06-10",
+   "score_ma3": -0.0855,
+   "score_blue": -0.2625,
+   "score_grow": 0.0472,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.005,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-06-11",
+   "score_ma3": -0.0926,
+   "score_blue": -0.2048,
+   "score_grow": -0.0084,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.129,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-06-12",
+   "score_ma3": 0.0158,
+   "score_blue": 0.0142,
+   "score_grow": 0.017,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.342,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-06-15",
+   "score_ma3": 0.0672,
+   "score_blue": 0.1237,
+   "score_grow": 0.0248,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.032,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-06-16",
+   "score_ma3": 0.0904,
+   "score_blue": 0.1704,
+   "score_grow": 0.0304,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.095,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-06-17",
+   "score_ma3": -0.0406,
+   "score_blue": 0.0027,
+   "score_grow": -0.073,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.104,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-06-18",
+   "score_ma3": -0.0507,
+   "score_blue": -0.0403,
+   "score_grow": -0.0585,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.195,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-06-22",
+   "score_ma3": -0.165,
+   "score_blue": -0.132,
+   "score_grow": -0.1897,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.662,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-06-23",
+   "score_ma3": -0.25,
+   "score_blue": -0.2355,
+   "score_grow": -0.2608,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.221,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-06-24",
+   "score_ma3": -0.3805,
+   "score_blue": -0.3654,
+   "score_grow": -0.3918,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.444,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-06-25",
+   "score_ma3": -0.3936,
+   "score_blue": -0.4245,
+   "score_grow": -0.3704,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.473,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-06-26",
+   "score_ma3": -0.3891,
+   "score_blue": -0.4186,
+   "score_grow": -0.367,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.363,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-06-29",
+   "score_ma3": -0.3574,
+   "score_blue": -0.4121,
+   "score_grow": -0.3164,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.217,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-06-30",
+   "score_ma3": -0.3289,
+   "score_blue": -0.405,
+   "score_grow": -0.2718,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.512,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-07-01",
+   "score_ma3": -0.2602,
+   "score_blue": -0.3469,
+   "score_grow": -0.1951,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.411,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-07-02",
+   "score_ma3": -0.2203,
+   "score_blue": -0.288,
+   "score_grow": -0.1695,
+   "label_dir": "看空离场",
+   "pos_ref": 0.0,
+   "b_score": -0.528,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-07-03",
+   "score_ma3": -0.123,
+   "score_blue": -0.144,
+   "score_grow": -0.1073,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.613,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-07-06",
+   "score_ma3": -0.1266,
+   "score_blue": -0.1319,
+   "score_grow": -0.1226,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.651,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-07-07",
+   "score_ma3": -0.1537,
+   "score_blue": -0.1791,
+   "score_grow": -0.1347,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.384,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-07-08",
+   "score_ma3": -0.1743,
+   "score_blue": -0.2323,
+   "score_grow": -0.1307,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.16,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-07-09",
+   "score_ma3": -0.1713,
+   "score_blue": -0.2076,
+   "score_grow": -0.1441,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.146,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-10",
+   "score_ma3": -0.1266,
+   "score_blue": -0.1111,
+   "score_grow": -0.1382,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.081,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-13",
+   "score_ma3": -0.0992,
+   "score_blue": -0.08,
+   "score_grow": -0.1135,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.019,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-14",
+   "score_ma3": -0.0878,
+   "score_blue": -0.0985,
+   "score_grow": -0.0798,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.033,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-15",
+   "score_ma3": -0.0266,
+   "score_blue": -0.0809,
+   "score_grow": 0.0142,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.107,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-16",
+   "score_ma3": 0.005,
+   "score_blue": -0.0622,
+   "score_grow": 0.0553,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.221,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-07-17",
+   "score_ma3": 0.0774,
+   "score_blue": 0.0274,
+   "score_grow": 0.1148,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.285,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-07-20",
+   "score_ma3": 0.0796,
+   "score_blue": 0.1187,
+   "score_grow": 0.0503,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.61,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-07-21",
+   "score_ma3": 0.1279,
+   "score_blue": 0.2248,
+   "score_grow": 0.0553,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.589,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-07-22",
+   "score_ma3": 0.1391,
+   "score_blue": 0.3028,
+   "score_grow": 0.0164,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.523,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-07-23",
+   "score_ma3": 0.1913,
+   "score_blue": 0.2708,
+   "score_grow": 0.1316,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.452,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-07-24",
+   "score_ma3": 0.1824,
+   "score_blue": 0.2077,
+   "score_grow": 0.1634,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.498,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-07-27",
+   "score_ma3": 0.1414,
+   "score_blue": 0.0977,
+   "score_grow": 0.1741,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.196,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-07-28",
+   "score_ma3": 0.0801,
+   "score_blue": -0.0095,
+   "score_grow": 0.1473,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.087,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-07-29",
+   "score_ma3": -0.0022,
+   "score_blue": -0.0641,
+   "score_grow": 0.0442,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.011,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-30",
+   "score_ma3": -0.0157,
+   "score_blue": -0.0674,
+   "score_grow": 0.0231,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.115,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-07-31",
+   "score_ma3": -0.0098,
+   "score_blue": -0.0201,
+   "score_grow": -0.002,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.111,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-08-03",
+   "score_ma3": 0.0097,
+   "score_blue": -0.0314,
+   "score_grow": 0.0404,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.146,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-04",
+   "score_ma3": 0.0572,
+   "score_blue": 0.0175,
+   "score_grow": 0.087,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.25,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-08-05",
+   "score_ma3": 0.0722,
+   "score_blue": 0.089,
+   "score_grow": 0.0597,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.13,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-06",
+   "score_ma3": 0.0361,
+   "score_blue": 0.0771,
+   "score_grow": 0.0054,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.005,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-07",
+   "score_ma3": -0.0309,
+   "score_blue": 0.016,
+   "score_grow": -0.0661,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.105,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-10",
+   "score_ma3": -0.1179,
+   "score_blue": -0.1097,
+   "score_grow": -0.124,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.192,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-08-11",
+   "score_ma3": -0.0982,
+   "score_blue": -0.0761,
+   "score_grow": -0.1148,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.176,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-08-12",
+   "score_ma3": -0.1184,
+   "score_blue": -0.1012,
+   "score_grow": -0.1314,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.111,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-13",
+   "score_ma3": -0.0323,
+   "score_blue": 0.0045,
+   "score_grow": -0.0599,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.078,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-14",
+   "score_ma3": -0.0134,
+   "score_blue": 0.0475,
+   "score_grow": -0.059,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.043,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-17",
+   "score_ma3": 0.0527,
+   "score_blue": 0.1034,
+   "score_grow": 0.0147,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.074,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-18",
+   "score_ma3": 0.0452,
+   "score_blue": 0.0525,
+   "score_grow": 0.0398,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.006,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-19",
+   "score_ma3": 0.0933,
+   "score_blue": -0.0031,
+   "score_grow": 0.1657,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.045,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-08-20",
+   "score_ma3": 0.1025,
+   "score_blue": -0.0234,
+   "score_grow": 0.197,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.035,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-21",
+   "score_ma3": 0.1044,
+   "score_blue": -0.0241,
+   "score_grow": 0.2008,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.132,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-24",
+   "score_ma3": 0.058,
+   "score_blue": -0.0343,
+   "score_grow": 0.1273,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.012,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-25",
+   "score_ma3": 0.0346,
+   "score_blue": -0.0244,
+   "score_grow": 0.0789,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.066,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-08-26",
+   "score_ma3": 0.0084,
+   "score_blue": -0.0024,
+   "score_grow": 0.0165,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.12,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-27",
+   "score_ma3": -0.0041,
+   "score_blue": 0.0111,
+   "score_grow": -0.0155,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.121,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-28",
+   "score_ma3": 0.0142,
+   "score_blue": 0.0444,
+   "score_grow": -0.0085,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.127,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-08-31",
+   "score_ma3": 0.0596,
+   "score_blue": 0.0687,
+   "score_grow": 0.0528,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.089,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-09-01",
+   "score_ma3": 0.0917,
+   "score_blue": 0.1126,
+   "score_grow": 0.076,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.07,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-09-02",
+   "score_ma3": 0.1042,
+   "score_blue": 0.1097,
+   "score_grow": 0.1001,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.151,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-09-03",
+   "score_ma3": 0.0533,
+   "score_blue": 0.0079,
+   "score_grow": 0.0873,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.201,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-09-04",
+   "score_ma3": -0.0115,
+   "score_blue": -0.0898,
+   "score_grow": 0.0471,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.053,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-09-07",
+   "score_ma3": -0.0745,
+   "score_blue": -0.1891,
+   "score_grow": 0.0115,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.048,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-09-08",
+   "score_ma3": -0.1111,
+   "score_blue": -0.2372,
+   "score_grow": -0.0165,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.203,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-09-09",
+   "score_ma3": -0.1059,
+   "score_blue": -0.2449,
+   "score_grow": -0.0016,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.066,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-09-10",
+   "score_ma3": -0.0762,
+   "score_blue": -0.2266,
+   "score_grow": 0.0366,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.017,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-09-11",
+   "score_ma3": -0.026,
+   "score_blue": -0.1705,
+   "score_grow": 0.0824,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.202,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-09-14",
+   "score_ma3": 0.0796,
+   "score_blue": -0.0806,
+   "score_grow": 0.1997,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.181,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-09-15",
+   "score_ma3": 0.1373,
+   "score_blue": -0.0099,
+   "score_grow": 0.2477,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.015,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-09-16",
+   "score_ma3": 0.2023,
+   "score_blue": 0.0817,
+   "score_grow": 0.2928,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": -0.03,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-09-17",
+   "score_ma3": 0.1902,
+   "score_blue": 0.091,
+   "score_grow": 0.2646,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.038,
+   "beh_tag": "多空均衡拉锯"
+  },
+  {
+   "date": "2026-09-18",
+   "score_ma3": 0.1596,
+   "score_blue": 0.1329,
+   "score_grow": 0.1796,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.356,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-09-21",
+   "score_ma3": 0.0919,
+   "score_blue": 0.1505,
+   "score_grow": 0.0479,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.352,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-09-22",
+   "score_ma3": 0.0338,
+   "score_blue": 0.181,
+   "score_grow": -0.0765,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.336,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-09-23",
+   "score_ma3": -0.0054,
+   "score_blue": 0.1564,
+   "score_grow": -0.1267,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.335,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-09-24",
+   "score_ma3": 0.0083,
+   "score_blue": 0.1493,
+   "score_grow": -0.0974,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.215,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-09-28",
+   "score_ma3": -0.027,
+   "score_blue": 0.0328,
+   "score_grow": -0.0719,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.021,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-09-29",
+   "score_ma3": -0.0399,
+   "score_blue": -0.0614,
+   "score_grow": -0.0237,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.029,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-09-30",
+   "score_ma3": -0.0443,
+   "score_blue": -0.1512,
+   "score_grow": 0.0359,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.113,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-10-08",
+   "score_ma3": -0.0367,
+   "score_blue": -0.189,
+   "score_grow": 0.0776,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.279,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-09",
+   "score_ma3": -0.0435,
+   "score_blue": -0.1986,
+   "score_grow": 0.0728,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.178,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-12",
+   "score_ma3": -0.006,
+   "score_blue": -0.1378,
+   "score_grow": 0.0929,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.215,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-10-13",
+   "score_ma3": 0.0922,
+   "score_blue": 0.0118,
+   "score_grow": 0.1524,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.367,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-14",
+   "score_ma3": 0.1759,
+   "score_blue": 0.0962,
+   "score_grow": 0.2357,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.41,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-15",
+   "score_ma3": 0.1861,
+   "score_blue": 0.102,
+   "score_grow": 0.2492,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.588,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-16",
+   "score_ma3": 0.1856,
+   "score_blue": 0.0615,
+   "score_grow": 0.2786,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.373,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-10-19",
+   "score_ma3": 0.2083,
+   "score_blue": 0.1139,
+   "score_grow": 0.2791,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.426,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-20",
+   "score_ma3": 0.2693,
+   "score_blue": 0.1693,
+   "score_grow": 0.3443,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.483,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-10-21",
+   "score_ma3": 0.3084,
+   "score_blue": 0.2469,
+   "score_grow": 0.3546,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.429,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-10-22",
+   "score_ma3": 0.39,
+   "score_blue": 0.3341,
+   "score_grow": 0.432,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.423,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-10-23",
+   "score_ma3": 0.4041,
+   "score_blue": 0.3432,
+   "score_grow": 0.4497,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.84,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-26",
+   "score_ma3": 0.3749,
+   "score_blue": 0.2837,
+   "score_grow": 0.4434,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.748,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-10-27",
+   "score_ma3": 0.2489,
+   "score_blue": 0.214,
+   "score_grow": 0.275,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.572,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-28",
+   "score_ma3": 0.1426,
+   "score_blue": 0.1845,
+   "score_grow": 0.1113,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.704,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-10-29",
+   "score_ma3": 0.0942,
+   "score_blue": 0.1829,
+   "score_grow": 0.0276,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.458,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-10-30",
+   "score_ma3": 0.0977,
+   "score_blue": 0.1734,
+   "score_grow": 0.0409,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.315,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-11-02",
+   "score_ma3": 0.0884,
+   "score_blue": 0.1898,
+   "score_grow": 0.0123,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.252,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-03",
+   "score_ma3": 0.1301,
+   "score_blue": 0.2512,
+   "score_grow": 0.0393,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.48,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-04",
+   "score_ma3": 0.1689,
+   "score_blue": 0.3379,
+   "score_grow": 0.042,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.106,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-11-05",
+   "score_ma3": 0.2146,
+   "score_blue": 0.3605,
+   "score_grow": 0.1052,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": -0.09,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-11-06",
+   "score_ma3": 0.1654,
+   "score_blue": 0.2977,
+   "score_grow": 0.0662,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.117,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-11-09",
+   "score_ma3": 0.0927,
+   "score_blue": 0.1707,
+   "score_grow": 0.0342,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.116,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-11-10",
+   "score_ma3": 0.0146,
+   "score_blue": 0.0908,
+   "score_grow": -0.0426,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.174,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-11-11",
+   "score_ma3": 0.0083,
+   "score_blue": 0.1114,
+   "score_grow": -0.069,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.022,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-11-12",
+   "score_ma3": 0.054,
+   "score_blue": 0.0915,
+   "score_grow": 0.0258,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.172,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-11-13",
+   "score_ma3": 0.1057,
+   "score_blue": 0.0841,
+   "score_grow": 0.1219,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.259,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-11-16",
+   "score_ma3": 0.1362,
+   "score_blue": 0.069,
+   "score_grow": 0.1867,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.362,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-17",
+   "score_ma3": 0.1188,
+   "score_blue": 0.066,
+   "score_grow": 0.1584,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.377,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-18",
+   "score_ma3": 0.1055,
+   "score_blue": 0.0513,
+   "score_grow": 0.1462,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.51,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-19",
+   "score_ma3": 0.0807,
+   "score_blue": 0.0215,
+   "score_grow": 0.1251,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.517,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-11-20",
+   "score_ma3": 0.0834,
+   "score_blue": 0.0559,
+   "score_grow": 0.104,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.419,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-11-23",
+   "score_ma3": 0.095,
+   "score_blue": 0.1367,
+   "score_grow": 0.0637,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.366,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-11-24",
+   "score_ma3": 0.1317,
+   "score_blue": 0.2161,
+   "score_grow": 0.0683,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.389,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-11-25",
+   "score_ma3": 0.1457,
+   "score_blue": 0.23,
+   "score_grow": 0.0826,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.434,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-11-26",
+   "score_ma3": 0.1664,
+   "score_blue": 0.2524,
+   "score_grow": 0.1019,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.449,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-11-27",
+   "score_ma3": 0.1378,
+   "score_blue": 0.2283,
+   "score_grow": 0.0699,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.096,
+   "beh_tag": "双边增仓（分歧加大）"
+  },
+  {
+   "date": "2026-11-30",
+   "score_ma3": 0.0688,
+   "score_blue": 0.1265,
+   "score_grow": 0.0255,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.248,
+   "beh_tag": "主动加空/加对冲"
+  },
+  {
+   "date": "2026-12-01",
+   "score_ma3": -0.0149,
+   "score_blue": -0.0296,
+   "score_grow": -0.0039,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": -0.262,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-12-02",
+   "score_ma3": -0.1216,
+   "score_blue": -0.1595,
+   "score_grow": -0.0931,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.324,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-12-03",
+   "score_ma3": -0.1726,
+   "score_blue": -0.1927,
+   "score_grow": -0.1576,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": -0.458,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-12-04",
+   "score_ma3": -0.1588,
+   "score_blue": -0.1585,
+   "score_grow": -0.159,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.244,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-12-07",
+   "score_ma3": -0.0804,
+   "score_blue": -0.083,
+   "score_grow": -0.0785,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.491,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-12-08",
+   "score_ma3": -0.0481,
+   "score_blue": -0.0218,
+   "score_grow": -0.0678,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.246,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-09",
+   "score_ma3": -0.0234,
+   "score_blue": 0.0029,
+   "score_grow": -0.0432,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.399,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-12-10",
+   "score_ma3": -0.0998,
+   "score_blue": -0.0691,
+   "score_grow": -0.1229,
+   "label_dir": "偏空减仓",
+   "pos_ref": 0.1,
+   "b_score": 0.292,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-11",
+   "score_ma3": -0.0069,
+   "score_blue": 0.0094,
+   "score_grow": -0.0191,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.336,
+   "beh_tag": "减空回补（非新增买盘）"
+  },
+  {
+   "date": "2026-12-14",
+   "score_ma3": 0.0587,
+   "score_blue": 0.0353,
+   "score_grow": 0.0763,
+   "label_dir": "中性观察",
+   "pos_ref": 0.3,
+   "b_score": 0.223,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-12-15",
+   "score_ma3": 0.2017,
+   "score_blue": 0.1132,
+   "score_grow": 0.268,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.302,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-12-16",
+   "score_ma3": 0.2488,
+   "score_blue": 0.0999,
+   "score_grow": 0.3605,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.204,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-17",
+   "score_ma3": 0.2791,
+   "score_blue": 0.1315,
+   "score_grow": 0.3899,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.341,
+   "beh_tag": "存量偏多调整"
+  },
+  {
+   "date": "2026-12-18",
+   "score_ma3": 0.2299,
+   "score_blue": 0.1242,
+   "score_grow": 0.3092,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": -0.349,
+   "beh_tag": "存量偏空调整"
+  },
+  {
+   "date": "2026-12-21",
+   "score_ma3": 0.1416,
+   "score_blue": 0.1374,
+   "score_grow": 0.1447,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.386,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-12-22",
+   "score_ma3": 0.0909,
+   "score_blue": 0.1453,
+   "score_grow": 0.0501,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.224,
+   "beh_tag": "减仓撤退（平多/离场）"
+  },
+  {
+   "date": "2026-12-23",
+   "score_ma3": 0.1125,
+   "score_blue": 0.2192,
+   "score_grow": 0.0324,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": -0.113,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-12-24",
+   "score_ma3": 0.1395,
+   "score_blue": 0.2086,
+   "score_grow": 0.0877,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.001,
+   "beh_tag": "缩量观望（多空双平）"
+  },
+  {
+   "date": "2026-12-25",
+   "score_ma3": 0.1186,
+   "score_blue": 0.166,
+   "score_grow": 0.083,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.432,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-28",
+   "score_ma3": 0.1087,
+   "score_blue": 0.0971,
+   "score_grow": 0.1174,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.587,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-29",
+   "score_ma3": 0.1334,
+   "score_blue": 0.1211,
+   "score_grow": 0.1427,
+   "label_dir": "温和偏多",
+   "pos_ref": 0.5,
+   "b_score": 0.611,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-30",
+   "score_ma3": 0.2089,
+   "score_blue": 0.2619,
+   "score_grow": 0.1691,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.577,
+   "beh_tag": "主动增仓做多"
+  },
+  {
+   "date": "2026-12-31",
+   "score_ma3": 0.2806,
+   "score_blue": 0.4105,
+   "score_grow": 0.1831,
+   "label_dir": "偏多配置",
+   "pos_ref": 0.7,
+   "b_score": 0.4,
+   "beh_tag": "主动增仓做多"
+  }
+ ],
+ "rhythm": {
+  "mkt_bull": false,
+  "top_warn_names": [],
+  "indices": {
+   "sh": {
+    "name": "上证指数",
+    "state": "CHOP",
+    "short": "震荡观望",
+    "kind": "env",
+    "heat": 70.0,
+    "evid_n": 2,
+    "action": "没有清晰的顶底强信号：多看少动、避免来回追涨杀跌，重点看下方温度与承接证据变化"
+   },
+   "hs300": {
+    "name": "沪深300",
+    "state": "CHOP",
+    "short": "震荡观望",
+    "kind": "env",
+    "heat": 73.5,
+    "evid_n": 2,
+    "action": "没有清晰的顶底强信号：多看少动、避免来回追涨杀跌，重点看下方温度与承接证据变化"
+   },
+   "sz50": {
+    "name": "上证50",
+    "state": "CHOP",
+    "short": "震荡观望",
+    "kind": "env",
+    "heat": 87.8,
+    "evid_n": 2,
+    "action": "没有清晰的顶底强信号：多看少动、避免来回追涨杀跌，重点看下方温度与承接证据变化"
+   },
+   "zz500": {
+    "name": "中证500",
+    "state": "BOT_CONFIRM",
+    "short": "右侧反弹",
+    "kind": "ref",
+    "heat": 73.2,
+    "evid_n": 1,
+    "action": "跌中出有力中阳且机构减空：可小仓博短线反弹、涨起来见好就收；震荡市易冲高回落，别重仓当反转死拿"
+   },
+   "zz1000": {
+    "name": "中证1000",
+    "state": "BOT_CONFIRM",
+    "short": "右侧反弹",
+    "kind": "ref",
+    "heat": 67.8,
+    "evid_n": 2,
+    "action": "跌中出有力中阳且机构减空：可小仓博短线反弹、涨起来见好就收；震荡市易冲高回落，别重仓当反转死拿"
+   },
+   "cyb": {
+    "name": "创业板指",
+    "state": "DOWN_WATCH",
+    "short": "弱势磨底",
+    "kind": "env",
+    "heat": 67.1,
+    "evid_n": 2,
+    "action": "还在20日线下方弱势区：不追反抽、不提前重仓抄底；但机构加空与恐慌保护已多时，继续暴跌概率反而不高，也不必低位割肉"
+   },
+   "kc": {
+    "name": "科创50",
+    "state": "BOT_CONFIRM",
+    "short": "右侧反弹",
+    "kind": "ref",
+    "heat": 65.0,
+    "evid_n": 2,
+    "action": "跌中出有力中阳且机构减空：可小仓博短线反弹、涨起来见好就收；震荡市易冲高回落，别重仓当反转死拿"
+   }
+  }
+ }
+}
